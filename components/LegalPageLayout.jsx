@@ -1,9 +1,9 @@
-export default function LegalPageLayout({ title, intro, sections, meta = ["Updated November 14, 2026", "Willibabs Digital Solutions · Nigeria"] }) {
+export default function LegalPageLayout({ title, intro, sections, meta = ["Updated November 14, 2026", "Willibabs Digital Solutions · Nigeria"], className = "" }) {
   const sectionId = (heading) =>
     heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
   return (
-    <main className="legal-page">
+    <main className={`legal-page ${className}`.trim()}>
       <section className="page-hero legal-page-hero">
         <p className="eyebrow">Legal Center</p>
         <h1>{title}</h1>

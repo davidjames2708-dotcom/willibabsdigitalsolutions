@@ -230,7 +230,8 @@ export default function PrivacyPolicyPage() {
       title="Privacy Policy"
       intro="Willibabs Digital Solutions – Research Marketplace & Programming & Tech Marketplace."
       sections={sections}
-      meta={["Effective December 29, 2026", "Last updated December 29, 2026", "Willibabs Digital Solutions · Nigeria"]}
+      meta={["Effective January 3, 2027", "Last updated January 3, 2027", "Willibabs Digital Solutions · Nigeria"]}
+      className="privacy-policy-page"
     />
   );
 }

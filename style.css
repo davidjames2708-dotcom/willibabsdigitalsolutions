@@ -3338,6 +3338,41 @@ textarea:focus {
   color: #1d6ff2;
 }
 
+.privacy-policy-page,
+.privacy-policy-page .legal-page-hero .eyebrow,
+.privacy-policy-page .legal-page-hero h1,
+.privacy-policy-page .legal-page-hero .lead,
+.privacy-policy-page .legal-meta span,
+.privacy-policy-page .legal-toc h2,
+.privacy-policy-page .legal-toc a,
+.privacy-policy-page .legal-toc a:hover,
+.privacy-policy-page .legal-toc a:focus-visible,
+.privacy-policy-page .legal-help-card > span,
+.privacy-policy-page .legal-help-card p,
+.privacy-policy-page .legal-help-card a,
+.privacy-policy-page .legal-help-card a:hover,
+.privacy-policy-page .legal-help-card a:focus-visible,
+.privacy-policy-page .legal-section-heading > span,
+.privacy-policy-page .legal-section h2,
+.privacy-policy-page .legal-section p,
+.privacy-policy-page .legal-section li,
+.privacy-policy-page .legal-section a,
+.privacy-policy-page .legal-section a:hover,
+.privacy-policy-page .legal-section a:focus-visible {
+  color: #000;
+}
+
+.privacy-policy-page .legal-section p,
+.privacy-policy-page .legal-section li {
+  font-weight: 500;
+}
+
+.privacy-policy-page .legal-help-card a,
+.privacy-policy-page .legal-section a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .services-page-hero {
   width: min(1280px, calc(100% - 32px));
   padding: 96px 0 70px;
