@@ -3,7 +3,7 @@ import LegalPageLayout from "../../components/LegalPageLayout";
 export const metadata = {
   title: "Privacy Policy | Willibabs Digital Solutions",
   description:
-    "Privacy Policy for Willibabs Digital Solutions' Research Marketplace and Programming & Tech Marketplace.",
+    "Privacy Policy for Willibabs Digital Solutions' websites, marketplaces, digital services, project requests, and customer communications.",
 };
 
 const sections = [
@@ -228,7 +228,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPageLayout
       title="Privacy Policy"
-      intro="Willibabs Digital Solutions – Research Marketplace & Programming & Tech Marketplace."
+      intro="Willibabs Digital Solutions operates a managed-service marketplace for research, programming, technology, and related digital services. This policy applies across our website, services, project requests, and customer communications."
       sections={sections}
       meta={["Effective January 3, 2027", "Last updated January 3, 2027", "Willibabs Digital Solutions · Nigeria"]}
       className="privacy-policy-page"
