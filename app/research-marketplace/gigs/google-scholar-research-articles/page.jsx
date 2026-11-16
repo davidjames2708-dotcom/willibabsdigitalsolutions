@@ -1,5 +1,5 @@
 import Link from "next/link";
-import PackageSelector from "../article-submission-support/package-selector";
+import GoogleScholarPackageSelector from "./google-scholar-package-selector";
 import "../../research-marketplace.css";
 
 export const metadata = {
@@ -14,6 +14,12 @@ const faqs = [
   ["Can you edit and format an existing manuscript?", "Yes. Support includes academic editing, proofreading, reference formatting, and alignment with a journal’s stated author guidelines."],
   ["Can you assist with journal submission?", "Yes. I can help prepare the manuscript, cover letter, and submission materials according to the selected journal’s requirements."],
   ["Can you revise a manuscript after reviewer feedback?", "Yes. You can share genuine reviewer comments for support with revisions and preparing a clear response document."],
+];
+
+const packages = [
+  { name: "Basic", price: "$80", articles: "1", journals: "1", delivery: "5 days" },
+  { name: "Standard", price: "$100", articles: "3", journals: "2", delivery: "7 days" },
+  { name: "Premium", price: "$150", articles: "5", journals: "3", delivery: "10 days" },
 ];
 
 export default function GoogleScholarResearchArticlesGig() {
@@ -36,12 +42,23 @@ export default function GoogleScholarResearchArticlesGig() {
           <p>Whether you are an independent researcher, postgraduate student, academic, lecturer, or research professional, we are ready to support your scholarly writing and manuscript preparation needs.</p>
           <p><Link href="/contact?project=Google%20Scholar%20research%20article%20support"><strong>Contact us today</strong></Link> with your research topic, manuscript requirements, or target journal. Let's discuss how I can help you prepare your work for academic publication.</p>
         </section>
+        <section className="research-gig-content-section" aria-labelledby="google-scholar-packages-title">
+          <h2 id="google-scholar-packages-title">Compare packages</h2>
+          <div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody>
+            <tr><th>Articles included</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.articles}</td>)}</tr>
+            <tr><th>Word count (per article)</th>{packages.map((pkg) => <td key={pkg.name}>5,000</td>)}</tr>
+            <tr><th>Journal selection assistance</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.journals}</td>)}</tr>
+            <tr><th>Formatting (journal style)</th>{packages.map((pkg) => <td key={pkg.name}><strong>APA, MLA, IEEE, Harvard, Chicago, Vancouver, Springer, Elsevier, and specific journal author guidelines.</strong></td>)}</tr>
+            <tr><th>Submission support</th>{packages.map((pkg) => <td key={pkg.name}>Yes</td>)}</tr>
+            <tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr>
+          </tbody></table></div>
+        </section>
         <section className="research-gig-content-section research-faq" aria-labelledby="google-scholar-faq-title">
           <div className="research-faq-heading"><h2 id="google-scholar-faq-title">Frequently Asked Questions</h2><a href="#google-scholar-faq-title">See All</a></div>
           <div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
         </section>
       </div>
-      <PackageSelector />
+      <GoogleScholarPackageSelector />
     </div>
   </main>;
 }

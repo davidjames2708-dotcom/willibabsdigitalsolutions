@@ -83,7 +83,7 @@ export default function ResearchMarketplacePage() {
             <h3><Link href="/research-marketplace/gigs/google-scholar-research-articles">I will write and publish research articles in Google Scholar Indexed Journals</Link></h3>
             <p>Research article writing, editing, journal selection, and publication support.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>Research articles</span><span>Journal support</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-research-articles">View gig →</Link></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$80</strong></span><Link href="/research-marketplace/gigs/google-scholar-research-articles">View gig →</Link></div>
           </div>
         </article>
       </section>
