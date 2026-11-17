@@ -138,6 +138,8 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/academic-consulting">View gig</Link></div>
           </div>
         </article>
+      </section>
+      <section className="research-gigs research-gigs-following research-gigs-third-row" aria-label="Additional research service gigs">
         <article className="research-gig-card">
           <Link className="research-gig-cover" href="/research-marketplace/gigs/thesis-research-support" aria-label="View professional thesis research support gig"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support artwork" /></Link>
           <div className="research-gig-card-body">

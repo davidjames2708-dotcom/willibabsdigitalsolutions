@@ -125,6 +125,7 @@
 .research-gig-order-card small { display:block; margin-top:12px; color:#78849a; font-size:.7rem; line-height:1.5; }
 .research-gigs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:start; gap:14px; padding-bottom:14px; }
 .research-gigs-following { padding-bottom:44px; }
+.research-gigs-third-row { padding-top:0; }
 .research-gig-card { display:block; width:100%; border-radius:3px; box-shadow:none; }
 .research-gig-card:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(16,35,70,.1); }
 .research-gig-cover { display:block; min-height:0; aspect-ratio:1.28; padding:0; background:#f1f5fb; }
