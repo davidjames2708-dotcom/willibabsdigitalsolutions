@@ -106,6 +106,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/google-scholar-researchgate-profiles" aria-label="View Google Scholar and ResearchGate profile optimisation gig"><img src="/research-gig-image-6.jpeg" alt="Google Scholar and ResearchGate research visibility service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">I will optimize your Google Scholar and ResearchGate profiles for research visibility</Link></h3>
+            <p>Ethical profile optimisation, publication organisation, metadata verification, and research visibility support.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>ResearchGate</span><span>Profile support</span></div>
+            <div className="research-gig-card-footer"><span>Tailored <strong>pricing</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
