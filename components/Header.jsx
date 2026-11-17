@@ -52,7 +52,7 @@ export default function Header() {
               </Link>
             )
           ))}
-          <details className="nav-dropdown" open>
+          <details className="nav-dropdown">
             <summary>Marketplaces</summary>
             <div className="nav-dropdown-menu">
               <span className="nav-links-static" aria-disabled="true">
