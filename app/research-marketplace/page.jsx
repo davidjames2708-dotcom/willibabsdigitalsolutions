@@ -103,7 +103,7 @@ export default function ResearchMarketplacePage() {
             <h3><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">I will write and edit research articles for peer-reviewed journals</Link></h3>
             <p>Research writing, academic editing, journal selection, manuscript formatting, and submission support.</p>
             <div className="research-gig-tags"><span>Research writing</span><span>Academic editing</span><span>Journal support</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">View gig â†’</Link></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">View gig</Link></div>
           </div>
         </article>
       </section>
