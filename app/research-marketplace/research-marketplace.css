@@ -157,7 +157,7 @@
 .research-faq-grid details p { padding:0 12px 11px; font-size:.72rem; }
 .research-package-selector { position:sticky; top:22px; overflow:hidden; border:1px solid #d8e1ec; border-radius:9px; background:#fff; box-shadow:0 6px 18px rgba(16,24,40,.06); }
 .research-package-tabs { display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid #dce3ed; background:#f7f9fc; }
-.research-package-tabs button { padding:13px 5px; border:0; border-right:1px solid #e5eaf0; color:#526078; background:transparent; font-size:.72rem; font-weight:750; cursor:pointer; }
+.research-package-tabs button { min-width:0; padding:13px 5px; border:0; border-right:1px solid #e5eaf0; color:#526078; background:transparent; font-size:.72rem; font-weight:750; white-space:nowrap; cursor:pointer; }
 .research-package-tabs button[aria-selected="true"] { border-bottom:2px solid #0c9d4b; color:#08753d; background:#fff; }
 .research-package-selected { padding:15px; }
 .research-package-price { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
