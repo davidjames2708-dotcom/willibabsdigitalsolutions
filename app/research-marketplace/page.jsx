@@ -128,6 +128,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/academic-consulting" aria-label="View professional academic consulting gig"><img src="/research-gig-image-8.png" alt="Professional academic consulting service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/academic-consulting">I will provide professional academic consulting research support services</Link></h3>
+            <p>Tailored support for research projects, proposals, literature reviews, methodology, and academic writing.</p>
+            <div className="research-gig-tags"><span>Academic consulting</span><span>Research support</span><span>Methodology</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/academic-consulting">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
