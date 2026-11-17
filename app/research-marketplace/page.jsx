@@ -200,6 +200,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/research-marketplace/gigs/scholar-visibility-strategy">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/journal-reviewer-applications" aria-label="View journal reviewer application support gig"><img src="/research-gig-image-15.png" alt="Journal reviewer profile and application support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/journal-reviewer-applications">I will prepare your academic reviewer profile and journal reviewer applications</Link></h3>
+            <p>Reviewer profile optimisation, publisher-specific application guidance, and journal-matching research.</p>
+            <div className="research-gig-tags"><span>Reviewer profile</span><span>Journal applications</span><span>Academic CV</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/research-marketplace/gigs/journal-reviewer-applications">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
