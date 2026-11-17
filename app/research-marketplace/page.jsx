@@ -118,6 +118,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/editing-proofreading" aria-label="View professional editing and proofreading gig"><img src="/research-gig-image-7.png" alt="Professional editing and proofreading service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
+            <h3><Link href="/research-marketplace/gigs/editing-proofreading">I will proofread and edit your documents for grammar and clarity</Link></h3>
+            <p>Careful editing and proofreading to improve clarity, readability, consistency, and professional presentation.</p>
+            <div className="research-gig-tags"><span>Proofreading</span><span>Editing</span><span>Document review</span></div>
+            <div className="research-gig-card-footer"><span>Tailored <strong>pricing</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
