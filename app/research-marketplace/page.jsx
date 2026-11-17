@@ -190,6 +190,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/grant-writing">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/scholar-visibility-strategy" aria-label="View Google Scholar research visibility strategy gig"><img src="/research-gig-image-14.png" alt="Google Scholar research visibility and profile strategy service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/scholar-visibility-strategy">I will improve your Google Scholar research visibility and profile readiness</Link></h3>
+            <p>Ethical support for profile accuracy, publication discoverability, research dissemination, and impact reporting.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>Research visibility</span><span>Impact strategy</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/research-marketplace/gigs/scholar-visibility-strategy">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
