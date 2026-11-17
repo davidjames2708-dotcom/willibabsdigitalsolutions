@@ -148,6 +148,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/thesis-research-support">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/scientific-research-paper" aria-label="View scientific research paper writing and editing gig"><img src="/research-gig-image-10.png" alt="Scientific research paper writing and editing service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/scientific-research-paper">I will write and edit your scientific research paper</Link></h3>
+            <p>Scientific manuscript development, academic editing, formatting, literature review support, and referencing.</p>
+            <div className="research-gig-tags"><span>Scientific writing</span><span>Academic editing</span><span>Formatting</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/scientific-research-paper">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
