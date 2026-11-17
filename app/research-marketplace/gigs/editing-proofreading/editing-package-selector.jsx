@@ -6,6 +6,7 @@ import Link from "next/link";
 const plans = [
   { name: "Basic", price: "$20", title: "Detailed editing", words: "3,000", editing: "Readability and consistency review", delivery: "2 days" },
   { name: "Standard", price: "$40", title: "Comprehensive edit", words: "6,000", editing: "Tracked changes and clean final copy", delivery: "4 days" },
+  { name: "Premium", price: "$60", title: "Premium editing review", words: "6,000", editing: "Comprehensive edit, tracked changes, clean final copy, and formatting review", delivery: "6 days" },
 ];
 
 export default function EditingPackageSelector() {

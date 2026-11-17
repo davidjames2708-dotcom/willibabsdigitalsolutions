@@ -10,6 +10,7 @@ export const metadata = {
 const packages = [
   { name: "Basic", price: "$20", words: "3,000", editing: "Readability and consistency review", delivery: "2 days" },
   { name: "Standard", price: "$40", words: "6,000", editing: "Tracked changes and clean final copy", delivery: "4 days" },
+  { name: "Premium", price: "$60", words: "6,000", editing: "Comprehensive edit, tracked changes, clean final copy, and formatting review", delivery: "6 days" },
 ];
 
 const faqs = [
