@@ -8,9 +8,9 @@ export const metadata = {
 };
 
 const packages = [
-  { name: "Basic", price: "$25", consultation: "30 minutes", review: "Up to 5 pages", guidance: "Focused guidance", delivery: "1 day" },
-  { name: "Standard", price: "$50", consultation: "60 minutes", review: "Up to 15 pages", guidance: "Detailed guidance", delivery: "1 day" },
-  { name: "Premium", price: "$75", consultation: "90 minutes", review: "Up to 30 pages", guidance: "Comprehensive guidance", delivery: "2 days" },
+  { name: "Basic", price: "$25", consultation: "30 minutes", review: "Up to 5 pages", guidance: "Focused guidance", delivery: "5 days" },
+  { name: "Standard", price: "$50", consultation: "60 minutes", review: "Up to 15 pages", guidance: "Detailed guidance", delivery: "7 days" },
+  { name: "Premium", price: "$75", consultation: "90 minutes", review: "Up to 30 pages", guidance: "Comprehensive guidance", delivery: "10 days" },
 ];
 
 const faqs = [

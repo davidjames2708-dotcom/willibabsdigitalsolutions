@@ -4,9 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 
 const plans = [
-  { name: "Basic", price: "$25", title: "Bronze package", consultation: "30-minute academic consultation", review: "Review of up to 5 pages", delivery: "1 day" },
-  { name: "Standard", price: "$50", title: "Silver package", consultation: "60-minute academic consultation", review: "Review of up to 15 pages", delivery: "1 day" },
-  { name: "Premium", price: "$75", title: "Gold package", consultation: "90-minute academic consultation", review: "Review of up to 30 pages", delivery: "2 days" },
+  { name: "Basic", price: "$25", title: "Bronze package", consultation: "30-minute academic consultation", review: "Review of up to 5 pages", delivery: "5 days" },
+  { name: "Standard", price: "$50", title: "Silver package", consultation: "60-minute academic consultation", review: "Review of up to 15 pages", delivery: "7 days" },
+  { name: "Premium", price: "$75", title: "Gold package", consultation: "90-minute academic consultation", review: "Review of up to 30 pages", delivery: "10 days" },
 ];
 
 export default function AcademicConsultingPackageSelector() {
