@@ -1,5 +1,6 @@
 import Link from "next/link";
 import "../../research-marketplace.css";
+import VisibilityPackageSelector from "./visibility-package-selector";
 
 export const metadata = {
   title: "Research Visibility & Citation Readiness | Willibabs Digital Solutions",
@@ -42,7 +43,7 @@ export default function ResearchVisibilityGig() {
         <section className="research-gig-content-section"><h2>Compare packages</h2><div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody><tr><th>Service</th>{packages.map((pkg) => <td key={pkg.name}><strong>{pkg.service}</strong><br />{pkg.scope}</td>)}</tr><tr><th>Google Scholar profiles reviewed</th>{packages.map((pkg) => <td key={pkg.name}>1</td>)}</tr><tr><th>Publication records</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.records}</td>)}</tr><tr><th>Duplicate record cleanup</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 0 ? "Review only" : "Included"}</td>)}</tr><tr><th>Visibility report</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 2 ? "Included" : "Not included"}</td>)}</tr><tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr></tbody></table></div></section>
         <section className="research-gig-content-section research-faq" aria-labelledby="visibility-faq-title"><div className="research-faq-heading"><h2 id="visibility-faq-title">Frequently Asked Questions</h2><a href="#visibility-faq-title">See All</a></div><div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
       </div>
-      <aside className="research-gig-order-card"><p className="research-gig-order-label">Packages from</p><strong className="research-gig-order-team">$50</strong><Link className="research-package-cta" href="/contact?project=Research%20visibility%20and%20citation%20readiness">Contact to order</Link></aside>
+      <VisibilityPackageSelector />
     </div>
   </main>;
 }
