@@ -125,7 +125,7 @@ export default function ResearchMarketplacePage() {
             <h3><Link href="/research-marketplace/gigs/editing-proofreading">I will proofread and edit your documents for grammar and clarity</Link></h3>
             <p>Careful editing and proofreading to improve clarity, readability, consistency, and professional presentation.</p>
             <div className="research-gig-tags"><span>Proofreading</span><span>Editing</span><span>Document review</span></div>
-            <div className="research-gig-card-footer"><span>Tailored <strong>pricing</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
           </div>
         </article>
       </section>
