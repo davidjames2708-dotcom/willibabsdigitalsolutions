@@ -113,7 +113,7 @@ export default function ResearchMarketplacePage() {
             <h3><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">I will optimize your Google Scholar and ResearchGate profiles for research visibility</Link></h3>
             <p>Ethical profile optimisation, publication organisation, metadata verification, and research visibility support.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>ResearchGate</span><span>Profile support</span></div>
-            <div className="research-gig-card-footer"><span>Tailored <strong>pricing</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
           </div>
         </article>
       </section>

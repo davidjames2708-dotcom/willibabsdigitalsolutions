@@ -1,10 +1,25 @@
 import Link from "next/link";
+import ProfilePackageSelector from "./profile-package-selector";
 import "../../research-marketplace.css";
 
 export const metadata = {
   title: "Google Scholar & ResearchGate Profile Optimisation | Willibabs Digital Solutions",
   description: "Professional Google Scholar and ResearchGate profile optimisation, publication organisation, and research visibility support.",
 };
+
+const packages = [
+  { name: "Basic", price: "$50", service: "Profile review", records: "Up to 10", delivery: "7 days" },
+  { name: "Standard", price: "$100", service: "Profile optimisation", records: "Up to 30", delivery: "14 days" },
+  { name: "Premium", price: "$150", service: "Visibility review", records: "Up to 60", delivery: "21 days" },
+];
+
+const faqs = [
+  ["Can you help improve my Google Scholar and ResearchGate profiles?", "Yes. We can help organise publication records, review profile details, verify metadata, and improve the clarity and presentation of your scholarly profile."],
+  ["Can you guarantee an increase in citations or H-index?", "No. Citations and H-index outcomes depend on independent readers and researchers. Our work supports accurate, discoverable profiles and publication records through ethical academic practices."],
+  ["Can you provide backdated citations?", "No. We do not create, alter, or backdate citations. We can help verify records, identify legitimate missing publications, and improve profile accuracy."],
+  ["Can you review publication records and DOI information?", "Yes. We can review publication metadata, author names, DOI information, duplicate records, and profile listings for accuracy and consistency."],
+  ["Do you support both Google Scholar and ResearchGate?", "Yes. Support can cover profile setup, optimisation, publication organisation, and record management for both platforms."],
+];
 
 export default function GoogleScholarResearchGateProfilesGig() {
   return <main className="research-marketplace research-gig-detail">
@@ -25,8 +40,20 @@ export default function GoogleScholarResearchGateProfilesGig() {
           <p><strong>Let&apos;s strengthen your academic presence and make your research easier to discover!</strong></p>
           <p><Link href="/contact?project=Google%20Scholar%20and%20ResearchGate%20profile%20optimisation"><strong>Contact us today</strong></Link> to discuss your requirements and get started.</p>
         </section>
+        <section className="research-gig-content-section" aria-labelledby="profile-packages-title">
+          <h2 id="profile-packages-title">Compare packages</h2>
+          <div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody>
+            <tr><th>Service</th>{packages.map((pkg) => <td key={pkg.name}><strong>{pkg.service}</strong></td>)}</tr>
+            <tr><th>Academic profiles reviewed</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 2 ? "Up to 2" : "1"}</td>)}</tr>
+            <tr><th>Publication records reviewed</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.records}</td>)}</tr>
+            <tr><th>Metadata and citation-record verification</th>{packages.map((pkg) => <td key={pkg.name}>Included</td>)}</tr>
+            <tr><th>Visibility recommendations</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 0 ? "Essential" : "Detailed"}</td>)}</tr>
+            <tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr>
+          </tbody></table></div>
+        </section>
+        <section className="research-gig-content-section research-faq" aria-labelledby="profile-faq-title"><div className="research-faq-heading"><h2 id="profile-faq-title">Frequently Asked Questions</h2></div><div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
       </div>
-      <aside className="research-gig-order-card"><p className="research-gig-order-label">Delivered by</p><strong className="research-gig-order-team">✦ Willibabs Team</strong><p>Share your profile links, publication records, and research-visibility goals so we can recommend the right support.</p><div><span>Packages from</span><strong>On request</strong></div><Link className="research-package-cta" href="/contact?project=Google%20Scholar%20and%20ResearchGate%20profile%20optimisation">Contact the team â†’</Link><small>We will confirm the scope, timeline, and pricing before work begins.</small></aside>
+      <ProfilePackageSelector />
     </div>
   </main>;
 }
