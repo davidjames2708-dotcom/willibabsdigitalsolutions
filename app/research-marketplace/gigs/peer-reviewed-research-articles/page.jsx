@@ -13,6 +13,15 @@ const packages = [
   { name: "Premium", price: "$300", articles: "5", journals: "3", delivery: "10 days" },
 ];
 
+const faqs = [
+  ["What information do you need to begin?", "Please share your research topic, field of study, manuscript draft or source materials, preferred journal if known, citation style, and deadline. We will confirm the scope before work starts."],
+  ["Can you write a research article from my topic?", "Yes. We can support the development of a structured research article using the research information, data, instructions, and sources you provide. You remain responsible for reviewing the final manuscript before submission."],
+  ["Can you help identify Scopus-indexed journals?", "Yes. We can research journal options that fit your subject area, scope, and publication objectives, including journals listed in recognised indexing databases. Current indexing and suitability should always be confirmed directly with the journal and database."],
+  ["Do you edit and format existing manuscripts?", "Yes. Support can include academic editing, proofreading, language refinement, citation checks, and formatting according to a journal's stated author guidelines."],
+  ["Can you submit my article to a journal?", "We can guide you through preparing submission materials, such as the manuscript, cover letter, and required documents. Final journal submission and all publication decisions remain with you and the independent journal."],
+  ["Do you guarantee journal acceptance or publication?", "No. Journal acceptance, review timelines, and publication decisions are made independently by journal editors and reviewers. Our role is to help prepare a clear, carefully presented manuscript and submission package."],
+];
+
 export default function PeerReviewedResearchArticlesGig() {
   return <main className="research-marketplace research-gig-detail">
     <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Research &amp; Academic Services</span></nav>
@@ -54,6 +63,10 @@ export default function PeerReviewedResearchArticlesGig() {
             <tr><th>Submission support</th>{packages.map((pkg) => <td key={pkg.name}>Yes</td>)}</tr>
             <tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr>
           </tbody></table></div>
+        </section>
+        <section className="research-gig-content-section research-faq" aria-labelledby="peer-reviewed-faq-title">
+          <div className="research-faq-heading"><h2 id="peer-reviewed-faq-title">Frequently Asked Questions</h2><a href="#peer-reviewed-faq-title">See All</a></div>
+          <div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
         </section>
       </div>
       <PeerReviewedPackageSelector />
