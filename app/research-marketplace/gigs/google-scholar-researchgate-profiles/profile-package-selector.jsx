@@ -5,8 +5,8 @@ import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$50", title: "Profile review", records: "Up to 10", delivery: "7 days", description: "Review one academic profile and its publication records for clarity, accuracy, and discoverability." },
-  { name: "Standard", price: "$100", title: "Profile optimisation", records: "Up to 30", delivery: "14 days", description: "Profile optimisation, publication organisation, and detailed metadata and visibility recommendations." },
-  { name: "Premium", price: "$150", title: "Visibility review", records: "Up to 60", delivery: "21 days", description: "A comprehensive profile and publication-record review with detailed visibility recommendations." },
+  { name: "Standard", price: "$100", title: "Profile optimisation", records: "Up to 20", delivery: "14 days", description: "Profile optimisation, publication organisation, and detailed metadata and visibility recommendations." },
+  { name: "Premium", price: "$150", title: "Visibility review", records: "Up to 30", delivery: "21 days", description: "A comprehensive profile and publication-record review with detailed visibility recommendations." },
 ];
 
 export default function ProfilePackageSelector() {

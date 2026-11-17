@@ -9,8 +9,8 @@ export const metadata = {
 
 const packages = [
   { name: "Basic", price: "$50", service: "Profile review", records: "Up to 10", delivery: "7 days" },
-  { name: "Standard", price: "$100", service: "Profile optimisation", records: "Up to 30", delivery: "14 days" },
-  { name: "Premium", price: "$150", service: "Visibility review", records: "Up to 60", delivery: "21 days" },
+  { name: "Standard", price: "$100", service: "Profile optimisation", records: "Up to 20", delivery: "14 days" },
+  { name: "Premium", price: "$150", service: "Visibility review", records: "Up to 30", delivery: "21 days" },
 ];
 
 const faqs = [
