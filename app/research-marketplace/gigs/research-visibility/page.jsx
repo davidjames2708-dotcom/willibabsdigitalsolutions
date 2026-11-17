@@ -7,9 +7,9 @@ export const metadata = {
 };
 
 const packages = [
-  { name: "Basic", price: "$50", service: "Citation readiness review", scope: "Review one article’s citations, references, and discoverability basics.", delivery: "5 days" },
-  { name: "Standard", price: "$150", service: "Research visibility plan", scope: "Citation readiness review plus a practical visibility and profile improvement plan.", delivery: "10 days" },
-  { name: "Premium", price: "$250", service: "Publication readiness support", scope: "Full review of manuscript presentation, profile readiness, references, and visibility plan.", delivery: "14 days" },
+  { name: "Basic", price: "$50", service: "Citation record review", scope: "Check one profile for duplicate records, missing publications, and citation-record issues.", records: "Up to 10", delivery: "5 days" },
+  { name: "Standard", price: "$150", service: "Google Scholar profile optimisation", scope: "Profile setup or optimisation, publication detail updates, duplicate cleanup, and discoverability guidance.", records: "Up to 30", delivery: "10 days" },
+  { name: "Premium", price: "$250", service: "Full research visibility review", scope: "Everything in Standard plus citation analysis, visibility reporting, publication metadata review, and profile recommendations.", records: "Up to 60", delivery: "14 days" },
 ];
 
 const faqs = [
@@ -39,7 +39,7 @@ export default function ResearchVisibilityGig() {
           <p><strong>Let's improve the visibility, organisation, and academic impact of your research!</strong></p>
           <p><Link href="/contact?project=Research%20visibility%20and%20citation%20readiness"><strong>Contact us</strong></Link> before placing an order so we can discuss your requirements and determine the most suitable service for your Google Scholar profile.</p>
         </section>
-        <section className="research-gig-content-section"><h2>Compare packages</h2><div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody><tr><th>Service</th>{packages.map((pkg) => <td key={pkg.name}><strong>{pkg.service}</strong><br />{pkg.scope}</td>)}</tr><tr><th>Article review</th>{packages.map((pkg) => <td key={pkg.name}>1 article</td>)}</tr><tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr></tbody></table></div></section>
+        <section className="research-gig-content-section"><h2>Compare packages</h2><div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody><tr><th>Service</th>{packages.map((pkg) => <td key={pkg.name}><strong>{pkg.service}</strong><br />{pkg.scope}</td>)}</tr><tr><th>Google Scholar profiles reviewed</th>{packages.map((pkg) => <td key={pkg.name}>1</td>)}</tr><tr><th>Publication records</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.records}</td>)}</tr><tr><th>Duplicate record cleanup</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 0 ? "Review only" : "Included"}</td>)}</tr><tr><th>Visibility report</th>{packages.map((pkg, index) => <td key={pkg.name}>{index === 2 ? "Included" : "Not included"}</td>)}</tr><tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr></tbody></table></div></section>
         <section className="research-gig-content-section research-faq" aria-labelledby="visibility-faq-title"><div className="research-faq-heading"><h2 id="visibility-faq-title">Frequently Asked Questions</h2><a href="#visibility-faq-title">See All</a></div><div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
       </div>
       <aside className="research-gig-order-card"><p className="research-gig-order-label">Packages from</p><strong className="research-gig-order-team">$50</strong><Link className="research-package-cta" href="/contact?project=Research%20visibility%20and%20citation%20readiness">Contact to order</Link></aside>
