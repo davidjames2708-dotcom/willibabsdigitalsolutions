@@ -138,6 +138,16 @@ export default function ResearchMarketplacePage() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/academic-consulting">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card">
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/thesis-research-support" aria-label="View professional thesis research support gig"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/thesis-research-support">I will provide professional thesis writing assistance, editing and proofreading</Link></h3>
+            <p>Ethical guidance for thesis structure, academic editing, research development, referencing, and formatting.</p>
+            <div className="research-gig-tags"><span>Thesis support</span><span>Academic editing</span><span>Research guidance</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/thesis-research-support">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
