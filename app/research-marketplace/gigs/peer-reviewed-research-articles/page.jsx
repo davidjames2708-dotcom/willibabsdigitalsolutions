@@ -65,7 +65,7 @@ export default function PeerReviewedResearchArticlesGig() {
           </tbody></table></div>
         </section>
         <section className="research-gig-content-section research-faq" aria-labelledby="peer-reviewed-faq-title">
-          <div className="research-faq-heading"><h2 id="peer-reviewed-faq-title">Frequently Asked Questions</h2><a href="#peer-reviewed-faq-title">See All</a></div>
+          <div className="research-faq-heading"><h2 id="peer-reviewed-faq-title">Frequently Asked Questions</h2></div>
           <div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
         </section>
       </div>
