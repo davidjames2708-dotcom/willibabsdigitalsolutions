@@ -1,14 +1,14 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import "./order.css";
 
 function clean(value, fallback = "") {
   return typeof value === "string" && value.trim() ? value.trim() : fallback;
 }
 
-export default function OrderPage() {
+function OrderForm() {
   const searchParams = useSearchParams();
   const [status, setStatus] = useState("");
   const [sending, setSending] = useState(false);
@@ -61,4 +61,8 @@ export default function OrderPage() {
       </form>
     </div>
   </main>;
+}
+
+export default function OrderPage() {
+  return <Suspense fallback={<main className="order-page"><section className="order-page-intro"><p className="eyebrow">Secure service request</p><h1>Preparing your order</h1><p>Please wait while we load your selected package.</p></section></main>}><OrderForm /></Suspense>;
 }
