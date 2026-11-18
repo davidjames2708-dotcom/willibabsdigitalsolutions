@@ -26,6 +26,8 @@ const counters = document.querySelectorAll("[data-count-to]");
 const portfolioButtons = document.querySelectorAll("[data-portfolio-tab]");
 const portfolioItems = document.querySelectorAll("[data-portfolio-item]");
 
+// Capture the click before Next.js handles the original fallback link. This
+// ensures every package button always opens the separate order flow.
 document.addEventListener("click", (event) => {
   const orderLink = event.target.closest("a.research-package-order");
   if (!orderLink) return;
@@ -37,7 +39,7 @@ document.addEventListener("click", (event) => {
   const delivery = document.querySelector(".research-package-price span")?.textContent?.trim() || "To be confirmed";
   const query = new URLSearchParams({ title, image, package: packageName, price, delivery });
   window.location.assign(`/order?${query.toString()}`);
-});
+}, true);
 
 const solutions = {
   website: {
