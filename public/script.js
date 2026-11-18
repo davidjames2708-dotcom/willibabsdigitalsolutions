@@ -26,6 +26,19 @@ const counters = document.querySelectorAll("[data-count-to]");
 const portfolioButtons = document.querySelectorAll("[data-portfolio-tab]");
 const portfolioItems = document.querySelectorAll("[data-portfolio-item]");
 
+document.addEventListener("click", (event) => {
+  const orderLink = event.target.closest("a.research-package-order");
+  if (!orderLink) return;
+  event.preventDefault();
+  const title = document.querySelector(".research-gig-detail-title h1")?.textContent?.trim() || "Willibabs service";
+  const image = document.querySelector(".research-gig-detail-cover img")?.getAttribute("src") || "/research-gig-image.png";
+  const packageName = document.querySelector(".research-package-tabs button[aria-selected='true']")?.textContent?.trim() || "Selected package";
+  const price = document.querySelector(".research-package-price strong")?.textContent?.trim() || "To be confirmed";
+  const delivery = document.querySelector(".research-package-price span")?.textContent?.trim() || "To be confirmed";
+  const query = new URLSearchParams({ title, image, package: packageName, price, delivery });
+  window.location.assign(`/order?${query.toString()}`);
+});
+
 const solutions = {
   website: {
     label: "Website project",
