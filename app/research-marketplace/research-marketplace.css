@@ -198,6 +198,8 @@
 @media (max-width:760px) {
   .research-gigs .research-gig-cover.research-gig-cover-full { aspect-ratio:auto; }
   .research-gigs .research-gig-cover.research-gig-cover-full img { height:auto; }
+  .research-gigs.research-gigs-third-row { display:grid; grid-template-columns:repeat(4,minmax(150px,1fr)); gap:10px; }
+  .research-gigs-third-row .research-gig-card { flex:none; min-width:0; }
   .research-gig-detail { overflow-x:hidden; }
   .research-gig-detail-layout { width:100%; min-width:0; }
   .research-gig-detail-main > .research-gig-content-section { width:100%; min-width:0; box-sizing:border-box; }
