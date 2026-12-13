@@ -196,6 +196,8 @@
 .research-faq summary::before { color:#08784e; content:"›"; font-size:1rem; font-weight:900; transition:transform 160ms ease; }
 .research-faq details[open] summary::before { transform:rotate(90deg); }
 @media (max-width:760px) {
+  .research-gigs .research-gig-cover.research-gig-cover-full { aspect-ratio:auto; }
+  .research-gigs .research-gig-cover.research-gig-cover-full img { height:auto; }
   .research-gig-detail { overflow-x:hidden; }
   .research-gig-detail-layout { width:100%; min-width:0; }
   .research-gig-detail-main > .research-gig-content-section { width:100%; min-width:0; box-sizing:border-box; }

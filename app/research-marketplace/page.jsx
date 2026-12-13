@@ -181,7 +181,7 @@ export default function ResearchMarketplacePage() {
           </div>
         </article>
         <article className="research-gig-card">
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/grant-writing" aria-label="View grant writing and grant proposal support gig"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></Link>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/grant-writing" aria-label="View grant writing and grant proposal support gig"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Business &amp; Consulting Services</span></div>
             <h3><Link href="/research-marketplace/gigs/grant-writing">I will do grant writing, grant proposals, grant research, and grant application</Link></h3>
@@ -191,7 +191,7 @@ export default function ResearchMarketplacePage() {
           </div>
         </article>
         <article className="research-gig-card">
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/scholar-visibility-strategy" aria-label="View Google Scholar research visibility strategy gig"><img src="/research-gig-image-14.png" alt="Google Scholar research visibility and profile strategy service artwork" /></Link>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/scholar-visibility-strategy" aria-label="View Google Scholar research visibility strategy gig"><img src="/research-gig-image-14.png" alt="Google Scholar research visibility and profile strategy service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/scholar-visibility-strategy">I will improve your Google Scholar research visibility and profile readiness</Link></h3>
@@ -201,7 +201,7 @@ export default function ResearchMarketplacePage() {
           </div>
         </article>
         <article className="research-gig-card">
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/journal-reviewer-applications" aria-label="View journal reviewer application support gig"><img src="/research-gig-image-15.png" alt="Journal reviewer profile and application support artwork" /></Link>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/journal-reviewer-applications" aria-label="View journal reviewer application support gig"><img src="/research-gig-image-15.png" alt="Journal reviewer profile and application support artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/journal-reviewer-applications">I will prepare your academic reviewer profile and journal reviewer applications</Link></h3>
@@ -211,7 +211,7 @@ export default function ResearchMarketplacePage() {
           </div>
         </article>
         <article className="research-gig-card">
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/google-scholar-journal-support" aria-label="View Google Scholar journal publication support gig"><img src="/research-gig-image-16.png" alt="Google Scholar journal publication support service artwork" /></Link>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/google-scholar-journal-support" aria-label="View Google Scholar journal publication support gig"><img src="/research-gig-image-16.png" alt="Google Scholar journal publication support service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/google-scholar-journal-support">I will provide Google Scholar journal publication support</Link></h3>
