@@ -4,7 +4,7 @@ export const metadata = {
   title: "Writing Samples | Willibabs Digital Solutions",
 };
 
-export default function WritingSamplesPage() {
+export default function WritingSamplesPage() { 
   return (
     <main>
     <section className="page-hero writing-hero">

@@ -1,4 +1,4 @@
-import PortfolioPageContent from "../../components/PortfolioPageContent";
+ import PortfolioPageContent from "../../components/PortfolioPageContent";
 import "./portfolio.css";
 
 export const metadata = {
