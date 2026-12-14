@@ -213,7 +213,7 @@ h3 {
   background: rgba(255,255,255,.55);
   border: 1px solid rgba(8,120,78,.08);
 }
-.nav-dropdown-menu > a {
+.nav-links .nav-dropdown-menu > a {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -221,7 +221,7 @@ h3 {
   padding: 9px 12px;
   border-radius: 12px;
   border: 1px solid rgba(8,120,78,.14);
-  color: var(--muted);
+  color: #15211b;
   font-size: .82rem;
   font-weight: 700;
   text-transform: none;
@@ -229,16 +229,16 @@ h3 {
   background: #fff;
   transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
-.nav-dropdown-menu > a:hover,
-.nav-dropdown-menu > a:focus-visible {
-  color: #065f3e;
+.nav-links .nav-dropdown-menu > a:hover,
+.nav-links .nav-dropdown-menu > a:focus-visible {
+  color: #15211b;
   background: #effaf4;
   border-color: rgba(8,120,78,.4);
   transform: translateY(-1px);
   box-shadow: 0 8px 18px rgba(8,120,78,.14);
 }
-.nav-dropdown-menu > a:hover .nav-drop-arrow,
-.nav-dropdown-menu > a:focus-visible .nav-drop-arrow { transform: translateX(3px); color: #08784e; }
+.nav-links .nav-dropdown-menu > a:hover .nav-drop-arrow,
+.nav-links .nav-dropdown-menu > a:focus-visible .nav-drop-arrow { transform: translateX(3px); color: #08784e; }
 
 .nav-drop-icon {
   display: inline-flex;
