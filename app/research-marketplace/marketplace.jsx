@@ -1,0 +1,246 @@
+"use client";
+
+import { useRef, useState } from "react";
+import Link from "next/link";
+import "./research-marketplace.css";
+
+
+export default function MarketplaceClient() {
+  const FILTERS = [
+    ["all", "All Categories"],
+    ["research", "Research & Academic Writing"],
+    ["writing", "Writing & Translation"],
+    ["editing", "Editing & Proofreading"],
+    ["citations", "Citations & Formatting"],
+    ["journal", "Journal Submission Support"]
+  ];
+  const [filter, setFilter] = useState("all");
+  const filterRef = useRef(null);
+  const matches = (...cats) => filter === "all" || cats.includes(filter);
+  const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
+  return (
+    <main className="research-marketplace">
+      <section className="research-marketplace-hero">
+        <div>
+          <p className="eyebrow">Research Services Marketplace</p>
+          <h1>Professional research and writing you can trust.</h1>
+          <p className="lead">Get thoughtful writing, editing, and document support for academic and professional work, with clear communication at every step.</p>
+          <form className="research-marketplace-search" action="/contact">
+            <label className="sr-only" htmlFor="research-service-search">Search research services</label>
+            <input id="research-service-search" name="project" placeholder="What research or writing support do you need?" />
+            <button type="submit" aria-label="Start a research service request">Search</button>
+          </form>
+          <nav className="research-marketplace-quick-links" aria-label="Popular research services">
+            <a href="#research-writing">Academic writing</a><a href="#editing">Editing</a><a href="#citations">Citations</a><a href="#journal-support">Journal support</a>
+          </nav>
+          <div className="research-payments-card" aria-label="Accepted payment methods">
+            <span className="research-payments-title">Payment methods</span>
+            <div className="research-payments-options">
+              <span className="research-payment-option"><img className="research-payoneer-logo" src="/payoneer-logo.png" alt="Payoneer" /> Payoneer</span>
+              <span className="research-payments-divider" aria-hidden="true"></span>
+              <span className="research-payment-option"><svg className="research-bank-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Zm2 2v4h3v-4H6Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Z" fill="currentColor"/></svg> Bank Transfer</span>
+            </div>
+            <span className="research-payments-note">International and local payment options</span>
+          </div>
+        </div>
+        <aside className="research-marketplace-promise">
+          <h2>Support you can work with</h2>
+          <ul><li>Clear scope and communication</li><li>Careful, human-led review</li><li>Confidential project handling</li><li>Timelines agreed in advance</li><li>International client collaboration</li></ul>
+        </aside>
+      </section>
+      <nav className="research-marketplace-category-nav" aria-label="Research service categories">
+        <a href="#editing">Writing &amp; Translation</a>
+        <a href="#research-writing">Research &amp; Academic Services</a>
+        <a href="/services">Business &amp; Consulting Services</a>
+        <a href="/services">AI &amp; Data Services</a>
+      </nav>
+      <section id="research-marketplace-categories" className="research-marketplace-categories" aria-labelledby="research-categories-title">
+        <h2 id="research-categories-title">Explore research services</h2>
+        <div>{[["✎","Research writing","research-writing"],["✓","Editing & proofreading","editing"],["§","Citations & references","citations"],["▤","Journal formatting","journal-support"],["⌕","Literature reviews","research-writing"],["▣","Reports & documents","research-writing"],["↗","Submission checks","journal-support"]].map(([icon,label,id])=><a href={`#${id}`} key={label}><span aria-hidden="true">{icon}</span><strong>{label}</strong><b aria-hidden="true">→</b></a>)}</div>
+      </section>
+      <section className="research-marketplace-featured" aria-labelledby="research-featured-title">
+        <h2 id="research-featured-title">Best of Willibabs Digital Solutions</h2>
+        <p>Discover trusted research and academic support from our experienced team.</p>
+      </section>
+      <section className="research-marketplace-filters" aria-label="Browse research service categories">
+        <details className="research-category-filter" ref={filterRef}>
+          <summary>{activeLabel} <span aria-hidden="true">⌄</span></summary>
+          <div>
+            {FILTERS.map(([key, label]) => (
+              <button key={key} type="button" className={key === filter ? "active" : ""} onClick={() => { setFilter(key); filterRef.current?.removeAttribute("open"); }}>{label}</button>
+            ))}
+          </div>
+        </details>
+      </section>
+      <section className="research-gigs" hidden={!matches("journal","research","citations")} aria-label="Research service gig">
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/article-submission-support" aria-label="View research article and journal submission support gig"><img src="/research-gig-image.png" alt="Research article and Google Scholar publication support gig artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/article-submission-support">I will write and publish article in Google Scholar indexed journal</Link></h3>
+            <p>Manuscript development, editing, journal research, formatting, and submission preparation based on your research.</p>
+            <div className="research-gig-tags"><span>Research writing</span><span>Editing</span><span>Journal support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/article-submission-support">View gig <span aria-hidden="true">→</span></Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/scopus-publication" aria-label="View Scopus and Web of Science publication gig"><img src="/research-gig-image-2.png" alt="Scopus, Web of Science, and academic publication service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/scopus-publication">I will write and publish your article in Scopus or Web of Science journals</Link></h3>
+            <p>Academic writing, article submission, and publication support across multiple research fields.</p>
+            <div className="research-gig-tags"><span>Scopus</span><span>Web of Science</span><span>Academic writing</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/research-marketplace/gigs/scopus-publication">View gig →</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/google-scholar-research-articles" aria-label="View Google Scholar research articles gig"><img src="/research-gig-image-3.png" alt="Google Scholar research article publication service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/google-scholar-research-articles">I will write and publish research articles in Google Scholar Indexed Journals</Link></h3>
+            <p>Research article writing, editing, journal selection, and publication support.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>Research articles</span><span>Journal support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$80</strong></span><Link href="/research-marketplace/gigs/google-scholar-research-articles">View gig →</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/research-visibility" aria-label="View research visibility and citation readiness gig"><img src="/research-gig-image-4.png" alt="Research visibility and citation readiness service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/research-visibility">I will improve your research visibility and citation readiness</Link></h3>
+            <p>Ethical support for discoverability, citation practices, profile readiness, and journal preparation.</p>
+            <div className="research-gig-tags"><span>Research visibility</span><span>Citation readiness</span><span>Profile support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/research-visibility">View gig →</Link></div>
+          </div>
+        </article>
+      </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("research","editing")} aria-label="More research service gigs">
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/peer-reviewed-research-articles" aria-label="View peer-reviewed research article writing and editing gig"><img src="/research-gig-image-5.png" alt="Professional research article writing and publication support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">I will write and edit research articles for peer-reviewed journals</Link></h3>
+            <p>Research writing, academic editing, journal selection, manuscript formatting, and submission support.</p>
+            <div className="research-gig-tags"><span>Research writing</span><span>Academic editing</span><span>Journal support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/google-scholar-researchgate-profiles" aria-label="View Google Scholar and ResearchGate profile optimisation gig"><img src="/research-gig-image-6.jpeg" alt="Google Scholar and ResearchGate research visibility service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">I will optimize your Google Scholar and ResearchGate profiles for research visibility</Link></h3>
+            <p>Ethical profile optimisation, publication organisation, metadata verification, and research visibility support.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>ResearchGate</span><span>Profile support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="editing" hidden={!matches("editing")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/editing-proofreading" aria-label="View professional editing and proofreading gig"><img src="/research-gig-image-7.png" alt="Professional editing and proofreading service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
+            <h3><Link href="/research-marketplace/gigs/editing-proofreading">I will proofread and edit your documents for grammar and clarity</Link></h3>
+            <p>Careful editing and proofreading to improve clarity, readability, consistency, and professional presentation.</p>
+            <div className="research-gig-tags"><span>Proofreading</span><span>Editing</span><span>Document review</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/academic-consulting" aria-label="View professional academic consulting gig"><img src="/research-gig-image-8.png" alt="Professional academic consulting service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/academic-consulting">I will provide professional academic consulting research support services</Link></h3>
+            <p>Tailored support for research projects, proposals, literature reviews, methodology, and academic writing.</p>
+            <div className="research-gig-tags"><span>Academic consulting</span><span>Research support</span><span>Methodology</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/academic-consulting">View gig</Link></div>
+          </div>
+        </article>
+      </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("research","journal","citations")} aria-label="Additional research service gigs">
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/thesis-research-support" aria-label="View professional thesis research support gig"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/thesis-research-support">I will provide professional thesis writing assistance, editing and proofreading</Link></h3>
+            <p>Ethical guidance for thesis structure, academic editing, research development, referencing, and formatting.</p>
+            <div className="research-gig-tags"><span>Thesis support</span><span>Academic editing</span><span>Research guidance</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/thesis-research-support">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/scientific-research-paper" aria-label="View scientific research paper writing and editing gig"><img src="/research-gig-image-10.png" alt="Scientific research paper writing and editing service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/scientific-research-paper">I will write and edit your scientific research paper</Link></h3>
+            <p>Scientific manuscript development, academic editing, formatting, literature review support, and referencing.</p>
+            <div className="research-gig-tags"><span>Scientific writing</span><span>Academic editing</span><span>Formatting</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/scientific-research-paper">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/springer-nature-manuscript" aria-label="View Springer Nature manuscript support gig"><img src="/research-gig-image-11.png" alt="Springer Nature manuscript writing and formatting support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/springer-nature-manuscript">I will assist with Springer Nature manuscript writing</Link></h3>
+            <p>Manuscript editing, journal selection research, formatting, and submission preparation for Springer Nature journals.</p>
+            <div className="research-gig-tags"><span>Springer Nature</span><span>Manuscript editing</span><span>Journal support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$70</strong></span><Link href="/research-marketplace/gigs/springer-nature-manuscript">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/academic-manuscript-formatting" aria-label="View academic manuscript writing and formatting gig"><img src="/research-gig-image-12.png" alt="Academic research manuscript writing and formatting service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/academic-manuscript-formatting">I will write and format your academic research manuscript</Link></h3>
+            <p>Academic manuscript writing support, editing, literature review development, formatting, and referencing.</p>
+            <div className="research-gig-tags"><span>Manuscript writing</span><span>Journal formatting</span><span>Referencing</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$40</strong></span><Link href="/research-marketplace/gigs/academic-manuscript-formatting">View gig</Link></div>
+          </div>
+        </article>
+      </section>
+      <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal")} aria-label="Additional research service gigs">
+        <article className="research-gig-card" data-category="writing" hidden={!matches("writing")}>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/grant-writing" aria-label="View grant writing and grant proposal support gig"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Business &amp; Consulting Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/grant-writing">I will do grant writing, grant proposals, grant research, and grant application</Link></h3>
+            <p>Tailored grant research, proposal development, application support, budget preparation, and funder-alignment guidance.</p>
+            <div className="research-gig-tags"><span>Grant writing</span><span>Grant research</span><span>Funding support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/grant-writing">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/scholar-visibility-strategy" aria-label="View Google Scholar research visibility strategy gig"><img src="/research-gig-image-14.png" alt="Google Scholar research visibility and profile strategy service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/scholar-visibility-strategy">I will improve your Google Scholar research visibility and profile readiness</Link></h3>
+            <p>Ethical support for profile accuracy, publication discoverability, research dissemination, and impact reporting.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>Research visibility</span><span>Impact strategy</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/research-marketplace/gigs/scholar-visibility-strategy">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/journal-reviewer-applications" aria-label="View journal reviewer application support gig"><img src="/research-gig-image-15.png" alt="Journal reviewer profile and application support artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/journal-reviewer-applications">I will prepare your academic reviewer profile and journal reviewer applications</Link></h3>
+            <p>Reviewer profile optimisation, publisher-specific application guidance, and journal-matching research.</p>
+            <div className="research-gig-tags"><span>Reviewer profile</span><span>Journal applications</span><span>Academic CV</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/research-marketplace/gigs/journal-reviewer-applications">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+          <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/google-scholar-journal-support" aria-label="View Google Scholar journal publication support gig"><img src="/research-gig-image-16.png" alt="Google Scholar journal publication support service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/google-scholar-journal-support">I will provide Google Scholar journal publication support</Link></h3>
+            <p>Research paper editing, journal selection research, academic referencing, and submission preparation support.</p>
+            <div className="research-gig-tags"><span>Google Scholar</span><span>Journal support</span><span>Manuscript preparation</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/google-scholar-journal-support">View gig</Link></div>
+          </div>
+        </article>
+      </section>
+      <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
+    </main>
+  );
+}

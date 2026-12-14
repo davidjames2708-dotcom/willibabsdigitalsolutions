@@ -43,8 +43,9 @@
 .research-category-filter summary::-webkit-details-marker { display:none; }
 .research-category-filter[open] summary { border-color:#91cbb0; background:#f4fcf7; }
 .research-category-filter > div { position:absolute; top:calc(100% + 5px); left:0; display:grid; width:max(100%,280px); max-height:300px; overflow-y:auto; padding:6px; border:1px solid #d8dee8; border-radius:7px; background:#fff; box-shadow:0 10px 28px rgba(16,24,40,.15); }
-.research-category-filter > div a { padding:8px 10px; border-radius:4px; color:#243247; font-size:.82rem; }
-.research-category-filter > div a:hover,.research-category-filter > div a:focus-visible { color:#08784e; background:#eefaf3; }
+.research-category-filter > div a,.research-category-filter > div button { padding:8px 10px; border:0; border-radius:4px; color:#243247; background:none; font:inherit; font-size:.82rem; text-align:left; cursor:pointer; }
+.research-category-filter > div a:hover,.research-category-filter > div a:focus-visible,.research-category-filter > div button:hover,.research-category-filter > div button:focus-visible { color:#08784e; background:#eefaf3; }
+.research-category-filter > div button.active { color:#08784e; background:#eefaf3; font-weight:750; }
 .research-marketplace-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
 .research-marketplace-grid article { display:flex; min-height:240px; flex-direction:column; align-items:flex-start; padding:26px; border:1px solid var(--line); border-radius:16px; background:#fff; box-shadow:0 14px 35px rgba(16,24,40,.06); }
 .research-marketplace-grid article > span { display:grid; width:38px; height:38px; place-items:center; margin-bottom:18px; border-radius:12px; color:#06784e; background:#e2fbef; font-size:.75rem; font-weight:900; }
