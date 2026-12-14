@@ -294,6 +294,18 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("editing","books")} aria-label="Additional writing and editing gigs">
+        <article className="research-gig-card" data-category="editing" hidden={!matches("editing","books")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/christian-book-editing" aria-label="View Christian book editing and proofreading gig"><img src="/research-gig-image-22.png" alt="Christian book editing and proofreading service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/christian-book-editing">I will edit and proofread your Christian book or manuscript</Link></h3>
+            <p>Careful editing and proofreading for Christian books, devotionals, Bible studies, prayer journals, and faith-based manuscripts.</p>
+            <div className="research-gig-tags"><span>Christian books</span><span>Proofreading</span><span>Copy editing</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/christian-book-editing">View gig</Link></div>
+          </div>
+        </article>
+      </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
   );
