@@ -28,9 +28,13 @@ export default function Footer() {
           <nav className="footer-links" aria-label="Marketplace categories">
             <h2>Categories</h2>
             <Link href="/research-marketplace?cat=research">Research &amp; Academic Writing</Link>
+            <Link href="/research-marketplace?cat=writing">Writing &amp; Translation</Link>
             <Link href="/research-marketplace?cat=editing">Editing &amp; Proofreading</Link>
             <Link href="/research-marketplace?cat=citations">Citations &amp; Formatting</Link>
             <Link href="/research-marketplace?cat=journal">Journal Submission Support</Link>
+            <Link href="/research-marketplace?cat=data">Data Analysis</Link>
+            <Link href="/research-marketplace?cat=books">Book Editing</Link>
+            <Link href="/research-marketplace?cat=manuscript">Manuscript Publishing</Link>
             <Link href="/research-marketplace?cat=resume">Resume Writing</Link>
           </nav>
 
