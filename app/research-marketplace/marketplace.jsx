@@ -252,7 +252,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
 </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("citations","research","writing","books")} aria-label="Additional research service gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("citations","research","writing","books","resume")} aria-label="Additional research service gigs">
         <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/apa7-citations-formatting" aria-label="View APA 7 citations, references, and formatting gig"><img src="/research-gig-image-17.jpg" alt="APA 7 citations, references, and formatting service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -281,6 +281,16 @@ export default function MarketplaceClient() {
             <p>Medical and nursing content writing, book editing, proofreading, ebook writing, and professional book interior design and formatting.</p>
             <div className="research-gig-tags"><span>Medical writing</span><span>Book editing</span><span>Ebook interiors</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/medical-writing-book-editing">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="resume" hidden={!matches("resume","writing")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/resume-writing" aria-label="View professional resume writing, cover letter, and LinkedIn optimization gig"><img src="/research-gig-image-21.png" alt="Professional resume writing, cover letter, and LinkedIn optimization service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Career &amp; Professional Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/resume-writing">I will write professional resumes, cover letters and optimize LinkedIn</Link></h3>
+            <p>ATS-friendly resume and CV writing, customized cover letters, LinkedIn profile optimization, and career document formatting.</p>
+            <div className="research-gig-tags"><span>Resume writing</span><span>Cover letters</span><span>LinkedIn</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/resume-writing">View gig</Link></div>
           </div>
         </article>
       </section>
