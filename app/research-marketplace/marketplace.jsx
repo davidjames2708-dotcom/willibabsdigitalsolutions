@@ -64,7 +64,7 @@ export default function MarketplaceClient() {
       </section>
       <section className="research-marketplace-filters" aria-label="Browse research service categories">
         <details className="research-category-filter" ref={filterRef}>
-          <summary>{activeLabel} <span aria-hidden="true">⌄</span></summary>
+          <summary>{activeLabel} <svg className="research-filter-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.2 8 10.2 12 6.2" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></summary>
           <div>
             {FILTERS.map(([key, label]) => (
               <button key={key} type="button" className={key === filter ? "active" : ""} onClick={() => { setFilter(key); filterRef.current?.removeAttribute("open"); }}>{label}</button>
