@@ -64,7 +64,7 @@ export default function MarketplaceClient() {
           ["Literature reviews","research-writing","#7c3aed",<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M15 15l5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>],
           ["Reports & documents","research-writing","#2563eb",<svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/><path d="M13.5 3v4.5H18M9 12h6M9 15.5h6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>],
           ["Submission checks","journal-support","#e11d48",<svg viewBox="0 0 24 24"><path d="M21 3 3 10.8l6.8 2.2m0 0L12 19.8 21 3zm-11.2 10L21 3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>]
-        ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong><b aria-hidden="true">→</b></a>)}</div>
+        ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong></a>)}</div>
       </section>
       <section className="research-marketplace-featured" aria-labelledby="research-featured-title">
         <h2 id="research-featured-title">Best of Willibabs Digital Solutions</h2>
