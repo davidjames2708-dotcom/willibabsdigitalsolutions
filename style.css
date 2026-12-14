@@ -3837,6 +3837,16 @@ textarea:focus {
   box-shadow: 0 12px 24px rgba(20, 150, 80, 0.45);
 }
 
+.footer-phones {
+  font-size: .78rem;
+  line-height: 1.7;
+}
+.footer-phones a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .footer-bottom {
   min-height: 64px;
   display: flex;
