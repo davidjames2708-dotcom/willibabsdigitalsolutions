@@ -3810,6 +3810,33 @@ textarea:focus {
   color: rgba(255, 255, 255, 0.85);
 }
 
+.footer-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin: 6px 0 10px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2bd46b, #1eb85a);
+  color: #fff;
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  box-shadow: 0 8px 18px rgba(20, 150, 80, 0.35);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.footer-whatsapp svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+.footer-whatsapp:hover,
+.footer-whatsapp:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(20, 150, 80, 0.45);
+}
+
 .footer-bottom {
   min-height: 64px;
   display: flex;
