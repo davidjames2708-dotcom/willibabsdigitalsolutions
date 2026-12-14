@@ -44,13 +44,13 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: #b42318;
+  background: #14286e;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   transition: box-shadow 180ms ease, background-color 180ms ease;
 }
 
 .site-header.is-scrolled {
-  background: #981b12;
+  background: #0e1c4e;
   box-shadow: 0 12px 32px rgba(16, 24, 40, 0.18);
 }
 
@@ -474,8 +474,8 @@ h3 {
 
 .button.primary {
   color: var(--white);
-  background: #b42318;
-  box-shadow: 0 14px 30px rgba(180, 35, 24, 0.24);
+  background: #1d6ff2;
+  box-shadow: 0 14px 30px rgba(29, 111, 242, 0.26);
 }
 
 .button.secondary {
@@ -491,13 +491,13 @@ h3 {
 
 .button.primary:hover,
 .button.primary:focus-visible {
-  background: #981b12;
-  box-shadow: 0 18px 34px rgba(180, 35, 24, 0.28);
+  background: #1559c9;
+  box-shadow: 0 18px 34px rgba(29, 111, 242, 0.32);
 }
 
 .button.secondary:hover,
 .button.secondary:focus-visible {
-  border-color: rgba(180, 35, 24, 0.32);
+  border-color: rgba(29, 111, 242, 0.4);
   box-shadow: 0 12px 26px rgba(16, 24, 40, 0.08);
 }
 
@@ -4378,8 +4378,8 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #0f2c52;
-    background: rgba(255, 255, 255, 0.55);
+    color: #1559c9;
+    background: rgba(29, 111, 242, 0.1);
     border-radius: 10px;
   }
 
@@ -4539,8 +4539,8 @@ textarea:focus {
   .nav-dropdown[open] summary,
   .nav-dropdown summary:hover,
   .nav-dropdown summary:focus-visible {
-    color: #0f2c52;
-    background: rgba(255, 255, 255, 0.55);
+    color: #1559c9;
+    background: rgba(29, 111, 242, 0.1);
   }
 
   .nav-dropdown-menu {
@@ -4560,8 +4560,8 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #0f2c52;
-    background: rgba(255, 255, 255, 0.55);
+    color: #1559c9;
+    background: rgba(29, 111, 242, 0.1);
     border-radius: 10px;
   }
 
