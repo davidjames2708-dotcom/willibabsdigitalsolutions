@@ -261,7 +261,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
         <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/medical-research-writing" aria-label="View medical articles, research papers, and nursing writing gig"><img src="/research-gig-image-18.png" alt="Medical articles, research papers, and nursing content writing service artwork" /></Link>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/medical-research-writing" aria-label="View medical articles, research papers, and nursing writing gig"><img src="/research-gig-image-19.png" alt="Medical articles, research papers, and nursing content writing service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/medical-research-writing">I will write medical articles, research papers, reviews, scientific and nursing research papers</Link></h3>

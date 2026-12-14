@@ -28,7 +28,7 @@ export default function MedicalResearchWritingGig() {
     <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>›</span><Link href="/research-marketplace">Research Marketplace</Link><span>›</span><span>Research &amp; Academic Writing</span></nav>
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
-        <div className="research-gig-detail-cover"><img src="/research-gig-image-18.png" alt="Medical articles, research papers, and nursing content writing service artwork" /></div>
+        <div className="research-gig-detail-cover"><img src="/research-gig-image-19.png" alt="Medical articles, research papers, and nursing content writing service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will write medical articles, research papers, reviews, scientific and nursing research papers</h1></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
