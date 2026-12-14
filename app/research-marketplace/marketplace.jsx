@@ -208,6 +208,16 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$40</strong></span><Link href="/research-marketplace/gigs/academic-manuscript-formatting">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/apa7-citations-formatting" aria-label="View APA 7 citations, references, and formatting gig"><img src="/research-gig-image-17.jpg" alt="APA 7 citations, references, and formatting service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/apa7-citations-formatting">I will fix APA 7 citations, references, and formatting</Link></h3>
+            <p>APA 7th Edition paper formatting, in-text citation correction, reference list formatting, and academic document presentation.</p>
+            <div className="research-gig-tags"><span>APA 7 formatting</span><span>Citations</span><span>References</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$10</strong></span><Link href="/research-marketplace/gigs/apa7-citations-formatting">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal","manuscript")} aria-label="Additional research service gigs">
         <article className="research-gig-card" data-category="writing" hidden={!matches("writing")}>
