@@ -15,7 +15,8 @@ export default function MarketplaceClient() {
     ["journal", "Journal Submission Support"],
     ["data", "Data Analysis"],
     ["books", "Book Editing"],
-    ["manuscript", "Manuscript Publishing"]
+    ["manuscript", "Manuscript Publishing"],
+    ["resume", "Resume Writing"]
   ];
   const [filter, setFilter] = useState("all");
   const filterRef = useRef(null);
