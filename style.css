@@ -159,24 +159,40 @@ h3 {
   white-space: nowrap;
 }
 .nav-dropdown summary::-webkit-details-marker { display: none; }
-.nav-dropdown summary::after { content: "⌄"; font-size: .9em; }
+.nav-dropdown summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-left: 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  border-radius: 1px;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 220ms ease;
+}
+.nav-dropdown[open] summary::after { transform: rotate(225deg) translateY(-2px); }
 .nav-dropdown[open] summary,
 .nav-dropdown summary:hover,
 .nav-dropdown summary:focus-visible { color: #fff; background: rgba(255,255,255,.12); outline: none; }
+@keyframes navDropIn {
+  from { opacity: 0; transform: translateY(-6px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
 .nav-dropdown-menu {
   position: absolute;
   z-index: 30;
   top: 100%;
   right: 0;
   display: grid;
-  gap: 4px;
+  gap: 6px;
   width: max-content;
-  min-width: 300px;
-  padding: 8px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: var(--shadow);
+  min-width: 340px;
+  padding: 10px;
+  border: 1px solid rgba(8,120,78,.16);
+  border-radius: 16px;
+  background: linear-gradient(165deg, #ffffff 0%, #f4fbf7 60%, #eaf6f0 100%);
+  box-shadow: 0 18px 44px rgba(4, 44, 30, .18), 0 2px 8px rgba(4, 44, 30, .08);
+  animation: navDropIn 180ms ease;
 }
 @media (min-width: 1101px) {
   details.nav-dropdown > .nav-dropdown-menu { display: grid !important; }
@@ -185,32 +201,78 @@ h3 {
 .nav-dropdown:hover > .nav-dropdown-menu,
 .nav-dropdown:focus-within > .nav-dropdown-menu { display: grid; }
 .nav-dropdown-menu .nav-links-static {
-  justify-content: space-between;
-  min-height: 48px;
-  padding: 8px 10px;
+  justify-content: flex-start;
+  gap: 12px;
+  min-height: 56px;
+  padding: 9px 12px;
+  border-radius: 12px;
   color: var(--muted);
   font-size: .82rem;
   text-transform: none;
   white-space: normal;
+  background: rgba(255,255,255,.55);
+  border: 1px solid rgba(8,120,78,.08);
 }
 .nav-dropdown-menu > a {
   display: flex;
   align-items: center;
-  min-height: 48px;
-  padding: 8px 10px;
-  border-radius: 8px;
+  gap: 12px;
+  min-height: 56px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(8,120,78,.14);
   color: var(--muted);
   font-size: .82rem;
   font-weight: 700;
   text-transform: none;
   white-space: normal;
+  background: #fff;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
 .nav-dropdown-menu > a:hover,
-.nav-dropdown-menu > a:focus-visible { color: #08784e; background: #effaf4; }
+.nav-dropdown-menu > a:focus-visible {
+  color: #065f3e;
+  background: #effaf4;
+  border-color: rgba(8,120,78,.4);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(8,120,78,.14);
+}
+.nav-dropdown-menu > a:hover .nav-drop-arrow,
+.nav-dropdown-menu > a:focus-visible .nav-drop-arrow { transform: translateX(3px); color: #08784e; }
+
+.nav-drop-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+.nav-drop-icon svg { width: 18px; height: 18px; }
+.nav-drop-icon-web { color: #4a54c4; background: linear-gradient(135deg, #eef0ff, #dfe4ff); }
+.nav-drop-icon-software { color: #0e7490; background: linear-gradient(135deg, #e6f7fb, #d3eef6); }
+.nav-drop-icon-research { color: #08784e; background: linear-gradient(135deg, #e8f7ef, #d2f0e0); }
+
+.nav-drop-text { display: grid; gap: 2px; flex: 1; }
+.nav-drop-text strong { color: inherit; font-size: .82rem; font-weight: 800; line-height: 1.25; }
+.nav-drop-text em { font-style: normal; font-size: .68rem; font-weight: 600; opacity: .62; line-height: 1.3; }
+
+.nav-drop-arrow {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: rgba(8,120,78,.5);
+  transition: transform 160ms ease, color 160ms ease;
+}
+.nav-drop-arrow svg { width: 16px; height: 16px; }
 .nav-dropdown-menu .nav-coming-soon {
   flex-shrink: 0;
-  border-color: rgba(180,35,24,.2);
-  color: #b42318;
+  padding: 4px 8px;
+  border: 1px solid rgba(180,118,10,.28);
+  background: linear-gradient(135deg, #fff7e6, #ffefd0);
+  color: #92600a;
+  font-size: .56rem;
+  border-radius: 999px;
 }
 
 .nav-links a:hover,
