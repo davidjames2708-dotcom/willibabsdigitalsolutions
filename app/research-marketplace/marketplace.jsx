@@ -209,7 +209,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal","manuscript","research")} aria-label="Additional research service gigs">
+      <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal","manuscript","research","books")} aria-label="Additional research service gigs">
         <article className="research-gig-card" data-category="writing" hidden={!matches("writing")}>
           <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/grant-writing" aria-label="View grant writing and grant proposal support gig"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -268,6 +268,16 @@ export default function MarketplaceClient() {
             <p>Medical article writing, scientific research papers, review articles, and nursing research content — well-researched and properly referenced.</p>
             <div className="research-gig-tags"><span>Medical writing</span><span>Nursing research</span><span>Scientific papers</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$10</strong></span><Link href="/research-marketplace/gigs/medical-research-writing">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="writing" hidden={!matches("writing","books")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/medical-writing-book-editing" aria-label="View medical writing, book editing, and ebook interior design gig"><img src="/research-gig-image-20.png" alt="Medical writing, book editing, and publishing services artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/medical-writing-book-editing">I will write medical content, edit books, and design ebook interiors</Link></h3>
+            <p>Medical and nursing content writing, book editing, proofreading, ebook writing, and professional book interior design and formatting.</p>
+            <div className="research-gig-tags"><span>Medical writing</span><span>Book editing</span><span>Ebook interiors</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/medical-writing-book-editing">View gig</Link></div>
           </div>
         </article>
       </section>
