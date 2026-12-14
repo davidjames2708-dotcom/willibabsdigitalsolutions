@@ -3790,6 +3790,26 @@ textarea:focus {
   line-height: 1.5;
 }
 
+.footer-marketplace-payments {
+  margin-bottom: 10px;
+  font-size: .8rem;
+}
+.footer-marketplace-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+.footer-marketplace-trust span {
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .footer-bottom {
   min-height: 64px;
   display: flex;

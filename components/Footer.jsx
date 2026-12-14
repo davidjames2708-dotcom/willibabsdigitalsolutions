@@ -1,9 +1,73 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export default function Footer() {
+  const pathname = usePathname();
+  const isMarketplace = pathname?.startsWith("/research-marketplace");
   return (
     <footer className="footer">
       <div className="footer-shell">
+        {isMarketplace ? <>
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Link className="footer-logo" href="/research-marketplace" aria-label="Willibabs Research Marketplace home">
+              <span>WD</span>
+              <strong>Research<br />Marketplace</strong>
+            </Link>
+            <p>Professional academic, writing, and career services for clients worldwide.</p>
+            <p className="footer-marketplace-payments"><strong>Payments:</strong> Payoneer&nbsp;|&nbsp;Bank Transfer</p>
+            <div className="footer-marketplace-trust" role="group" aria-label="Service promises">
+              <span>100% original work</span>
+              <span>Worldwide clients</span>
+              <span>Replies within 24 hours</span>
+            </div>
+          </div>
+
+          <nav className="footer-links" aria-label="Marketplace categories">
+            <h2>Categories</h2>
+            <Link href="/research-marketplace?cat=research">Research &amp; Academic Writing</Link>
+            <Link href="/research-marketplace?cat=editing">Editing &amp; Proofreading</Link>
+            <Link href="/research-marketplace?cat=citations">Citations &amp; Formatting</Link>
+            <Link href="/research-marketplace?cat=journal">Journal Submission Support</Link>
+            <Link href="/research-marketplace?cat=resume">Resume Writing</Link>
+          </nav>
+
+          <nav className="footer-links" aria-label="Popular gigs">
+            <h2>Popular Gigs</h2>
+            <Link href="/research-marketplace/gigs/apa7-citations-formatting">APA 7 Citations &amp; Formatting</Link>
+            <Link href="/research-marketplace/gigs/resume-writing">Resume &amp; LinkedIn Writing</Link>
+            <Link href="/research-marketplace/gigs/medical-research-writing">Medical &amp; Nursing Writing</Link>
+            <Link href="/research-marketplace/gigs/thesis-research-support">Thesis &amp; Dissertation Support</Link>
+            <Link href="/research-marketplace/gigs/christian-book-editing">Christian Book Editing</Link>
+          </nav>
+
+          <div className="footer-contact">
+            <h2>Order Support</h2>
+            <Link href="/research-marketplace">Browse all gigs</Link>
+            <Link href="/contact?project=Research%20marketplace%20order">Contact before ordering</Link>
+            <a className="footer-email" href="mailto:info@willibabsdigitalsolutions.com">
+              info@willibabsdigitalsolutions.com
+            </a>
+            <p>Share your requirements and deadline — we confirm scope before you pay.</p>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <div className="footer-bottom-info">
+            <p>&copy; 2026 Willibabs Digital Solutions. All rights reserved.</p>
+            <nav className="footer-legal-links" aria-label="Legal information">
+              <Link href="/privacy-policy">Privacy Policy</Link>
+              <Link href="/terms-of-service">Terms of Service</Link>
+            </nav>
+          </div>
+          <div className="footer-bottom-actions">
+            <span>Research Marketplace by Willibabs</span>
+            <Link className="button primary" href="/research-marketplace">Browse Gigs</Link>
+          </div>
+        </div>
+        </> : <>
         <div className="footer-main">
           <div className="footer-brand">
             <Link className="footer-logo" href="/" aria-label="Willibabs Digital Solutions home">
@@ -69,6 +133,7 @@ export default function Footer() {
             <Link className="button primary" href="/contact">Start a Project</Link>
           </div>
         </div>
+        </>}
       </div>
     </footer>
   );

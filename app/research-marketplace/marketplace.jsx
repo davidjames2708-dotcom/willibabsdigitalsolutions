@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import "./research-marketplace.css";
 
@@ -20,6 +20,11 @@ export default function MarketplaceClient() {
   ];
   const [filter, setFilter] = useState("all");
   const filterRef = useRef(null);
+
+  useEffect(() => {
+    const cat = new URLSearchParams(window.location.search).get("cat");
+    if (cat && FILTERS.some(([key]) => key === cat)) setFilter(cat);
+  }, []);
   const matches = (...cats) => filter === "all" || cats.includes(filter);
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
