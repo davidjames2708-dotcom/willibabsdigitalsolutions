@@ -24,6 +24,10 @@ export default function MarketplaceClient() {
   useEffect(() => {
     const cat = new URLSearchParams(window.location.search).get("cat");
     if (cat && FILTERS.some(([key]) => key === cat)) setFilter(cat);
+    if (window.location.hash === "#gigs") {
+      if (!cat) setFilter("all");
+      document.getElementById("gigs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }, []);
   const matches = (...cats) => filter === "all" || cats.includes(filter);
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
@@ -75,7 +79,7 @@ export default function MarketplaceClient() {
           ["Submission checks","journal-support","#e11d48",<svg viewBox="0 0 24 24"><path d="M21 3 3 10.8l6.8 2.2m0 0L12 19.8 21 3zm-11.2 10L21 3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>]
         ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong></a>)}</div>
       </section>
-      <section className="research-marketplace-featured" aria-labelledby="research-featured-title">
+      <section id="gigs" className="research-marketplace-featured" aria-labelledby="research-featured-title">
         <h2 id="research-featured-title">Best of Willibabs Digital Solutions</h2>
         <p>Discover trusted research and academic support from our experienced team.</p>
       </section>

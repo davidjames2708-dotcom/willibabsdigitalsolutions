@@ -53,7 +53,7 @@ export default function Footer() {
 
           <div className="footer-contact">
             <h2>Order Support</h2>
-            <Link href="/research-marketplace">Browse all gigs</Link>
+            <Link href="/research-marketplace#gigs">Browse all gigs</Link>
             <Link href="/contact?project=Research%20marketplace%20order">Contact before ordering</Link>
             <a className="footer-email" href="mailto:info@willibabsdigitalsolutions.com">
               info@willibabsdigitalsolutions.com
@@ -72,7 +72,7 @@ export default function Footer() {
           </div>
           <div className="footer-bottom-actions">
             <span>Research Marketplace by Willibabs</span>
-            <Link className="button primary" href="/research-marketplace">Browse Gigs</Link>
+            <Link className="button primary" href="/research-marketplace#gigs">Browse Gigs</Link>
           </div>
         </div>
         </> : <>
