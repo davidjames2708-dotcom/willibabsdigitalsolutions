@@ -40,11 +40,15 @@ export default function Footer() {
 
           <nav className="footer-links" aria-label="Popular gigs">
             <h2>Popular Gigs</h2>
-            <Link href="/research-marketplace/gigs/apa7-citations-formatting">APA 7 Citations &amp; Formatting</Link>
-            <Link href="/research-marketplace/gigs/resume-writing">Resume &amp; LinkedIn Writing</Link>
-            <Link href="/research-marketplace/gigs/medical-research-writing">Medical &amp; Nursing Writing</Link>
             <Link href="/research-marketplace/gigs/thesis-research-support">Thesis &amp; Dissertation Support</Link>
-            <Link href="/research-marketplace/gigs/christian-book-editing">Christian Book Editing</Link>
+            <Link href="/research-marketplace/gigs/springer-nature-manuscript">Springer Nature Manuscript</Link>
+            <Link href="/research-marketplace/gigs/scopus-publication">Scopus Publication Support</Link>
+            <Link href="/research-marketplace/gigs/article-submission-support">Journal Article Submission</Link>
+            <Link href="/research-marketplace/gigs/grant-writing">Grant Writing &amp; Applications</Link>
+            <Link href="/research-marketplace/gigs/research-visibility">Google Scholar &amp; Citation Visibility</Link>
+            <Link href="/research-marketplace/gigs/google-scholar-journal-support">Journal Publication Support</Link>
+            <Link href="/research-marketplace/gigs/peer-reviewed-research-articles">Peer-Reviewed Research Articles</Link>
+            <Link href="/research-marketplace/gigs/academic-consulting">Academic Consulting &amp; Research</Link>
           </nav>
 
           <div className="footer-contact">
