@@ -60,6 +60,11 @@ export default function Header() {
                 <span className="nav-drop-text"><strong>Programming &amp; Tech Marketplace</strong><em>Websites, web apps, custom software &amp; automation</em></span>
                 <small className="nav-coming-soon">Coming Soon</small>
               </span>
+              <span className="nav-links-static" aria-disabled="true">
+                <span className="nav-drop-icon nav-drop-icon-marketing" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg></span>
+                <span className="nav-drop-text"><strong>Digital Marketing Marketplace</strong><em>SEO, social media, ads &amp; brand growth</em></span>
+                <small className="nav-coming-soon">Coming Soon</small>
+              </span>
               <Link href="/research-marketplace">
                 <span className="nav-drop-icon nav-drop-icon-research" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.5" y2="16.5" /></svg></span>
                 <span className="nav-drop-text"><strong><small className="nav-live">Live</small> Research Marketplace</strong><em>20+ academic &amp; professional gigs</em></span>
