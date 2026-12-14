@@ -7,7 +7,7 @@
 }
 .about-mission-vision article {
   padding: clamp(26px, 3.5vw, 40px);
-  border: 1px solid rgba(29, 111, 242, .12);
+  border: 1px solid rgba(180, 35, 24, .12);
   border-radius: 16px;
   background: linear-gradient(145deg, #fff7f5, #fff);
 }

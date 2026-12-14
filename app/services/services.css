@@ -16,7 +16,7 @@
 .service-card-link { display: inline-flex; align-items: center; gap: 9px; margin-top: 26px; color: #a1261b; font-size: .93rem; font-weight: 750; text-decoration: none; }
 .service-card-link span { transition: transform 160ms ease; }
 .service-card-link:hover span { transform: translateX(4px); }
-.service-card-link:focus-visible { outline: 3px solid rgba(29, 111, 242, .35); outline-offset: 4px; border-radius: 3px; }
+.service-card-link:focus-visible { outline: 3px solid rgba(180, 35, 24, .35); outline-offset: 4px; border-radius: 3px; }
 @media (max-width: 640px) {
   .services-page-hero { padding-top: 68px; }
   .services-detail-section { padding-top: 64px; padding-bottom: 76px; }
