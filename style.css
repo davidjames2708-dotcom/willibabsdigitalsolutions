@@ -238,7 +238,9 @@ h3 {
   box-shadow: 0 8px 18px rgba(8,120,78,.14);
 }
 .nav-links .nav-dropdown-menu > a:hover .nav-drop-arrow,
-.nav-links .nav-dropdown-menu > a:focus-visible @keyframes navLivePulse {
+.nav-links .nav-dropdown-menu > a:focus-visible .nav-drop-arrow { transform: translateX(3px); color: #08784e; }
+
+@keyframes navLivePulse {
   0%, 100% { box-shadow: 0 0 0 0 rgba(8,168,108,.45); }
   50% { box-shadow: 0 0 0 4px rgba(8,168,108,0); }
 }
@@ -265,8 +267,6 @@ h3 {
   border-radius: 50%;
   background: #7dffc4;
 }
-
-.nav-drop-arrow { transform: translateX(3px); color: #08784e; }
 
 .nav-drop-icon {
   display: inline-flex;
@@ -4283,11 +4283,11 @@ textarea:focus {
     display: grid;
     gap: 4px;
     margin-left: 0;
-    padding: 10px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    background: var(--white);
-    box-shadow: var(--shadow);
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    background: linear-gradient(168deg, #a8261c 0%, #8c1a12 45%, #6e1109 100%);
+    box-shadow: 0 24px 54px rgba(60, 8, 4, 0.45);
     opacity: 0;
     pointer-events: none;
     transform: translateY(-8px);
@@ -4302,20 +4302,26 @@ textarea:focus {
 
   .nav-links a,
   .nav-links-static {
-    min-height: 48px;
+    min-height: 50px;
     justify-content: space-between;
     padding: 0 14px;
-    color: var(--muted);
-    font-size: 1rem;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: .95rem;
+    font-weight: 600;
+    letter-spacing: .05em;
   }
 
   .nav-dropdown summary {
     display: flex;
     justify-content: space-between;
-    min-height: 48px;
+    min-height: 50px;
     padding: 0 14px;
-    color: var(--muted);
-    font-size: 1rem;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: .95rem;
+    font-weight: 600;
+    letter-spacing: .05em;
   }
   .nav-dropdown-menu {
     position: static;
@@ -4328,8 +4334,8 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #b42318;
-    background: rgba(180, 35, 24, 0.08);
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
   }
 
   .nav-coming-soon {
@@ -4508,8 +4514,8 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #b42318;
-    background: rgba(180, 35, 24, 0.08);
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
   }
 
   .hero,
