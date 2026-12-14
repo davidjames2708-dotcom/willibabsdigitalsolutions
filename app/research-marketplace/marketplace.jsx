@@ -56,7 +56,15 @@ export default function MarketplaceClient() {
       </nav>
       <section id="research-marketplace-categories" className="research-marketplace-categories" aria-labelledby="research-categories-title">
         <h2 id="research-categories-title">Explore research services</h2>
-        <div>{[["✎","Research writing","research-writing"],["✓","Editing & proofreading","editing"],["§","Citations & references","citations"],["▤","Journal formatting","journal-support"],["⌕","Literature reviews","research-writing"],["▣","Reports & documents","research-writing"],["↗","Submission checks","journal-support"]].map(([icon,label,id])=><a href={`#${id}`} key={label}><span aria-hidden="true">{icon}</span><strong>{label}</strong><b aria-hidden="true">→</b></a>)}</div>
+        <div>{[
+          ["Research writing","research-writing","#4f46e5",<svg viewBox="0 0 24 24"><path d="M4 20l1.2-4.2L16.6 4.4a2.2 2.2 0 0 1 3.1 3.1L8.3 18.9 4 20z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg>],
+          ["Editing & proofreading","editing","#059669",<svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>],
+          ["Citations & references","citations","#d97706",<svg viewBox="0 0 24 24"><path d="M8 6C5.8 7.2 4.5 9.6 4.5 12.5V18h5v-5H6.8c.2-1.9 1.4-3.4 3-4.2L8 6zm9.5 0c-2.2 1.2-3.5 3.6-3.5 6.5V18h5v-5h-2.7c.2-1.9 1.4-3.4 3-4.2L17.5 6z" fill="currentColor"/></svg>],
+          ["Journal formatting","journal-support","#0d9488",<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" strokeWidth="1.7"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>],
+          ["Literature reviews","research-writing","#7c3aed",<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M15 15l5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>],
+          ["Reports & documents","research-writing","#2563eb",<svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/><path d="M13.5 3v4.5H18M9 12h6M9 15.5h6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>],
+          ["Submission checks","journal-support","#e11d48",<svg viewBox="0 0 24 24"><path d="M21 3 3 10.8l6.8 2.2m0 0L12 19.8 21 3zm-11.2 10L21 3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>]
+        ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong><b aria-hidden="true">→</b></a>)}</div>
       </section>
       <section className="research-marketplace-featured" aria-labelledby="research-featured-title">
         <h2 id="research-featured-title">Best of Willibabs Digital Solutions</h2>

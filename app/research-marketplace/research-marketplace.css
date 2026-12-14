@@ -31,9 +31,11 @@
 .research-marketplace-categories > div { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:12px; }
 .research-marketplace-categories a { display:flex; min-height:146px; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:12px 8px; border:1px solid #d5e6ff; border-radius:16px; color:#102b66; background:linear-gradient(145deg,#f7faff,#c7ddff); box-shadow:0 5px 14px rgba(15,76,160,.1); text-align:center; transition:transform 160ms ease,box-shadow 160ms ease; }
 .research-marketplace-categories a:hover,.research-marketplace-categories a:focus-visible { transform:translateY(-3px); box-shadow:0 10px 20px rgba(8,136,84,.15); }
-.research-marketplace-categories a > span { display:grid; width:48px; height:48px; place-items:center; border:1px solid #fff; border-radius:50%; color:#0879e8; background:rgba(255,255,255,.86); box-shadow:0 3px 10px rgba(15,76,160,.12); font-size:1.2rem; }
+.research-marketplace-categories a > span { display:grid; width:48px; height:48px; place-items:center; border:1px solid #fff; border-radius:50%; color:#fff; background:linear-gradient(145deg,var(--cat),color-mix(in srgb,var(--cat) 72%,#0a245f)); box-shadow:0 6px 16px color-mix(in srgb,var(--cat) 42%,transparent); font-size:1.2rem; }
+.research-marketplace-categories a > span svg { width:24px; height:24px; }
+.research-marketplace-categories a:hover { border-color:var(--cat); }
 .research-marketplace-categories a strong { min-height:2.4em; font-size:.72rem; line-height:1.25; }
-.research-marketplace-categories a b { display:grid; width:23px; height:23px; place-items:center; border-radius:50%; color:#0879e8; background:rgba(255,255,255,.9); }
+.research-marketplace-categories a b { display:grid; width:23px; height:23px; place-items:center; border-radius:50%; color:var(--cat); background:rgba(255,255,255,.9); }
 .research-marketplace-featured { max-width:1320px; margin:0 auto; padding:8px 24px 24px; }
 .research-marketplace-featured h2 { margin:0 0 5px; color:#172033; font-size:1.2rem; line-height:1.3; letter-spacing:-.02em; }
 .research-marketplace-featured p { margin:0; color:#667085; font-size:.82rem; line-height:1.5; }
