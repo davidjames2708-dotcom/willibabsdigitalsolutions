@@ -12,7 +12,10 @@ export default function MarketplaceClient() {
     ["writing", "Writing & Translation"],
     ["editing", "Editing & Proofreading"],
     ["citations", "Citations & Formatting"],
-    ["journal", "Journal Submission Support"]
+    ["journal", "Journal Submission Support"],
+    ["data", "Data Analysis"],
+    ["books", "Book Editing"],
+    ["manuscript", "Manuscript Publishing"]
   ];
   const [filter, setFilter] = useState("all");
   const filterRef = useRef(null);
@@ -122,7 +125,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("research","editing")} aria-label="More research service gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("research","editing","books","data")} aria-label="More research service gigs">
         <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/peer-reviewed-research-articles" aria-label="View peer-reviewed research article writing and editing gig"><img src="/research-gig-image-5.png" alt="Professional research article writing and publication support artwork" /></Link>
           <div className="research-gig-card-body">
@@ -143,7 +146,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="editing" hidden={!matches("editing")}>
+        <article className="research-gig-card" data-category="editing" hidden={!matches("editing","books")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/editing-proofreading" aria-label="View professional editing and proofreading gig"><img src="/research-gig-image-7.png" alt="Professional editing and proofreading service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
@@ -153,7 +156,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research","data")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/academic-consulting" aria-label="View professional academic consulting gig"><img src="/research-gig-image-8.png" alt="Professional academic consulting service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
@@ -164,8 +167,8 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("research","journal","citations")} aria-label="Additional research service gigs">
-        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+      <section className="research-gigs research-gigs-following" hidden={!matches("research","data","journal","citations","manuscript","books")} aria-label="Additional research service gigs">
+        <article className="research-gig-card" data-category="research" hidden={!matches("research","manuscript")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/thesis-research-support" aria-label="View professional thesis research support gig"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
@@ -175,7 +178,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/thesis-research-support">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+        <article className="research-gig-card" data-category="research" hidden={!matches("research","data")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/scientific-research-paper" aria-label="View scientific research paper writing and editing gig"><img src="/research-gig-image-10.png" alt="Scientific research paper writing and editing service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
@@ -185,7 +188,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/scientific-research-paper">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal","manuscript")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/springer-nature-manuscript" aria-label="View Springer Nature manuscript support gig"><img src="/research-gig-image-11.png" alt="Springer Nature manuscript writing and formatting support artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
@@ -195,7 +198,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$70</strong></span><Link href="/research-marketplace/gigs/springer-nature-manuscript">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
+        <article className="research-gig-card" data-category="citations" hidden={!matches("citations","manuscript","books")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/academic-manuscript-formatting" aria-label="View academic manuscript writing and formatting gig"><img src="/research-gig-image-12.png" alt="Academic research manuscript writing and formatting service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
@@ -206,7 +209,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal")} aria-label="Additional research service gigs">
+      <section className="research-gigs research-gigs-following research-gigs-third-row" hidden={!matches("writing","citations","journal","manuscript")} aria-label="Additional research service gigs">
         <article className="research-gig-card" data-category="writing" hidden={!matches("writing")}>
           <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/grant-writing" aria-label="View grant writing and grant proposal support gig"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -237,7 +240,7 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/research-marketplace/gigs/journal-reviewer-applications">View gig</Link></div>
           </div>
         </article>
-        <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal","manuscript")}>
           <Link className="research-gig-cover research-gig-cover-full" href="/research-marketplace/gigs/google-scholar-journal-support" aria-label="View Google Scholar journal publication support gig"><img src="/research-gig-image-16.png" alt="Google Scholar journal publication support service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
