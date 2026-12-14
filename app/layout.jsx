@@ -1,14 +1,7 @@
 import Script from "next/script";
-import { Plus_Jakarta_Sans } from "next/font/google";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import "../style.css";
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-});
 
 export const metadata = {
   title: "Willibabs Digital Solutions",
@@ -19,7 +12,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body suppressHydrationWarning className={jakarta.className}>
+      <body suppressHydrationWarning>
         <Header />
         {children}
         <Footer />
