@@ -29,16 +29,16 @@ export default function ResearchMarketplacePage() {
         </aside>
       </section>
       <nav className="research-marketplace-category-nav" aria-label="Research service categories">
-        <a href="#editing">Writing &amp; Translation</a>
-        <a href="#research-writing">Research &amp; Academic Services</a>
-        <a href="/services">Business &amp; Consulting Services</a>
-        <a href="/services">AI &amp; Data Services</a>
         <span className="category-nav-payments" aria-label="Accepted payment methods">
           <span className="category-nav-payments-title">Payment methods</span>
           <span className="category-nav-payment"><img className="research-payoneer-logo" src="/payoneer-logo.png" alt="Payoneer" /> Payoneer</span>
           <span className="category-nav-divider" aria-hidden="true"></span>
           <span className="category-nav-payment"><svg className="research-bank-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Zm2 2v4h3v-4H6Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Z" fill="currentColor"/></svg> Bank Transfer</span>
         </span>
+        <a href="#editing">Writing &amp; Translation</a>
+        <a href="#research-writing">Research &amp; Academic Services</a>
+        <a href="/services">Business &amp; Consulting Services</a>
+        <a href="/services">AI &amp; Data Services</a>
       </nav>
       <section id="research-marketplace-categories" className="research-marketplace-categories" aria-labelledby="research-categories-title">
         <h2 id="research-categories-title">Explore research services</h2>
