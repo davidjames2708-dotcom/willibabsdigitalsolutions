@@ -250,6 +250,8 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/google-scholar-journal-support">View gig</Link></div>
           </div>
         </article>
+</section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("citations","research","writing","books")} aria-label="Additional research service gigs">
         <article className="research-gig-card" data-category="citations" hidden={!matches("citations")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/apa7-citations-formatting" aria-label="View APA 7 citations, references, and formatting gig"><img src="/research-gig-image-17.jpg" alt="APA 7 citations, references, and formatting service artwork" /></Link>
           <div className="research-gig-card-body">
