@@ -4284,10 +4284,10 @@ textarea:focus {
     gap: 4px;
     margin-left: 0;
     padding: 10px;
-    border: 1px solid rgba(8, 120, 78, 0.18);
-    border-radius: 14px;
-    background: linear-gradient(170deg, #f2faf5 0%, #ddf0e4 50%, #c8e8d5 100%);
-    box-shadow: 0 18px 44px rgba(8, 80, 52, 0.16);
+    border: 1px solid rgba(8, 120, 78, 0.28);
+    border-radius: 16px;
+    background: linear-gradient(165deg, #d9f4e5 0%, #b6e9cd 55%, #96dcba 100%);
+    box-shadow: 0 20px 48px rgba(8, 80, 52, 0.28);
     opacity: 0;
     pointer-events: none;
     transform: translateY(-8px);
@@ -4305,8 +4305,9 @@ textarea:focus {
     min-height: 48px;
     justify-content: space-between;
     padding: 0 14px;
-    color: var(--muted);
+    color: #10402c;
     font-size: 1rem;
+    font-weight: 600;
   }
 
   .nav-dropdown summary {
@@ -4314,8 +4315,9 @@ textarea:focus {
     justify-content: space-between;
     min-height: 48px;
     padding: 0 14px;
-    color: var(--muted);
+    color: #10402c;
     font-size: 1rem;
+    font-weight: 600;
   }
   .nav-dropdown-menu {
     position: static;
@@ -4328,8 +4330,9 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #b42318;
-    background: rgba(180, 35, 24, 0.08);
+    color: #0a3d27;
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 10px;
   }
 
   .nav-coming-soon {
@@ -4508,8 +4511,9 @@ textarea:focus {
   .nav-links a:hover,
   .nav-links a:focus-visible,
   .nav-links a.is-active {
-    color: #b42318;
-    background: rgba(180, 35, 24, 0.08);
+    color: #0a3d27;
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 10px;
   }
 
   .hero,
