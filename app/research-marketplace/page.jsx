@@ -38,7 +38,7 @@ export default function ResearchMarketplacePage() {
         <div className="research-payments-card">
           <span className="research-payments-title">Payment methods</span>
           <div className="research-payments-options">
-            <span className="research-payment-option"><i className="research-payoneer-mark" aria-hidden="true">P</i> Payoneer</span>
+            <span className="research-payment-option"><img className="research-payoneer-logo" src="/payoneer-logo.png" alt="Payoneer" /> Payoneer</span>
             <span className="research-payments-divider" aria-hidden="true"></span>
             <span className="research-payment-option"><svg className="research-bank-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Zm2 2v4h3v-4H6Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Z" fill="currentColor"/></svg> Bank Transfer</span>
           </div>
