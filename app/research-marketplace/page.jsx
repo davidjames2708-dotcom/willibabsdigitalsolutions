@@ -34,6 +34,17 @@ export default function ResearchMarketplacePage() {
         <a href="/services">Business &amp; Consulting Services</a>
         <a href="/services">AI &amp; Data Services</a>
       </nav>
+      <section className="research-marketplace-payments" aria-label="Accepted payment methods">
+        <div className="research-payments-card">
+          <span className="research-payments-title">Payment methods</span>
+          <div className="research-payments-options">
+            <span className="research-payment-option"><i className="research-payoneer-mark" aria-hidden="true">P</i> Payoneer</span>
+            <span className="research-payments-divider" aria-hidden="true"></span>
+            <span className="research-payment-option"><svg className="research-bank-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Zm2 2v4h3v-4H6Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Z" fill="currentColor"/></svg> Bank Transfer</span>
+          </div>
+          <span className="research-payments-note">International and local payment options</span>
+        </div>
+      </section>
       <section id="research-marketplace-categories" className="research-marketplace-categories" aria-labelledby="research-categories-title">
         <h2 id="research-categories-title">Explore research services</h2>
         <div>{[["✎","Research writing","research-writing"],["✓","Editing & proofreading","editing"],["§","Citations & references","citations"],["▤","Journal formatting","journal-support"],["⌕","Literature reviews","research-writing"],["▣","Reports & documents","research-writing"],["↗","Submission checks","journal-support"]].map(([icon,label,id])=><a href={`#${id}`} key={label}><span aria-hidden="true">{icon}</span><strong>{label}</strong><b aria-hidden="true">→</b></a>)}</div>
