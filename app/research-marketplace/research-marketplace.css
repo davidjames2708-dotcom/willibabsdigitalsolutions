@@ -243,3 +243,8 @@
   .research-share-buttons button { padding:7px 12px; font-size:.72rem; }
   .research-share-label { width:100%; }
 }
+
+.research-card-share { display:flex; align-items:center; gap:7px; margin-top:10px; }
+.research-card-share button { width:30px; height:30px; display:inline-flex; align-items:center; justify-content:center; padding:0; border:none; border-radius:50%; cursor:pointer; color:#fff; transition:transform 160ms ease, opacity 160ms ease; }
+.research-card-share button svg { width:13px; height:13px; }
+.research-card-share button:hover, .research-card-share button:focus-visible { transform:translateY(-1px); opacity:.9; }

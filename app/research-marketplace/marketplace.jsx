@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import "./research-marketplace.css";
+import { CardShareButtons } from "./share-buttons";
 
 
 export default function MarketplaceClient() {
@@ -99,6 +100,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/article-submission-support">I will write and publish article in Google Scholar indexed journal</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/article-submission-support" title="I will write and publish article in Google Scholar indexed journal" />
             <p>Manuscript development, editing, journal research, formatting, and submission preparation based on your research.</p>
             <div className="research-gig-tags"><span>Research writing</span><span>Editing</span><span>Journal support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/article-submission-support">View gig <span aria-hidden="true">→</span></Link></div>
@@ -109,6 +111,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/scopus-publication">I will write and publish your article in Scopus or Web of Science journals</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/scopus-publication" title="I will write and publish your article in Scopus or Web of Science journals" />
             <p>Academic writing, article submission, and publication support across multiple research fields.</p>
             <div className="research-gig-tags"><span>Scopus</span><span>Web of Science</span><span>Academic writing</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/research-marketplace/gigs/scopus-publication">View gig →</Link></div>
@@ -119,6 +122,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/google-scholar-research-articles">I will write and publish research articles in Google Scholar Indexed Journals</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/google-scholar-research-articles" title="I will write and publish research articles in Google Scholar Indexed Journals" />
             <p>Research article writing, editing, journal selection, and publication support.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>Research articles</span><span>Journal support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$80</strong></span><Link href="/research-marketplace/gigs/google-scholar-research-articles">View gig →</Link></div>
@@ -129,6 +133,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/research-visibility">I will improve your research visibility and citation readiness</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/research-visibility" title="I will improve your research visibility and citation readiness" />
             <p>Ethical support for discoverability, citation practices, profile readiness, and journal preparation.</p>
             <div className="research-gig-tags"><span>Research visibility</span><span>Citation readiness</span><span>Profile support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/research-visibility">View gig →</Link></div>
@@ -141,6 +146,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">I will write and edit research articles for peer-reviewed journals</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/peer-reviewed-research-articles" title="I will write and edit research articles for peer-reviewed journals" />
             <p>Research writing, academic editing, journal selection, manuscript formatting, and submission support.</p>
             <div className="research-gig-tags"><span>Research writing</span><span>Academic editing</span><span>Journal support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/peer-reviewed-research-articles">View gig</Link></div>
@@ -151,6 +157,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">I will optimize your Google Scholar and ResearchGate profiles for research visibility</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/google-scholar-researchgate-profiles" title="I will optimize your Google Scholar and ResearchGate profiles for research visibility" />
             <p>Ethical profile optimisation, publication organisation, metadata verification, and research visibility support.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>ResearchGate</span><span>Profile support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/google-scholar-researchgate-profiles">View gig</Link></div>
@@ -161,6 +168,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
             <h3><Link href="/research-marketplace/gigs/editing-proofreading">I will proofread and edit your documents for grammar and clarity</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/editing-proofreading" title="I will proofread and edit your documents for grammar and clarity" />
             <p>Careful editing and proofreading to improve clarity, readability, consistency, and professional presentation.</p>
             <div className="research-gig-tags"><span>Proofreading</span><span>Editing</span><span>Document review</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/editing-proofreading">View gig</Link></div>
@@ -171,6 +179,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/academic-consulting">I will provide professional academic consulting research support services</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/academic-consulting" title="I will provide professional academic consulting research support services" />
             <p>Tailored support for research projects, proposals, literature reviews, methodology, and academic writing.</p>
             <div className="research-gig-tags"><span>Academic consulting</span><span>Research support</span><span>Methodology</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/academic-consulting">View gig</Link></div>
@@ -183,6 +192,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/thesis-research-support">I will provide professional thesis writing assistance, editing and proofreading</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/thesis-research-support" title="I will provide professional thesis writing assistance, editing and proofreading" />
             <p>Ethical guidance for thesis structure, academic editing, research development, referencing, and formatting.</p>
             <div className="research-gig-tags"><span>Thesis support</span><span>Academic editing</span><span>Research guidance</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/thesis-research-support">View gig</Link></div>
@@ -193,6 +203,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/scientific-research-paper">I will write and edit your scientific research paper</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/scientific-research-paper" title="I will write and edit your scientific research paper" />
             <p>Scientific manuscript development, academic editing, formatting, literature review support, and referencing.</p>
             <div className="research-gig-tags"><span>Scientific writing</span><span>Academic editing</span><span>Formatting</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/scientific-research-paper">View gig</Link></div>
@@ -203,6 +214,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/springer-nature-manuscript">I will assist with Springer Nature manuscript writing</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/springer-nature-manuscript" title="I will assist with Springer Nature manuscript writing" />
             <p>Manuscript editing, journal selection research, formatting, and submission preparation for Springer Nature journals.</p>
             <div className="research-gig-tags"><span>Springer Nature</span><span>Manuscript editing</span><span>Journal support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$70</strong></span><Link href="/research-marketplace/gigs/springer-nature-manuscript">View gig</Link></div>
@@ -213,6 +225,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/academic-manuscript-formatting">I will write and format your academic research manuscript</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/academic-manuscript-formatting" title="I will write and format your academic research manuscript" />
             <p>Academic manuscript writing support, editing, literature review development, formatting, and referencing.</p>
             <div className="research-gig-tags"><span>Manuscript writing</span><span>Journal formatting</span><span>Referencing</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$40</strong></span><Link href="/research-marketplace/gigs/academic-manuscript-formatting">View gig</Link></div>
@@ -225,6 +238,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Business &amp; Consulting Services</span></div>
             <h3><Link href="/research-marketplace/gigs/grant-writing">I will do grant writing, grant proposals, grant research, and grant application</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/grant-writing" title="I will do grant writing, grant proposals, grant research, and grant application" />
             <p>Tailored grant research, proposal development, application support, budget preparation, and funder-alignment guidance.</p>
             <div className="research-gig-tags"><span>Grant writing</span><span>Grant research</span><span>Funding support</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$30</strong></span><Link href="/research-marketplace/gigs/grant-writing">View gig</Link></div>
@@ -235,6 +249,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/scholar-visibility-strategy">I will improve your Google Scholar research visibility and profile readiness</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/scholar-visibility-strategy" title="I will improve your Google Scholar research visibility and profile readiness" />
             <p>Ethical support for profile accuracy, publication discoverability, research dissemination, and impact reporting.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>Research visibility</span><span>Impact strategy</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/research-marketplace/gigs/scholar-visibility-strategy">View gig</Link></div>
@@ -245,6 +260,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/journal-reviewer-applications">I will prepare your academic reviewer profile and journal reviewer applications</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/journal-reviewer-applications" title="I will prepare your academic reviewer profile and journal reviewer applications" />
             <p>Reviewer profile optimisation, publisher-specific application guidance, and journal-matching research.</p>
             <div className="research-gig-tags"><span>Reviewer profile</span><span>Journal applications</span><span>Academic CV</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/research-marketplace/gigs/journal-reviewer-applications">View gig</Link></div>
@@ -255,6 +271,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/google-scholar-journal-support">I will provide Google Scholar journal publication support</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/google-scholar-journal-support" title="I will provide Google Scholar journal publication support" />
             <p>Research paper editing, journal selection research, academic referencing, and submission preparation support.</p>
             <div className="research-gig-tags"><span>Google Scholar</span><span>Journal support</span><span>Manuscript preparation</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/google-scholar-journal-support">View gig</Link></div>
@@ -267,6 +284,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/apa7-citations-formatting">I will fix APA 7 citations, references, and formatting</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/apa7-citations-formatting" title="I will fix APA 7 citations, references, and formatting" />
             <p>APA 7th Edition paper formatting, in-text citation correction, reference list formatting, and academic document presentation.</p>
             <div className="research-gig-tags"><span>APA 7 formatting</span><span>Citations</span><span>References</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$10</strong></span><Link href="/research-marketplace/gigs/apa7-citations-formatting">View gig</Link></div>
@@ -277,6 +295,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/medical-research-writing">I will write medical articles, research papers, reviews, scientific and nursing research papers</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/medical-research-writing" title="I will write medical articles, research papers, reviews, scientific and nursing research papers" />
             <p>Medical article writing, scientific research papers, review articles, and nursing research content — well-researched and properly referenced.</p>
             <div className="research-gig-tags"><span>Medical writing</span><span>Nursing research</span><span>Scientific papers</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$10</strong></span><Link href="/research-marketplace/gigs/medical-research-writing">View gig</Link></div>
@@ -287,6 +306,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/medical-writing-book-editing">I will write medical content, edit books, and design ebook interiors</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/medical-writing-book-editing" title="I will write medical content, edit books, and design ebook interiors" />
             <p>Medical and nursing content writing, book editing, proofreading, ebook writing, and professional book interior design and formatting.</p>
             <div className="research-gig-tags"><span>Medical writing</span><span>Book editing</span><span>Ebook interiors</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/medical-writing-book-editing">View gig</Link></div>
@@ -297,6 +317,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Career &amp; Professional Services</span></div>
             <h3><Link href="/research-marketplace/gigs/resume-writing">I will write professional resumes, cover letters and optimize LinkedIn</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/resume-writing" title="I will write professional resumes, cover letters and optimize LinkedIn" />
             <p>ATS-friendly resume and CV writing, customized cover letters, LinkedIn profile optimization, and career document formatting.</p>
             <div className="research-gig-tags"><span>Resume writing</span><span>Cover letters</span><span>LinkedIn</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$20</strong></span><Link href="/research-marketplace/gigs/resume-writing">View gig</Link></div>
@@ -309,6 +330,7 @@ export default function MarketplaceClient() {
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/christian-book-editing">I will edit and proofread your Christian book or manuscript</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/christian-book-editing" title="I will edit and proofread your Christian book or manuscript" />
             <p>Careful editing and proofreading for Christian books, devotionals, Bible studies, prayer journals, and faith-based manuscripts.</p>
             <div className="research-gig-tags"><span>Christian books</span><span>Proofreading</span><span>Copy editing</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/christian-book-editing">View gig</Link></div>
