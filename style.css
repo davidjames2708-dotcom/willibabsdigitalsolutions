@@ -404,6 +404,15 @@ h3 {
   text-transform: uppercase;
 }
 
+.portfolio-heading-row .eyebrow {
+  width: fit-content;
+  margin-inline: auto;
+  padding: 8px 24px;
+  border-radius: 999px;
+  color: #0e2f82;
+  background: #cfe0ff;
+}
+
 h1 {
   max-width: 760px;
   margin-bottom: 22px;
