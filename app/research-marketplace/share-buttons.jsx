@@ -52,7 +52,7 @@ export default function ShareButtons() {
         LinkedIn
       </button>
       <button type="button" className="research-share-copy" onClick={copyLink} aria-label="Copy the link to this gig">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 0 1.4 1.4l3.5-3.5a3 3 0 0 0-4.2-4.2l-2 2a1 1 0 1 0 1.4 1.4l2-2a1 1 0 0 1 1.4 1.4l-3.5 3.5zm2.8-2.8a1 1 0 0 0-1.4-1.4l-3.5 3.5a3 3 0 0 0 4.2 4.2l2-2a1 1 0 0 0-1.4-1.4l-2 2a1 1 0 0 1-1.4-1.4l3.5-3.5z" fill="currentColor" transform="rotate(45 12 12)"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
         {copied ? "Link copied" : "Copy link"}
       </button>
     </div>
@@ -93,10 +93,10 @@ export function CardShareButtons({ path, title }) {
       <button type="button" className="research-share-linkedin" title="Share on LinkedIn" aria-label="Share on LinkedIn" onClick={() => open(`https://www.linkedin.com/sharing/share-offsite/?url=${enc}`)}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.8v10.4H3.4V8.8h3.1zM4.9 3.5a1.8 1.8 0 1 1 0 3.7 1.8 1.8 0 0 1 0-3.7zM9.4 19.2h3.1v-5.6c0-1.3.5-2.2 1.7-2.2 1.1 0 1.6.8 1.6 2.2v5.6h3.1v-6c0-2.9-1.5-4.3-3.7-4.3-1.7 0-2.5 1-2.9 1.6V8.8H9.4v10.4z" fill="currentColor"/></svg>
       </button>
-      <button type="button" className="research-share-copy" title={copied ? "Link copied" : "Copy gig link"} aria-label="Copy gig link" onClick={copy}>
+      <button type="button" className="research-share-copy research-card-copy-pill" title={copied ? "Link copied" : "Copy gig link"} aria-label="Copy gig link" onClick={copy}>
         {copied
-          ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"/></svg>
-          : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 0 1.4 1.4l3.5-3.5a3 3 0 0 0-4.2-4.2l-2 2a1 1 0 1 0 1.4 1.4l2-2a1 1 0 0 1 1.4 1.4l-3.5 3.5zm2.8-2.8a1 1 0 0 0-1.4-1.4l-3.5 3.5a3 3 0 0 0 4.2 4.2l2-2a1 1 0 0 0-1.4-1.4l-2 2a1 1 0 0 1-1.4-1.4l3.5-3.5z" fill="currentColor" transform="rotate(45 12 12)"/></svg>}
+          ? <><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"/></svg><span>Copied</span></>
+          : <><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg><span>Copy link</span></>}
       </button>
     </div>
   );

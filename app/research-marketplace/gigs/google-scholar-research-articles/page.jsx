@@ -43,8 +43,7 @@ export default function GoogleScholarResearchArticlesGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-3.png" alt="Google Scholar research article publication service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will write and publish research articles in Google Scholar Indexed Journals</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will write and publish research articles in Google Scholar Indexed Journals</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <h3>Professional Research Article Writing, Manuscript Editing &amp; Journal Publication Support</h3>

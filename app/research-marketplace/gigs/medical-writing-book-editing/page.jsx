@@ -40,8 +40,7 @@ export default function MedicalWritingBookEditingGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-20.png" alt="Medical writing, book editing, and publishing services artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will write medical content, edit books, and design ebook interiors</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will write medical content, edit books, and design ebook interiors</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Are you looking for professional medical writing, nursing content, ebook writing, book editing, or book interior design services? I am here to help!</p>

@@ -42,8 +42,7 @@ export default function EditingProofreadingGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-7.png" alt="Professional editing and proofreading service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will proofread and edit your documents for grammar and clarity</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will proofread and edit your documents for grammar and clarity</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Welcome to <strong>Willibabs!</strong></p>

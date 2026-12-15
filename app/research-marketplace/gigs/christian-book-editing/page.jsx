@@ -42,8 +42,7 @@ export default function ChristianBookEditingGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-22.png" alt="Christian book editing and proofreading service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will edit and proofread your Christian book or manuscript</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will edit and proofread your Christian book or manuscript</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Every Christian book carries a message worth communicating clearly. At <strong>Willibabs</strong>, we help authors refine their manuscripts while preserving the voice, message, and purpose behind their writing.</p>

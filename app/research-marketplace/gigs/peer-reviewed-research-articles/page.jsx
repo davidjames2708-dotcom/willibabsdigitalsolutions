@@ -43,8 +43,7 @@ export default function PeerReviewedResearchArticlesGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-5.png" alt="Professional research article writing and publication support" /></div>
-        <div className="research-gig-detail-title"><h1>I will write and edit research articles for peer-reviewed journals</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will write and edit research articles for peer-reviewed journals</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Are you looking for professional research article writing, academic editing, and journal publication support? You&apos;re in the right place.</p>

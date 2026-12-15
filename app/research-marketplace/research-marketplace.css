@@ -248,3 +248,7 @@
 .research-card-share button { width:30px; height:30px; display:inline-flex; align-items:center; justify-content:center; padding:0; border:none; border-radius:50%; cursor:pointer; color:#fff; transition:transform 160ms ease, opacity 160ms ease; }
 .research-card-share button svg { width:13px; height:13px; }
 .research-card-share button:hover, .research-card-share button:focus-visible { transform:translateY(-1px); opacity:.9; }
+
+.research-card-share .research-card-copy-pill { width:auto; height:30px; border-radius:999px; padding:0 13px; gap:6px; font-size:.72rem; font-weight:800; letter-spacing:.01em; }
+.research-card-share .research-card-copy-pill svg { width:12px; height:12px; flex:0 0 12px; }
+.research-card-share .research-card-copy-pill span { white-space:nowrap; }

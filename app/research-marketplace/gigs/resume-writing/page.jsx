@@ -40,8 +40,7 @@ export default function ResumeWritingGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-21.png" alt="Professional resume writing, cover letter, and LinkedIn optimization service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will write professional resumes, cover letters and optimize LinkedIn</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will write professional resumes, cover letters and optimize LinkedIn</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p><strong>I am here to help you present your skills, qualifications and professional experience with confidence.</strong></p>

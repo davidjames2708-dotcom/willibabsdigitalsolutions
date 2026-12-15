@@ -42,8 +42,7 @@ export default function Apa7CitationsFormattingGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-17.jpg" alt="APA 7 citations, references, and formatting service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will fix APA 7 citations, references, and formatting</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will fix APA 7 citations, references, and formatting</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <h3>I WILL FIX APA 7 CITATIONS, REFERENCES, AND FORMATTING</h3>

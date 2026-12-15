@@ -42,8 +42,7 @@ export default function GoogleScholarResearchGateProfilesGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-6.jpeg" alt="Google Scholar and ResearchGate profile optimisation service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will optimize your Google Scholar and ResearchGate profiles for research visibility</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will optimize your Google Scholar and ResearchGate profiles for research visibility</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Are you a researcher, academic, lecturer, professor, or PhD scholar looking to strengthen your academic visibility and improve the discoverability of your research publications?</p>

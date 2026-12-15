@@ -41,8 +41,7 @@ export default function ResearchVisibilityGig() {
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-4.png" alt="Research visibility and citation readiness service artwork" /></div>
-        <div className="research-gig-detail-title"><h1>I will improve your research visibility and citation readiness</h1></div>
-        <ShareButtons />
+        <div className="research-gig-detail-title"><h1>I will improve your research visibility and citation readiness</h1><ShareButtons /></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p><strong>Improve Your Google Scholar Visibility, Citation Profile &amp; Academic Research Impact!</strong></p>

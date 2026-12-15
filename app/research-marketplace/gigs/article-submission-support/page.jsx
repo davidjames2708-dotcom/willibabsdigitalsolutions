@@ -47,8 +47,8 @@ export default function ArticleSubmissionSupportPage() {
           <div className="research-gig-detail-title">
             <p className="research-gig-meta"><span>Research &amp; Academic Services</span><span className="research-gig-team">✦ Willibabs Team</span></p>
             <h1>I will write and publish article in Google Scholar indexed journal</h1>
+            <ShareButtons />
           </div>
-          <ShareButtons />
 
           <section className="research-gig-content-section">
             <h2>About This Gig</h2>
