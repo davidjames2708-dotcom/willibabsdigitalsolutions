@@ -17,7 +17,7 @@
 .research-marketplace-promise h2 { margin-bottom:18px; color:#fff; font-size:1.05rem; }
 .research-marketplace-promise ul { display:grid; gap:15px; margin:0; padding:0; list-style:none; }
 .research-marketplace-promise li { color:#e7fff3; font-size:.92rem; }
-.research-marketplace-promise li::before { content:"✓"; display:inline-grid; width:22px; height:22px; place-items:center; margin-right:10px; border-radius:50%; color:#064a37; background:#72e5b3; font-weight:900; }
+.research-marketplace-promise li::before { content:"✓"; display:inline-grid; width:22px; height:22px; place-items:center; margin-right:10px; border-radius:50%; color:#ffffff; background:#1d6ff2; font-weight:900; }
 .research-payments-card { display:flex; max-width:520px; margin-top:26px; padding:16px 20px; flex-direction:column; align-items:center; gap:10px; border:1px solid rgba(255,255,255,.18); border-radius:16px; background:rgba(5,22,58,.55); backdrop-filter:blur(8px); box-shadow:0 6px 20px rgba(4,16,44,.3); text-align:center; }
 .research-payments-title { color:#9db8e8; font-size:.6rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
 .research-payments-options { display:flex; align-items:center; justify-content:center; gap:14px; }
