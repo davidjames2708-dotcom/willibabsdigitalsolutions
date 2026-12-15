@@ -785,7 +785,7 @@ h3 {
   border: 1px solid rgba(29, 111, 242, 0.2);
   border-radius: 8px;
   padding: 22px 18px;
-  color: #0e2f82;
+  color: #1d6ff2;
   background: #eaf1fe;
   font: inherit;
   text-align: center;
@@ -812,12 +812,44 @@ h3 {
   text-transform: uppercase;
 }
 
+.solution-icon {
+  width: 26px;
+  height: 26px;
+  color: #1d6ff2;
+}
+
+@keyframes solution-card-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-service-dock .solution-card {
+    animation: solution-card-in 480ms ease both;
+  }
+  .hero-service-dock .solution-card:nth-child(2) { animation-delay: 90ms; }
+  .hero-service-dock .solution-card:nth-child(3) { animation-delay: 180ms; }
+  .hero-service-dock .solution-card:nth-child(4) { animation-delay: 270ms; }
+  .hero-service-dock .solution-card:nth-child(5) { animation-delay: 360ms; }
+}
+
+@keyframes panel-swap {
+  from { opacity: 0.2; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-live-panel.is-swapping > div {
+    animation: panel-swap 340ms ease both;
+  }
+}
+
 .solution-card:hover,
 .solution-card:focus-visible,
 .solution-card.is-selected {
-  border-color: rgba(29, 111, 242, 0.5);
+  border-color: rgba(29, 111, 242, 0.55);
   background: var(--white);
-  box-shadow: 0 28px 56px rgba(16, 24, 40, 0.2);
+  box-shadow: 0 22px 48px rgba(29, 111, 242, 0.24);
 }
 
 .solution-card.is-selected span {
@@ -4689,6 +4721,11 @@ textarea:focus {
     line-height: 1.2;
     text-transform: uppercase;
     line-height: 1.24;
+  }
+
+  .solution-icon {
+    width: 17px;
+    height: 17px;
   }
 
   .hero-live-panel {

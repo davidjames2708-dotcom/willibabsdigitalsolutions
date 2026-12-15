@@ -182,6 +182,13 @@ function updateSolution(solutionKey) {
   if (time) time.textContent = solution.time;
   if (fit) fit.textContent = solution.fit;
   if (progress) progress.style.width = solution.progress;
+
+  const livePanel = document.querySelector(".hero-live-panel");
+  if (livePanel) {
+    livePanel.classList.remove("is-swapping");
+    void livePanel.offsetWidth;
+    livePanel.classList.add("is-swapping");
+  }
 }
 
 function updateOffer(offerKey) {
