@@ -2941,7 +2941,7 @@ h3 {
 .contact-proof strong {
   display: block;
   margin-bottom: 4px;
-  color: #1d6ff2;
+  color: var(--ink);
   font-size: clamp(1.65rem, 3vw, 2.15rem);
   line-height: 1;
 }
