@@ -6,6 +6,63 @@ import "./research-marketplace.css";
 import { CardShareButtons } from "./share-buttons";
 
 
+const SHOWCASE_SLIDES = [
+  { pill: "WILLIBABS / 01", top: "Great ideas", accent: "deserve great work.", caption: "Discuss the brief. Agree on the scope. Bring your project to life." },
+  { pill: "WILLIBABS / 02", top: "Expert support", accent: "at every step.", caption: "Clear communication from the first message to the final delivery." },
+  { pill: "WILLIBABS / 03", top: "Confidential. Professional.", accent: "On time.", caption: "Your documents and data handled with care, delivered when promised." },
+];
+const SHOWCASE_STEPS = ["Discuss", "Order", "Review"];
+
+function ShowcaseBanner() {
+  const [slide, setSlide] = useState(0);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (paused) return undefined;
+    const timer = setInterval(() => setSlide((current) => (current + 1) % SHOWCASE_SLIDES.length), 4000);
+    return () => clearInterval(timer);
+  }, [paused]);
+  const active = SHOWCASE_SLIDES[slide];
+  return (
+    <section className="research-showcase" aria-label="Willibabs showcase">
+      <div className="research-showcase-intro">
+        <p className="research-showcase-eyebrow">Experience Willibabs</p>
+        <h2>Your next <span>opportunity</span> starts here.</h2>
+        <p>Share your project brief. Work with experienced research and writing professionals. Connect with opportunity around the world.</p>
+        <div className="research-showcase-actions"><a href="#gigs">Explore Services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></a><Link href="/contact">Send a project request</Link></div>
+      </div>
+      <div className="research-showcase-stage">
+        <div className="research-showcase-card">
+          <span className="research-showcase-pill">{active.pill}</span>
+          <div className="research-showcase-card-grid">
+            <div>
+              <h3>{active.top} <span>{active.accent}</span></h3>
+              <p>{active.caption}</p>
+            </div>
+            <div className="research-showcase-steps" aria-hidden="true">
+              {SHOWCASE_STEPS.map((step, index) => (
+                <div key={step} className={`research-showcase-step${index === slide ? " active" : ""}${index < SHOWCASE_STEPS.length - 1 ? " linked" : ""}`}>
+                  <span className="research-showcase-step-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></span>
+                  <span className="research-showcase-step-label">{step}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="research-showcase-dots" role="tablist" aria-label="Showcase slides">
+            {SHOWCASE_SLIDES.map((item, index) => <button key={item.pill} role="tab" aria-selected={slide === index} aria-label={`Show slide ${index + 1}`} onClick={() => setSlide(index)} />)}
+          </div>
+        </div>
+        <div className="research-showcase-controls">
+          <span>Willibabs in motion · 12 second showcase</span>
+          <div>
+            <button type="button" onClick={() => setPaused((value) => !value)}>{paused ? <>&#9654; Play</> : <>&#10073;&#10073; Pause</>}</button>
+            <button type="button" onClick={() => { setSlide(0); setPaused(false); }}>&#8635; Replay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function MarketplaceClient() {
   const FILTERS = [
     ["all", "All Categories"],
@@ -34,6 +91,7 @@ export default function MarketplaceClient() {
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
     <main className="research-marketplace">
+      <ShowcaseBanner />
       <section className="research-marketplace-hero">
         <div>
           <p className="eyebrow">Research Services Marketplace</p>
