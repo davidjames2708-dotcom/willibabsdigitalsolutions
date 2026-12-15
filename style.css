@@ -4625,9 +4625,9 @@ textarea:focus {
     justify-items: center;
     gap: 5px;
     padding: 8px 2px;
-    border-color: rgba(180, 35, 24, 0.22);
+    border-color: rgba(29, 111, 242, 0.24);
     border-radius: 7px;
-    background: #fff1f0;
+    background: #eaf1fe;
     text-align: center;
   }
 
