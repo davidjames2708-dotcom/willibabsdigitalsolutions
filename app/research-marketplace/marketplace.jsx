@@ -315,48 +315,6 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("data","editing","research")} aria-label="Data analysis and research support gigs">
-        <article className="research-gig-card" data-category="data" hidden={!matches("data","research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/data-analysis-spss-excel" aria-label="View statistical data analysis with SPSS and Excel gig"><img src="/research-gig-image-23.jpg" alt="Statistical data analysis with SPSS and Excel service artwork" /></Link>
-          <div className="research-gig-card-body">
-            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
-            <h3><Link href="/research-marketplace/gigs/data-analysis-spss-excel">I will perform statistical data analysis using SPSS and Excel</Link></h3>
-            <p>Descriptive and inferential statistics, data cleaning, APA-formatted output, and clear interpretation of results.</p>
-            <div className="research-gig-tags"><span>Data analysis</span><span>SPSS</span><span>Excel</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/data-analysis-spss-excel">View gig</Link></div>
-          </div>
-        </article>
-        <article className="research-gig-card" data-category="editing" hidden={!matches("editing")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/plagiarism-removal" aria-label="View plagiarism removal and reduction gig"><img src="/research-gig-image-24.jpg" alt="Plagiarism removal and reduction service artwork" /></Link>
-          <div className="research-gig-card-body">
-            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
-            <h3><Link href="/research-marketplace/gigs/plagiarism-removal">I will reduce plagiarism and rewrite your document to meet similarity limits</Link></h3>
-            <p>Careful human rewriting of flagged passages, similarity report review, and targeted plagiarism reduction.</p>
-            <div className="research-gig-tags"><span>Plagiarism reduction</span><span>Rewriting</span><span>Paraphrasing</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$25</strong></span><Link href="/research-marketplace/gigs/plagiarism-removal">View gig</Link></div>
-          </div>
-        </article>
-        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/systematic-literature-review" aria-label="View systematic literature review writing gig"><img src="/research-gig-image-25.jpg" alt="Systematic literature review writing service artwork" /></Link>
-          <div className="research-gig-card-body">
-            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
-            <h3><Link href="/research-marketplace/gigs/systematic-literature-review">I will write your systematic literature review following PRISMA guidelines</Link></h3>
-            <p>Structured database search, screening documentation, critical synthesis, and PRISMA-compliant write-up.</p>
-            <div className="research-gig-tags"><span>Literature review</span><span>PRISMA</span><span>Research synthesis</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$80</strong></span><Link href="/research-marketplace/gigs/systematic-literature-review">View gig</Link></div>
-          </div>
-        </article>
-        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/research-proposal-writing" aria-label="View research proposal writing gig"><img src="/research-gig-image-26.jpg" alt="Research proposal writing service artwork" /></Link>
-          <div className="research-gig-card-body">
-            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
-            <h3><Link href="/research-marketplace/gigs/research-proposal-writing">I will write your research proposal for thesis, dissertation, or funding applications</Link></h3>
-            <p>Problem statement, objectives, methodology, and preliminary literature review in your institution&apos;s format.</p>
-            <div className="research-gig-tags"><span>Proposal writing</span><span>Methodology</span><span>Funding applications</span></div>
-            <div className="research-gig-card-footer"><span>Starting at <strong>$60</strong></span><Link href="/research-marketplace/gigs/research-proposal-writing">View gig</Link></div>
-          </div>
-        </article>
-      </section>
       <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
     </main>
   );
