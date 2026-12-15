@@ -2866,24 +2866,9 @@ h3 {
   grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
   gap: 64px;
   align-items: center;
-  background: linear-gradient(135deg, rgba(234, 241, 254, 0.95), rgba(224, 235, 255, 0.92));
-}
-
-.contact-page-form-section .contact-page-copy h2 {
-  color: var(--white);
-}
-
-.contact-page-form-section .contact-page-copy p {
-  color: rgba(255, 255, 255, 0.88);
-}
-
-.contact-page-form-section .contact-details span {
-  color: var(--white);
-}
-
-.contact-page-form-section .contact-details span::before {
-  background: #67e0ff;
-  box-shadow: 0 0 0 5px rgba(103, 224, 255, 0.18);
+  background:
+    linear-gradient(135deg, rgba(234, 241, 254, 0.95), rgba(224, 235, 255, 0.92)),
+    var(--white);
 }
 
 .contact-copy {
@@ -3034,24 +3019,9 @@ h3 {
   grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
   gap: 64px;
   align-items: center;
-  background: linear-gradient(160deg, #1d6ff2 0%, #1756d2 48%, #0e2f82 100%);
-}
-
-.contact-page-form-section .contact-page-copy h2 {
-  color: var(--white);
-}
-
-.contact-page-form-section .contact-page-copy p {
-  color: rgba(255, 255, 255, 0.88);
-}
-
-.contact-page-form-section .contact-details span {
-  color: var(--white);
-}
-
-.contact-page-form-section .contact-details span::before {
-  background: #67e0ff;
-  box-shadow: 0 0 0 5px rgba(103, 224, 255, 0.18);
+  background:
+    linear-gradient(135deg, rgba(234, 241, 254, 0.95), rgba(224, 235, 255, 0.92)),
+    var(--white);
 }
 
 .contact-page-copy,
