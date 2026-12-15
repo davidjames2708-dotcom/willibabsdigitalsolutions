@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="footer-main">
           <div className="footer-brand">
             <Link className="footer-logo" href="/research-marketplace" aria-label="Willibabs Research Marketplace home">
-              <span>WD</span>
+              <span><img src="/wd-mark.png" alt="" width="38" height="20" /></span>
               <strong>Research<br />Marketplace</strong>
             </Link>
             <p>Professional academic, writing, and career services for clients worldwide.</p>
@@ -83,7 +83,7 @@ export default function Footer() {
         <div className="footer-main">
           <div className="footer-brand">
             <Link className="footer-logo" href="/" aria-label="Willibabs Digital Solutions home">
-              <span>WD</span>
+              <span><img src="/wd-mark.png" alt="" width="38" height="20" /></span>
               <strong>Willibabs Digital<br />Solutions</strong>
             </Link>
             <p>Digital solutions for businesses, startups, and researchers.</p>
