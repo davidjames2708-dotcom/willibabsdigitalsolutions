@@ -324,7 +324,18 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("editing","books","data")} aria-label="Additional writing, editing, and data analysis gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("editing","books","data","journal","manuscript")} aria-label="Additional writing, editing, data analysis, and publication gigs">
+        <article className="research-gig-card" data-category="journal" hidden={!matches("journal","manuscript")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/ieee-research-article" aria-label="View IEEE research article writing, editing and publication support gig"><img src="/research-gig-image-24.jpg" alt="IEEE research article writing, editing and publication support service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Journal Submission Support</span></div>
+            <h3><Link href="/research-marketplace/gigs/ieee-research-article">I will edit and publish, add you as authors in ieee published article</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/ieee-research-article" title="I will edit and publish, add you as authors in ieee published article" />
+            <p>Professional IEEE manuscript development, editing, formatting, and publication support for journals and conferences.</p>
+            <div className="research-gig-tags"><span>IEEE formatting</span><span>Publication support</span><span>Manuscript editing</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/research-marketplace/gigs/ieee-research-article">View gig</Link></div>
+          </div>
+        </article>
         <article className="research-gig-card" data-category="data" hidden={!matches("data")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/research-data-analysis" aria-label="View research data analysis using SPSS, Excel, Python or R gig"><img src="/research-gig-image-23.png" alt="Research data analysis using SPSS, Excel, Python and R service artwork" /></Link>
           <div className="research-gig-card-body">
