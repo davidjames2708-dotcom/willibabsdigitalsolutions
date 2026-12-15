@@ -324,7 +324,18 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("editing","books","data","journal","manuscript")} aria-label="Additional writing, editing, data analysis, and publication gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("editing","books","data","journal","manuscript","research")} aria-label="Additional writing, editing, data analysis, and publication gigs">
+        <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/ieee-membership-application" aria-label="View IEEE senior membership application support gig"><img src="/research-gig-image-25.jpg" alt="IEEE membership and senior membership application support for EB1A and O1 service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
+            <h3><Link href="/research-marketplace/gigs/ieee-membership-application">I will help you apply for IEEE senior membership for EB1A and O1</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/ieee-membership-application" title="I will help you apply for IEEE senior membership for EB1A and O1" />
+            <p>IEEE membership application assistance, senior membership eligibility assessment, and documentation support.</p>
+            <div className="research-gig-tags"><span>IEEE membership</span><span>EB1A</span><span>O1 support</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/ieee-membership-application">View gig</Link></div>
+          </div>
+        </article>
         <article className="research-gig-card" data-category="journal" hidden={!matches("journal","manuscript")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/ieee-research-article" aria-label="View IEEE research article writing, editing and publication support gig"><img src="/research-gig-image-24.jpg" alt="IEEE research article writing, editing and publication support service artwork" /></Link>
           <div className="research-gig-card-body">
