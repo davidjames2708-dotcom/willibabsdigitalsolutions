@@ -324,6 +324,19 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("data","research")} aria-label="Data analysis gigs">
+        <article className="research-gig-card" data-category="data" hidden={!matches("data")}>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/research-data-analysis" aria-label="View research data analysis using SPSS, Excel, Python or R gig"><img src="/research-gig-image-23.png" alt="Research data analysis using SPSS, Excel, Python and R service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Data Analysis</span></div>
+            <h3><Link href="/research-marketplace/gigs/research-data-analysis">I will analyze research data using SPSS, Excel, Python or R</Link></h3>
+            <CardShareButtons path="/research-marketplace/gigs/research-data-analysis" title="I will analyze research data using SPSS, Excel, Python or R" />
+            <p>Accurate statistical analysis, visualization, and interpretation of research data using SPSS, Excel, Python, and R.</p>
+            <div className="research-gig-tags"><span>SPSS</span><span>Excel</span><span>Python &amp; R</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$50</strong></span><Link href="/research-marketplace/gigs/research-data-analysis">View gig</Link></div>
+          </div>
+        </article>
+      </section>
       <section className="research-gigs research-gigs-following" hidden={!matches("editing","books")} aria-label="Additional writing and editing gigs">
         <article className="research-gig-card" data-category="editing" hidden={!matches("editing","books")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/christian-book-editing" aria-label="View Christian book editing and proofreading gig"><img src="/research-gig-image-22.png" alt="Christian book editing and proofreading service artwork" /></Link>
