@@ -1,10 +1,25 @@
 import Link from "next/link";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 import ScopusPackageSelector from "./scopus-package-selector";
 
 export const metadata = {
   title: "Scopus & Web of Science Article Publication | Willibabs Digital Solutions",
   description: "Academic writing, article submission, and journal publication support.",
+  openGraph: {
+    title: "Scopus & Web of Science Article Publication | Willibabs Digital Solutions",
+    description: "Academic writing, article submission, and journal publication support.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/scopus-publication",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-2.png", alt: "Scopus & Web of Science Article Publication | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Scopus & Web of Science Article Publication | Willibabs Digital Solutions",
+    description: "Academic writing, article submission, and journal publication support.",
+    images: ["/research-gig-image-2.png"],
+  },
 };
 
 const plans = [
@@ -29,6 +44,7 @@ export default function ScopusPublicationGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-2.png" alt="Scopus and Web of Science research publication gig artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will write and publish your article in Scopus or Web of Science journals</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section"><h2>About This Gig</h2><p>Dear Client,</p><p>Are you looking to publish your research in top-tier, <strong>Google Scholar-indexed journals, Scopus, WoS, PubMed, SCI,</strong> and other prestigious databases? I specialize in <strong>academic writing, article submission, and publication</strong> with extensive experience in research writing.</p><p>I have direct connections with <strong>100+ high-impact factor journals (7.0+ IF)</strong>, including and many more. My expertise spans multiple fields, including:</p><ul><li>AI, Machine Learning, and Generative AI</li><li>Cloud Computing &amp; Data Processing</li><li>Business, Management, and Human Resources</li><li>Medical &amp; Cybersecurity Research</li></ul><h3>What I Offer:</h3><ul><li>High-quality peer-reviewed article writing</li><li>Submission to indexed journals with strong acceptance rates</li><li>Citation &amp; H-index optimization from reputable sources</li><li>Research aligned with EB1 Green Card eligibility</li><li>Journal formatting and submission guidelines</li></ul><p><strong>Increase your citations, boost your research profile, and get recognized in top publications. Let’s elevate your academic career today!</strong></p></section>
         <section className="research-gig-content-section">
           <h2>Compare packages</h2>

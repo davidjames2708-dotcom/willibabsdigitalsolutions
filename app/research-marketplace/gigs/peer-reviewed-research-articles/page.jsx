@@ -1,10 +1,25 @@
 import Link from "next/link";
 import PeerReviewedPackageSelector from "./peer-reviewed-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Peer-Reviewed Research Article Writing | Willibabs Digital Solutions",
   description: "Professional research article writing, academic editing, and journal submission support.",
+  openGraph: {
+    title: "Peer-Reviewed Research Article Writing | Willibabs Digital Solutions",
+    description: "Professional research article writing, academic editing, and journal submission support.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/peer-reviewed-research-articles",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-5.png", alt: "Peer-Reviewed Research Article Writing | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peer-Reviewed Research Article Writing | Willibabs Digital Solutions",
+    description: "Professional research article writing, academic editing, and journal submission support.",
+    images: ["/research-gig-image-5.png"],
+  },
 };
 
 const packages = [
@@ -29,6 +44,7 @@ export default function PeerReviewedResearchArticlesGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-5.png" alt="Professional research article writing and publication support" /></div>
         <div className="research-gig-detail-title"><h1>I will write and edit research articles for peer-reviewed journals</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Are you looking for professional research article writing, academic editing, and journal publication support? You&apos;re in the right place.</p>

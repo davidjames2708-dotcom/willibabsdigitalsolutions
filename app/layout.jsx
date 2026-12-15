@@ -4,6 +4,7 @@ import Footer from "../components/Footer";
 import "../style.css";
 
 export const metadata = {
+  metadataBase: new URL("https://willibabsdigitalsolutions.com"),
   title: "Willibabs Digital Solutions",
   description:
     "Professional websites, business software, automation systems, fintech tools, and research support workflows.",

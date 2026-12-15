@@ -1,10 +1,25 @@
 import Link from "next/link";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 import PackageSelector from "./package-selector";
 
 export const metadata = {
   title: "I Will Write and Publish Article in Google Scholar Indexed Journal | Willibabs Digital Solutions",
   description: "Collaborative research article development, editing, journal research, formatting, and submission preparation from the Willibabs Team.",
+  openGraph: {
+    title: "I Will Write and Publish Article in Google Scholar Indexed Journal | Willibabs Digital Solutions",
+    description: "Collaborative research article development, editing, journal research, formatting, and submission preparation from the Willibabs Team.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/article-submission-support",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image.png", alt: "I Will Write and Publish Article in Google Scholar Indexed Journal | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "I Will Write and Publish Article in Google Scholar Indexed Journal | Willibabs Digital Solutions",
+    description: "Collaborative research article development, editing, journal research, formatting, and submission preparation from the Willibabs Team.",
+    images: ["/research-gig-image.png"],
+  },
 };
 
 const packages = [
@@ -33,6 +48,7 @@ export default function ArticleSubmissionSupportPage() {
             <p className="research-gig-meta"><span>Research &amp; Academic Services</span><span className="research-gig-team">✦ Willibabs Team</span></p>
             <h1>I will write and publish article in Google Scholar indexed journal</h1>
           </div>
+          <ShareButtons />
 
           <section className="research-gig-content-section">
             <h2>About This Gig</h2>

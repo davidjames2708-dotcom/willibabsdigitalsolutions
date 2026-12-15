@@ -227,3 +227,19 @@
   .research-faq summary { min-height:46px; padding:11px 12px; font-size:.78rem; line-height:1.35; }
   .research-faq details p { padding:0 12px 12px 32px; font-size:.76rem; line-height:1.55; }
 }
+
+.research-share-buttons { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:16px 0 8px; }
+.research-share-label { font-size:.82rem; font-weight:800; color:#596579; margin-right:2px; }
+.research-share-buttons button { display:inline-flex; align-items:center; gap:7px; padding:8px 16px; border:none; border-radius:999px; font-size:.8rem; font-weight:800; font-family:inherit; cursor:pointer; color:#fff; transition:transform 160ms ease, opacity 160ms ease, box-shadow 160ms ease; }
+.research-share-buttons button svg { width:15px; height:15px; }
+.research-share-buttons button:hover, .research-share-buttons button:focus-visible { transform:translateY(-1px); opacity:.92; box-shadow:0 6px 14px rgba(16,24,40,.16); }
+.research-share-whatsapp { background:#25d366; }
+.research-share-facebook { background:#1877f2; }
+.research-share-x { background:#0f1419; }
+.research-share-linkedin { background:#0a66c2; }
+.research-share-copy { background:#1d6ff2; min-width:104px; justify-content:center; }
+@media (max-width: 600px) {
+  .research-share-buttons { gap:8px; }
+  .research-share-buttons button { padding:7px 12px; font-size:.72rem; }
+  .research-share-label { width:100%; }
+}

@@ -1,10 +1,25 @@
 import Link from "next/link";
 import ResumePackageSelector from "./resume-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Professional Resume Writing, Cover Letters & LinkedIn Optimization | Willibabs Digital Solutions",
   description: "ATS-friendly resume and CV writing, customized cover letters, LinkedIn profile optimization, and career document formatting for job seekers at every level.",
+  openGraph: {
+    title: "Professional Resume Writing, Cover Letters & LinkedIn Optimization | Willibabs Digital Solutions",
+    description: "ATS-friendly resume and CV writing, customized cover letters, LinkedIn profile optimization, and career document formatting for job seekers at every level.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/resume-writing",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-21.png", alt: "Professional Resume Writing, Cover Letters & LinkedIn Optimization | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Professional Resume Writing, Cover Letters & LinkedIn Optimization | Willibabs Digital Solutions",
+    description: "ATS-friendly resume and CV writing, customized cover letters, LinkedIn profile optimization, and career document formatting for job seekers at every level.",
+    images: ["/research-gig-image-21.png"],
+  },
 };
 
 const packages = [
@@ -26,6 +41,7 @@ export default function ResumeWritingGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-21.png" alt="Professional resume writing, cover letter, and LinkedIn optimization service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will write professional resumes, cover letters and optimize LinkedIn</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p><strong>I am here to help you present your skills, qualifications and professional experience with confidence.</strong></p>

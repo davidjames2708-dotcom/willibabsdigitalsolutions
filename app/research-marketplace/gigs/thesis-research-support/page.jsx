@@ -1,10 +1,25 @@
 import Link from "next/link";
 import ThesisPackageSelector from "./thesis-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Professional Thesis Research Support | Willibabs Digital Solutions",
   description: "Professional thesis and dissertation support, academic editing, proofreading, research guidance, and formatting.",
+  openGraph: {
+    title: "Professional Thesis Research Support | Willibabs Digital Solutions",
+    description: "Professional thesis and dissertation support, academic editing, proofreading, research guidance, and formatting.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/thesis-research-support",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-9.png", alt: "Professional Thesis Research Support | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Professional Thesis Research Support | Willibabs Digital Solutions",
+    description: "Professional thesis and dissertation support, academic editing, proofreading, research guidance, and formatting.",
+    images: ["/research-gig-image-9.png"],
+  },
 };
 
 const packages = [
@@ -28,6 +43,7 @@ export default function ThesisResearchSupportGig() {
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will provide professional thesis writing assistance, editing and proofreading</h1></div>
+        <ShareButtons />
       <section className="research-gig-content-section"><h2>About This Gig</h2><h3>PROFESSIONAL THESIS WRITING, EDITING &amp; RESEARCH ASSISTANCE</h3><p>Need expert assistance with your thesis or research project? I provide professional <strong>thesis writing, dissertation assistance, academic editing, and research support</strong> tailored to your academic requirements.</p><p>Whether you&apos;re working on a Bachelor&apos;s, Master&apos;s, or PhD project, I can help you develop a well-structured, clear, and academically sound document.</p><h3>MY SERVICES INCLUDE:</h3><ul className="research-gig-bullet-list"><li>Thesis and dissertation writing assistance</li><li>Research proposal development</li><li>Literature review and referencing</li><li>Research methodology and data analysis guidance</li><li>Chapter-by-chapter writing support</li><li>Proofreading, editing, and formatting</li><li>APA, MLA, Harvard, and IEEE referencing</li><li>Plagiarism checks and citation support</li></ul><p>I focus on quality research, proper academic formatting, credible references, and timely delivery.</p><p><Link href="/contact?project=Thesis%20and%20dissertation%20research%20support"><strong>Send me a message before ordering</strong></Link> so we can discuss your topic, requirements, and project scope. Let&apos;s make your research project stronger and more professional.</p></section>
       <section className="research-gig-content-section"><h2>Compare packages</h2><div className="research-compare-scroll"><table className="research-compare-table"><thead><tr><th>Feature</th>{packages.map((pkg) => <th key={pkg.name}>{pkg.name}<br /><strong>{pkg.price}</strong></th>)}</tr></thead><tbody><tr><th>Word count (total)</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.words}</td>)}</tr><tr><th>Thesis and research support</th>{packages.map((pkg) => <td key={pkg.name}><strong>{pkg.scope}</strong></td>)}</tr><tr><th>Academic formatting and referencing</th>{packages.map((pkg) => <td key={pkg.name}>Included</td>)}</tr><tr><th>Revision support</th>{packages.map((pkg) => <td key={pkg.name}>One revision</td>)}</tr><tr><th>Delivery time</th>{packages.map((pkg) => <td key={pkg.name}>{pkg.delivery}</td>)}</tr></tbody></table></div></section>
       <section className="research-gig-content-section research-faq" aria-labelledby="thesis-faq-title"><div className="research-faq-heading"><h2 id="thesis-faq-title">Frequently Asked Questions</h2></div><div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>

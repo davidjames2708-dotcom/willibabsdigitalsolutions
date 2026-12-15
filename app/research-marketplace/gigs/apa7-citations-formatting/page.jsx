@@ -1,10 +1,25 @@
 import Link from "next/link";
 import Apa7PackageSelector from "./apa7-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "APA 7 Citations, References & Formatting | Willibabs Digital Solutions",
   description: "Professional APA 7th Edition formatting, in-text citation correction, and reference list formatting for academic papers, theses, dissertations, and research documents.",
+  openGraph: {
+    title: "APA 7 Citations, References & Formatting | Willibabs Digital Solutions",
+    description: "Professional APA 7th Edition formatting, in-text citation correction, and reference list formatting for academic papers, theses, dissertations, and research documents.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/apa7-citations-formatting",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-17.jpg", alt: "APA 7 Citations, References & Formatting | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "APA 7 Citations, References & Formatting | Willibabs Digital Solutions",
+    description: "Professional APA 7th Edition formatting, in-text citation correction, and reference list formatting for academic papers, theses, dissertations, and research documents.",
+    images: ["/research-gig-image-17.jpg"],
+  },
 };
 
 const packages = [
@@ -28,6 +43,7 @@ export default function Apa7CitationsFormattingGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-17.jpg" alt="APA 7 citations, references, and formatting service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will fix APA 7 citations, references, and formatting</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <h3>I WILL FIX APA 7 CITATIONS, REFERENCES, AND FORMATTING</h3>

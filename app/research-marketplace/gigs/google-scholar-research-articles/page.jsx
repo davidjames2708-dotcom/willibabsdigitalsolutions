@@ -1,10 +1,25 @@
 import Link from "next/link";
 import GoogleScholarPackageSelector from "./google-scholar-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Google Scholar Research Article Publication | Willibabs Digital Solutions",
   description: "Research article writing, editing, journal selection, and publication support.",
+  openGraph: {
+    title: "Google Scholar Research Article Publication | Willibabs Digital Solutions",
+    description: "Research article writing, editing, journal selection, and publication support.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/google-scholar-research-articles",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-3.png", alt: "Google Scholar Research Article Publication | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Google Scholar Research Article Publication | Willibabs Digital Solutions",
+    description: "Research article writing, editing, journal selection, and publication support.",
+    images: ["/research-gig-image-3.png"],
+  },
 };
 
 const faqs = [
@@ -29,6 +44,7 @@ export default function GoogleScholarResearchArticlesGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-3.png" alt="Google Scholar research article publication service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will write and publish research articles in Google Scholar Indexed Journals</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <h3>Professional Research Article Writing, Manuscript Editing &amp; Journal Publication Support</h3>

@@ -1,10 +1,25 @@
 import Link from "next/link";
 import EditingPackageSelector from "./editing-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Professional Editing & Proofreading | Willibabs Digital Solutions",
   description: "Professional document editing and proofreading for grammar, clarity, readability, and polished presentation.",
+  openGraph: {
+    title: "Professional Editing & Proofreading | Willibabs Digital Solutions",
+    description: "Professional document editing and proofreading for grammar, clarity, readability, and polished presentation.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/editing-proofreading",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-7.png", alt: "Professional Editing & Proofreading | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Professional Editing & Proofreading | Willibabs Digital Solutions",
+    description: "Professional document editing and proofreading for grammar, clarity, readability, and polished presentation.",
+    images: ["/research-gig-image-7.png"],
+  },
 };
 
 const packages = [
@@ -28,6 +43,7 @@ export default function EditingProofreadingGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-7.png" alt="Professional editing and proofreading service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will proofread and edit your documents for grammar and clarity</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Welcome to <strong>Willibabs!</strong></p>

@@ -1,10 +1,25 @@
 import Link from "next/link";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 import VisibilityPackageSelector from "./visibility-package-selector";
 
 export const metadata = {
   title: "Research Visibility & Citation Readiness | Willibabs Digital Solutions",
   description: "Ethical research visibility, citation readiness, and publication preparation support.",
+  openGraph: {
+    title: "Research Visibility & Citation Readiness | Willibabs Digital Solutions",
+    description: "Ethical research visibility, citation readiness, and publication preparation support.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/research-visibility",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-4.png", alt: "Research Visibility & Citation Readiness | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Research Visibility & Citation Readiness | Willibabs Digital Solutions",
+    description: "Ethical research visibility, citation readiness, and publication preparation support.",
+    images: ["/research-gig-image-4.png"],
+  },
 };
 
 const packages = [
@@ -27,6 +42,7 @@ export default function ResearchVisibilityGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-4.png" alt="Research visibility and citation readiness service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will improve your research visibility and citation readiness</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p><strong>Improve Your Google Scholar Visibility, Citation Profile &amp; Academic Research Impact!</strong></p>

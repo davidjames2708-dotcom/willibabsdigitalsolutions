@@ -1,10 +1,25 @@
 import Link from "next/link";
 import ChristianPackageSelector from "./christian-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Christian Book Editing & Proofreading | Willibabs Digital Solutions",
   description: "Careful editing and proofreading for Christian books, devotionals, Bible studies, prayer journals, sermons, and faith-based manuscripts — preserving your voice and message.",
+  openGraph: {
+    title: "Christian Book Editing & Proofreading | Willibabs Digital Solutions",
+    description: "Careful editing and proofreading for Christian books, devotionals, Bible studies, prayer journals, sermons, and faith-based manuscripts — preserving your voice and message.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/christian-book-editing",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-22.png", alt: "Christian Book Editing & Proofreading | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Christian Book Editing & Proofreading | Willibabs Digital Solutions",
+    description: "Careful editing and proofreading for Christian books, devotionals, Bible studies, prayer journals, sermons, and faith-based manuscripts — preserving your voice and message.",
+    images: ["/research-gig-image-22.png"],
+  },
 };
 
 const packages = [
@@ -28,6 +43,7 @@ export default function ChristianBookEditingGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-22.png" alt="Christian book editing and proofreading service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will edit and proofread your Christian book or manuscript</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Every Christian book carries a message worth communicating clearly. At <strong>Willibabs</strong>, we help authors refine their manuscripts while preserving the voice, message, and purpose behind their writing.</p>

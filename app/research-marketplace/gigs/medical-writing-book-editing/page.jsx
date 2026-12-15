@@ -1,10 +1,25 @@
 import Link from "next/link";
 import MedicalBookPackageSelector from "./medical-book-package-selector";
 import "../../research-marketplace.css";
+import ShareButtons from "../../share-buttons";
 
 export const metadata = {
   title: "Medical Writing, Book Editing & Ebook Interior Design | Willibabs Digital Solutions",
   description: "Professional medical and nursing content writing, book editing, proofreading, ebook writing, and book interior design and formatting services.",
+  openGraph: {
+    title: "Medical Writing, Book Editing & Ebook Interior Design | Willibabs Digital Solutions",
+    description: "Professional medical and nursing content writing, book editing, proofreading, ebook writing, and book interior design and formatting services.",
+    url: "https://willibabsdigitalsolutions.com/research-marketplace/gigs/medical-writing-book-editing",
+    type: "website",
+    siteName: "Willibabs Digital Solutions",
+    images: [{ url: "/research-gig-image-20.png", alt: "Medical Writing, Book Editing & Ebook Interior Design | Willibabs Digital Solutions" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Medical Writing, Book Editing & Ebook Interior Design | Willibabs Digital Solutions",
+    description: "Professional medical and nursing content writing, book editing, proofreading, ebook writing, and book interior design and formatting services.",
+    images: ["/research-gig-image-20.png"],
+  },
 };
 
 const packages = [
@@ -26,6 +41,7 @@ export default function MedicalWritingBookEditingGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-20.png" alt="Medical writing, book editing, and publishing services artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will write medical content, edit books, and design ebook interiors</h1></div>
+        <ShareButtons />
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p>Are you looking for professional medical writing, nursing content, ebook writing, book editing, or book interior design services? I am here to help!</p>
