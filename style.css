@@ -782,11 +782,11 @@ h3 {
   display: grid;
   place-items: center;
   gap: 12px;
-  border: 1px solid rgba(180, 35, 24, 0.14);
+  border: 1px solid rgba(29, 111, 242, 0.2);
   border-radius: 8px;
   padding: 22px 18px;
-  color: #7f1d1d;
-  background: #fff1f0;
+  color: #0e2f82;
+  background: #eaf1fe;
   font: inherit;
   text-align: center;
   cursor: pointer;
@@ -799,7 +799,7 @@ h3 {
   height: 34px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(127, 29, 29, 0.22);
+  border: 1px solid rgba(14, 47, 130, 0.28);
   border-radius: 8px;
   font-size: 0.86rem;
   font-weight: 800;
@@ -815,14 +815,14 @@ h3 {
 .solution-card:hover,
 .solution-card:focus-visible,
 .solution-card.is-selected {
-  border-color: rgba(180, 35, 24, 0.34);
+  border-color: rgba(29, 111, 242, 0.5);
   background: var(--white);
   box-shadow: 0 28px 56px rgba(16, 24, 40, 0.2);
 }
 
 .solution-card.is-selected span {
   color: var(--white);
-  background: #b42318;
+  background: #1d6ff2;
 }
 
 .hero-live-panel {
