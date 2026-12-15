@@ -44,13 +44,13 @@ h3 {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: linear-gradient(115deg, #22c8f5 0%, #1d6ff2 58%, #1a5fd4 100%);
+  background: #1d6ff2;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   transition: box-shadow 180ms ease, background-color 180ms ease;
 }
 
 .site-header.is-scrolled {
-  background: linear-gradient(115deg, #1ab6ec 0%, #1a63e0 58%, #1554c0 100%);
+  background: #1a63d8;
   box-shadow: 0 12px 32px rgba(16, 24, 40, 0.22);
 }
 
