@@ -1433,8 +1433,8 @@ h3 {
   color: var(--white);
   background:
     linear-gradient(150deg, rgba(255, 255, 255, 0.08), transparent 42%),
-    linear-gradient(180deg, #123a9e, #0a1a4a);
-  border-color: rgba(18, 58, 158, 0.3);
+    linear-gradient(165deg, #1d6ff2, #1554c0 58%, #0e2f82);
+  border-color: rgba(29, 111, 242, 0.35);
 }
 
 .service-card.light {
