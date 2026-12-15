@@ -91,7 +91,6 @@ export default function MarketplaceClient() {
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
     <main className="research-marketplace">
-      <ShowcaseBanner />
       <section className="research-marketplace-hero">
         <div>
           <p className="eyebrow">Research Services Marketplace</p>
@@ -428,7 +427,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="section research-marketplace-cta"><p className="eyebrow">Start with a clear brief</p><h2>Tell us about your research or writing project.</h2><p>Share your document type, requirements, and preferred timeline. We’ll discuss a suitable scope and next steps.</p><Link className="button primary" href="/contact">Send a project request</Link></section>
+      <ShowcaseBanner />
     </main>
   );
 }
