@@ -137,6 +137,27 @@ export default function MarketplaceClient() {
           ["Submission checks","journal-support","#e11d48",<svg viewBox="0 0 24 24"><path d="M21 3 3 10.8l6.8 2.2m0 0L12 19.8 21 3zm-11.2 10L21 3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>]
         ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong></a>)}</div>
       </section>
+      <section className="research-paths" aria-labelledby="research-paths-title">
+        <p className="research-paths-eyebrow">Work with Willibabs</p>
+        <h2 id="research-paths-title">Choose How to Work With Us</h2>
+        <p className="research-paths-sub">Two options. Same trusted team. Your choice.</p>
+        <div className="research-paths-grid">
+          <article className="research-path-card">
+            <span className="research-path-pill">Ready-made packages</span>
+            <h3>Marketplace Gigs</h3>
+            <p className="research-path-lead">Browse fixed-price service packages.</p>
+            <ul><li>Clear fixed pricing</li><li>Defined delivery times</li><li>Order in minutes</li><li>Ideal for standard projects</li></ul>
+            <a className="research-path-button outline" href="#gigs">Browse the marketplace</a>
+          </article>
+          <article className="research-path-card featured">
+            <span className="research-path-pill accent">Custom projects</span>
+            <h3>Custom Project Request</h3>
+            <p className="research-path-lead">Work directly with the team on a tailored scope.</p>
+            <ul><li>Tailored scope and quote</li><li>Direct communication with the team</li><li>Large and complex projects welcome</li><li>Ideal for theses, publications, important deadlines</li></ul>
+            <Link className="research-path-button solid" href="/contact">Send a project request</Link>
+          </article>
+        </div>
+      </section>
       <section id="gigs" className="research-marketplace-featured" aria-labelledby="research-featured-title">
         <h2 id="research-featured-title">Best of Willibabs Digital Solutions</h2>
         <p>Discover trusted research and academic support from our experienced team.</p>

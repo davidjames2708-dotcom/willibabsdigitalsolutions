@@ -293,3 +293,26 @@
   .research-showcase-card-grid { grid-template-columns:minmax(0,1fr); }
   .research-showcase-steps { justify-content:center; }
 }
+
+/* Choose how to work with us */
+.research-paths { padding:56px max(24px,calc((100vw - 1100px)/2)) 8px; text-align:center; }
+.research-paths-eyebrow { margin:0 0 10px; color:#1d6ff2; font-size:.72rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+.research-paths h2 { margin:0 0 8px; color:#0f172a; font-size:clamp(1.6rem,2.8vw,2.2rem); font-weight:800; letter-spacing:-.02em; }
+.research-paths-sub { margin:0 0 32px; color:#64748b; font-size:.95rem; }
+.research-paths-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.research-path-card { display:flex; flex-direction:column; padding:28px 26px 26px; text-align:left; background:#fff; border:1px solid rgba(15,23,42,.09); border-radius:18px; }
+.research-path-card.featured { border:1.5px solid #1d6ff2; box-shadow:0 16px 40px rgba(29,111,242,.14); }
+.research-path-pill { align-self:flex-start; margin-bottom:14px; padding:5px 12px; color:#334155; background:#f1f5f9; border-radius:6px; font-size:.66rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.research-path-pill.accent { color:#fff; background:#1d6ff2; }
+.research-path-card h3 { margin:0 0 4px; color:#0f172a; font-size:1.3rem; font-weight:800; letter-spacing:-.01em; }
+.research-path-lead { margin:0 0 18px; color:#64748b; font-size:.88rem; }
+.research-path-card ul { display:flex; flex-direction:column; gap:10px; margin:0 0 22px; padding:0; list-style:none; flex:1; }
+.research-path-card ul li { padding:10px 14px; color:#334155; background:#f8fafc; border:1px solid rgba(15,23,42,.05); border-radius:8px; font-size:.87rem; font-weight:600; text-align:center; }
+.research-path-button { display:block; padding:13px 18px; border-radius:10px; font-size:.92rem; font-weight:700; text-align:center; text-decoration:none; }
+.research-path-button.outline { color:#1d6ff2; background:#fff; border:1.5px solid #1d6ff2; }
+.research-path-button.outline:hover { background:#eaf1fe; }
+.research-path-button.solid { color:#fff; background:#1d6ff2; border:1.5px solid #1d6ff2; box-shadow:0 8px 20px rgba(29,111,242,.28); }
+.research-path-button.solid:hover { background:#1558c4; }
+@media (max-width: 760px) {
+  .research-paths-grid { grid-template-columns:minmax(0,1fr); }
+}
