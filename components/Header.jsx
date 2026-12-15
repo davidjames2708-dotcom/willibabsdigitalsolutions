@@ -18,7 +18,7 @@ export default function Header() {
     <header className="site-header">
       <nav className="nav" aria-label="Primary navigation">
         <Link className="brand" href="/" aria-label="Willibabs Digital Solutions home">
-          <img className="brand-logo" src="/willibabs-logo.png" alt="Willibabs Digital Solutions" />
+          <img className="brand-logo" src="/willibabs-logo-white.png" alt="Willibabs Digital Solutions" />
         </Link>
 
         <button
