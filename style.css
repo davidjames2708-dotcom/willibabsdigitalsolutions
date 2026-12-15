@@ -2584,7 +2584,7 @@ h3 {
 }
 
 .process-cta span {
-  color: #1d6ff2;
+  color: var(--ink);
   font-size: 0.86rem;
   font-weight: 900;
   text-transform: uppercase;
