@@ -710,8 +710,8 @@ h3 {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(10, 24, 74, 0.93), rgba(18, 58, 158, 0.66), rgba(29, 111, 242, 0.34)),
-    linear-gradient(0deg, rgba(10, 24, 74, 0.6), rgba(18, 58, 158, 0.12));
+    linear-gradient(90deg, rgba(14, 47, 130, 0.92), rgba(23, 86, 210, 0.64), rgba(29, 111, 242, 0.3)),
+    linear-gradient(0deg, rgba(14, 47, 130, 0.55), rgba(29, 111, 242, 0.1));
 }
 
 .hero-content {
@@ -4630,8 +4630,8 @@ textarea:focus {
 
   .hero-overlay {
     background:
-      linear-gradient(90deg, rgba(10, 24, 74, 0.92), rgba(18, 58, 158, 0.7)),
-      linear-gradient(0deg, rgba(10, 24, 74, 0.5), rgba(18, 58, 158, 0.1));
+      linear-gradient(90deg, rgba(14, 47, 130, 0.92), rgba(23, 86, 210, 0.68)),
+      linear-gradient(0deg, rgba(14, 47, 130, 0.48), rgba(29, 111, 242, 0.1));
   }
 
   .hero-content {
