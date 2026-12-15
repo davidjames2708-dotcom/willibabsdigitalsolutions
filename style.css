@@ -2867,7 +2867,7 @@ h3 {
   gap: 64px;
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(255, 244, 245, 0.92), rgba(246, 248, 251, 0.9)),
+    linear-gradient(135deg, rgba(234, 241, 254, 0.95), rgba(224, 235, 255, 0.92)),
     var(--white);
 }
 
@@ -3020,7 +3020,7 @@ h3 {
   gap: 64px;
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(255, 244, 245, 0.92), rgba(246, 248, 251, 0.9)),
+    linear-gradient(135deg, rgba(234, 241, 254, 0.95), rgba(224, 235, 255, 0.92)),
     var(--white);
 }
 
