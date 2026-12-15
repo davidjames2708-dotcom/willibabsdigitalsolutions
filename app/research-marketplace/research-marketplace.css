@@ -295,7 +295,7 @@
 }
 
 /* Choose how to work with us */
-.research-paths { padding:56px max(24px,calc((100vw - 1100px)/2)) 8px; text-align:center; }
+.research-paths { padding:24px max(24px,calc((100vw - 1100px)/2)) 64px; text-align:center; }
 .research-paths-eyebrow { margin:0 0 10px; color:#1d6ff2; font-size:.72rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
 .research-paths h2 { margin:0 0 8px; color:#0f172a; font-size:clamp(1.6rem,2.8vw,2.2rem); font-weight:800; letter-spacing:-.02em; }
 .research-paths-sub { margin:0 0 32px; color:#64748b; font-size:.95rem; }
