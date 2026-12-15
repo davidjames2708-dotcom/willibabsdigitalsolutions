@@ -24,7 +24,7 @@ const faqs = [
 
 export default function PeerReviewedResearchArticlesGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Research &amp; Academic Services</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Research &amp; Academic Services</span></nav>
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-5.png" alt="Professional research article writing and publication support" /></div>

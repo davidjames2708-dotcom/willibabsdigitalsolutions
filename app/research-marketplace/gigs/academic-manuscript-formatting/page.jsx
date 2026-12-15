@@ -23,7 +23,7 @@ const faqs = [
 
 export default function AcademicManuscriptFormattingGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Academic Manuscript Support</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Academic Manuscript Support</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-12.png" alt="Academic research manuscript writing and formatting service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will write and format your academic research manuscript</h1></div>

@@ -21,7 +21,7 @@ const faqs = [
 
 export default function ScientificResearchPaperGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Scientific Research Writing</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Scientific Research Writing</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-10.png" alt="Scientific research paper writing and editing service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will write and edit your scientific research paper</h1></div>

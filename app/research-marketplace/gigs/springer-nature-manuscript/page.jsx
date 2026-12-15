@@ -22,7 +22,7 @@ const faqs = [
 
 export default function SpringerNatureManuscriptGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Springer Nature Support</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Springer Nature Support</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-11.png" alt="Springer Nature manuscript writing and formatting support service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will assist with Springer Nature manuscript writing</h1></div>

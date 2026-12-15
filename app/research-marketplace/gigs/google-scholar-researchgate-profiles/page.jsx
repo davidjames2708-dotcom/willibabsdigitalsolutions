@@ -23,7 +23,7 @@ const faqs = [
 
 export default function GoogleScholarResearchGateProfilesGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Research Visibility</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Research Visibility</span></nav>
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/research-gig-image-6.jpeg" alt="Google Scholar and ResearchGate profile optimisation service artwork" /></div>

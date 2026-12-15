@@ -22,7 +22,7 @@ const faqs = [
 
 export default function GoogleScholarJournalSupportGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Google Scholar Journal Support</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Google Scholar Journal Support</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-16.png" alt="Google Scholar journal publication support service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will provide Google Scholar journal publication support</h1></div>

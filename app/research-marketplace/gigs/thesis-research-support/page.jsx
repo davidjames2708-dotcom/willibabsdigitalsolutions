@@ -24,7 +24,7 @@ const faqs = [
 
 export default function ThesisResearchSupportGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Thesis &amp; Dissertation Support</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Thesis &amp; Dissertation Support</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-9.png" alt="Professional thesis writing assistance and research support service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will provide professional thesis writing assistance, editing and proofreading</h1></div>

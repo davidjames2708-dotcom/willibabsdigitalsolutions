@@ -26,7 +26,7 @@ const faqs = [
 
 export default function ScholarVisibilityStrategyGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Research Visibility Strategy</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Research Visibility Strategy</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-14.png" alt="Google Scholar research visibility and profile strategy service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will improve your Google Scholar research visibility and profile readiness</h1></div>

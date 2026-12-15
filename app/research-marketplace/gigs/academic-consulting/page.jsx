@@ -25,7 +25,7 @@ const faqs = [
 
 export default function AcademicConsultingGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Academic Consulting</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Academic Consulting</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-8.png" alt="Professional academic consulting research support service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will provide Professional Academic Consulting Research Support Services</h1></div>

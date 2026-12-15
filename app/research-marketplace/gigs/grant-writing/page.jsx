@@ -23,7 +23,7 @@ const faqs = [
 
 export default function GrantWritingGig() {
   return <main className="research-marketplace research-gig-detail">
-    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>â€º</span><Link href="/research-marketplace">Research Marketplace</Link><span>â€º</span><span>Grant Writing Support</span></nav>
+    <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Grant Writing Support</span></nav>
     <div className="research-gig-detail-layout"><div className="research-gig-detail-main">
       <div className="research-gig-detail-cover"><img src="/research-gig-image-13.png" alt="Grant writing, grant research, and grant application service artwork" /></div>
       <div className="research-gig-detail-title"><h1>I will do grant writing, grant proposals, grant research, and grant application</h1></div>
