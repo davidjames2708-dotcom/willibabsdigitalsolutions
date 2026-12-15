@@ -26,7 +26,7 @@ export default function PlagiarismRemovalGig() {
     <nav className="research-gig-breadcrumb"><Link href="/">Home</Link><span>&#8250;</span><Link href="/research-marketplace">Research Marketplace</Link><span>&#8250;</span><span>Writing &amp; Translation</span></nav>
     <div className="research-gig-detail-layout">
       <div className="research-gig-detail-main">
-        <div className="research-gig-detail-cover"><img src="/research-gig-image-24.png" alt="Plagiarism removal and reduction service artwork" /></div>
+        <div className="research-gig-detail-cover"><img src="/research-gig-image-24.jpg" alt="Plagiarism removal and reduction service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will reduce plagiarism and rewrite your document to meet similarity limits</h1></div>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>

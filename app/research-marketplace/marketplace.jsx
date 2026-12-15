@@ -317,7 +317,7 @@ export default function MarketplaceClient() {
       </section>
       <section className="research-gigs research-gigs-following" hidden={!matches("data","editing","research")} aria-label="Data analysis and research support gigs">
         <article className="research-gig-card" data-category="data" hidden={!matches("data","research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/data-analysis-spss-excel" aria-label="View statistical data analysis with SPSS and Excel gig"><img src="/research-gig-image-23.png" alt="Statistical data analysis with SPSS and Excel service artwork" /></Link>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/data-analysis-spss-excel" aria-label="View statistical data analysis with SPSS and Excel gig"><img src="/research-gig-image-23.jpg" alt="Statistical data analysis with SPSS and Excel service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/data-analysis-spss-excel">I will perform statistical data analysis using SPSS and Excel</Link></h3>
@@ -327,7 +327,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
         <article className="research-gig-card" data-category="editing" hidden={!matches("editing")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/plagiarism-removal" aria-label="View plagiarism removal and reduction gig"><img src="/research-gig-image-24.png" alt="Plagiarism removal and reduction service artwork" /></Link>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/plagiarism-removal" aria-label="View plagiarism removal and reduction gig"><img src="/research-gig-image-24.jpg" alt="Plagiarism removal and reduction service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Writing &amp; Translation</span></div>
             <h3><Link href="/research-marketplace/gigs/plagiarism-removal">I will reduce plagiarism and rewrite your document to meet similarity limits</Link></h3>
@@ -337,7 +337,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
         <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/systematic-literature-review" aria-label="View systematic literature review writing gig"><img src="/research-gig-image-25.png" alt="Systematic literature review writing service artwork" /></Link>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/systematic-literature-review" aria-label="View systematic literature review writing gig"><img src="/research-gig-image-25.jpg" alt="Systematic literature review writing service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/systematic-literature-review">I will write your systematic literature review following PRISMA guidelines</Link></h3>
@@ -347,7 +347,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
         <article className="research-gig-card" data-category="research" hidden={!matches("research")}>
-          <Link className="research-gig-cover" href="/research-marketplace/gigs/research-proposal-writing" aria-label="View research proposal writing gig"><img src="/research-gig-image-26.png" alt="Research proposal writing service artwork" /></Link>
+          <Link className="research-gig-cover" href="/research-marketplace/gigs/research-proposal-writing" aria-label="View research proposal writing gig"><img src="/research-gig-image-26.jpg" alt="Research proposal writing service artwork" /></Link>
           <div className="research-gig-card-body">
             <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Research &amp; Academic Services</span></div>
             <h3><Link href="/research-marketplace/gigs/research-proposal-writing">I will write your research proposal for thesis, dissertation, or funding applications</Link></h3>
