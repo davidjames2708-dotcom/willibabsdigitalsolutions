@@ -71,12 +71,12 @@ export default function MobileAppUiUxDesignGig() {
         <section className="research-gig-content-section research-faq" aria-labelledby="uiux-faq-title"><div className="research-faq-heading"><h2 id="uiux-faq-title">Frequently Asked Questions</h2></div><div className="research-faq-grid">{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
         <section className="research-gig-content-section research-gig-portfolio-section" aria-labelledby="uiux-portfolio-title">
           <div className="research-gig-portfolio-heading"><span className="research-gig-portfolio-pill">Portfolio</span><h2 id="uiux-portfolio-title">See our design work</h2></div>
-          <p className="research-gig-portfolio-intro">Before you order, review a real sample of what the Willibabs design team delivers. This portfolio piece is a finance mobile app interface designed in Figma — dashboard, transactions, cards, and spending-analysis screens in the clean, modern, conversion-focused style your app will receive.</p>
+          <p className="research-gig-portfolio-intro">Before you order, review a real sample of what the Willibabs design team delivers. This portfolio sample shows finance, healthcare, and fitness mobile app interfaces designed in Figma — dashboards, transactions, doctor booking, and workout-tracking screens in the clean, modern, conversion-focused style your app will receive.</p>
           <div className="research-gig-portfolio-card">
-            <img className="research-gig-portfolio-thumb" src="/tech-gig-image-4.png" alt="Portfolio preview — finance mobile app UI/UX design screens designed in Figma by the Willibabs team" />
+            <img className="research-gig-portfolio-thumb" src="/uiux-portfolio-image.png" alt="Portfolio preview — finance, healthcare, and fitness mobile app UI/UX design screens designed in Figma by the Willibabs team" />
             <div className="research-gig-portfolio-fileinfo">
               <strong>Willibabs — Mobile App UI/UX Design Portfolio</strong>
-              <span>PDF document · Finance app case sample · High-fidelity Figma screens</span>
+              <span>PDF document · Finance, healthcare & fitness app samples · High-fidelity Figma screens</span>
               <a className="research-gig-portfolio-download" href="/willibabs-uiux-portfolio.pdf" download="Willibabs-Mobile-App-UIUX-Portfolio.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8.2M4.8 7.4 8 10.6l3.2-3.2M2.5 13.5h11" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>Download the portfolio (PDF)</a>
             </div>
           </div>
