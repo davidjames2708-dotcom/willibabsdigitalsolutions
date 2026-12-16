@@ -242,6 +242,19 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites")} aria-label="Additional tech service gigs">
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/responsive-wordpress-website" aria-label="View responsive WordPress website design gig"><img src="/tech-gig-image-9.png" alt="Responsive WordPress website design service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/responsive-wordpress-website">I will design a responsive WordPress website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/responsive-wordpress-website" title="I will design a responsive WordPress website" />
+            <p>Mobile-friendly, fast loading, secure and easy-to-manage WordPress websites built to a clear, agreed scope.</p>
+            <div className="research-gig-tags"><span>WordPress</span><span>Mobile Friendly</span><span>Fast Loading</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$750</strong></span><Link href="/tech-marketplace/gigs/responsive-wordpress-website">View gig</Link></div>
+          </div>
+        </article>
+      </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
         <p className="research-paths-eyebrow">Work with Willibabs</p>
