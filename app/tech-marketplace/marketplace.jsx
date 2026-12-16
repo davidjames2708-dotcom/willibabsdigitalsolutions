@@ -265,6 +265,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$750</strong></span><Link href="/tech-marketplace/gigs/wordpress-website-redesign">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/website-speed-optimization" aria-label="View website speed and responsiveness optimization gig"><img src="/tech-gig-image-11.png" alt="Website speed and responsiveness optimization service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/website-speed-optimization">I will optimize your website speed and responsiveness</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/website-speed-optimization" title="I will optimize your website speed and responsiveness" />
+            <p>Faster loading speed, fully responsive design, better user experience and SEO-friendly performance for your existing website.</p>
+            <div className="research-gig-tags"><span>Speed</span><span>Responsive</span><span>Performance</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/tech-marketplace/gigs/website-speed-optimization">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
