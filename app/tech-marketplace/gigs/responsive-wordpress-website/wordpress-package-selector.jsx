@@ -14,7 +14,7 @@ const features = [
   ["Responsive layouts on the WordPress platform", 0],
   ["Agreed files with clear scope and completion checklist", 0],
   ["Responsive pages, source files and launch checklist", 0],
-  ["Agreed pages, navigation and reusable components", 1],
+  ["Agreed pages, navigation and reusable components", 0],
   ["Forms, mobile display and launch-readiness testing", 2],
 ];
 
