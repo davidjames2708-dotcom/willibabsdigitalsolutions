@@ -1,0 +1,231 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import "../research-marketplace/research-marketplace.css";
+import "./tech-marketplace.css";
+
+const SHOWCASE_SLIDES = [
+  { pill: "WILLIBABS / 01", top: "Great ideas", accent: "deserve great work.", caption: "Discuss the brief. Agree on the scope. Bring your project to life." },
+  { pill: "WILLIBABS / 02", top: "Expert support", accent: "at every step.", caption: "Clear communication from the first message to the final delivery." },
+  { pill: "WILLIBABS / 03", top: "Confidential. Professional.", accent: "On time.", caption: "Your documents and data handled with care, delivered when promised." },
+];
+const SHOWCASE_STEPS = ["Discuss", "Order", "Review"];
+
+function ShowcaseBanner() {
+  const [slide, setSlide] = useState(0);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (paused) return undefined;
+    const timer = setInterval(() => setSlide((current) => (current + 1) % SHOWCASE_SLIDES.length), 4000);
+    return () => clearInterval(timer);
+  }, [paused]);
+  const active = SHOWCASE_SLIDES[slide];
+  return (
+    <section className="research-showcase" aria-label="Willibabs showcase">
+      <div className="research-showcase-intro">
+        <p className="research-showcase-eyebrow">Experience Willibabs</p>
+        <h2>Your next <span>opportunity</span> starts here.</h2>
+        <p>Share your project brief. Work with experienced developers and technology professionals. Connect with opportunity around the world.</p>
+        <div className="research-showcase-actions"><a href="#gigs">Explore Services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></a><Link href="/contact">Send a project request</Link></div>
+      </div>
+      <div className="research-showcase-stage">
+        <div className="research-showcase-card">
+          <span className="research-showcase-pill">{active.pill}</span>
+          <div className="research-showcase-card-grid">
+            <div>
+              <h3>{active.top} <span>{active.accent}</span></h3>
+              <p>{active.caption}</p>
+            </div>
+            <div className="research-showcase-steps" aria-hidden="true">
+              {SHOWCASE_STEPS.map((step, index) => (
+                <div key={step} className={`research-showcase-step${index === slide ? " active" : ""}${index < SHOWCASE_STEPS.length - 1 ? " linked" : ""}`}>
+                  <span className="research-showcase-step-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></span>
+                  <span className="research-showcase-step-label">{step}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="research-showcase-dots" role="tablist" aria-label="Showcase slides">
+            {SHOWCASE_SLIDES.map((item, index) => <button key={item.pill} role="tab" aria-selected={slide === index} aria-label={`Show slide ${index + 1}`} onClick={() => setSlide(index)} />)}
+          </div>
+        </div>
+        <div className="research-showcase-controls">
+          <span>Willibabs in motion · 12 second showcase</span>
+          <div>
+            <button type="button" onClick={() => setPaused((value) => !value)}>{paused ? <>&#9654; Play</> : <>&#10073;&#10073; Pause</>}</button>
+            <button type="button" onClick={() => { setSlide(0); setPaused(false); }}>&#8635; Replay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default function MarketplaceClient() {
+  const FILTERS = [
+    ["all", "All Categories"],
+    ["websites", "Website Development"],
+    ["webapps", "Web Apps & Dashboards"],
+    ["software", "Custom Software"],
+    ["fintech", "Fintech Solutions"],
+    ["automation", "AI & Automation"]
+  ];
+  const [filter, setFilter] = useState("all");
+  const filterRef = useRef(null);
+
+  useEffect(() => {
+    const cat = new URLSearchParams(window.location.search).get("cat");
+    if (cat && FILTERS.some(([key]) => key === cat)) setFilter(cat);
+    if (window.location.hash === "#gigs") {
+      if (!cat) setFilter("all");
+      document.getElementById("gigs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, []);
+  const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
+  return (
+    <main className="research-marketplace">
+      <section className="research-marketplace-hero">
+        <div>
+          <p className="eyebrow">Programming &amp; Tech Marketplace</p>
+          <h1>Websites, software, and automation built to professional standards.</h1>
+          <p className="lead">Get conversion-focused websites, custom software, fintech solutions, and AI automation — with clear communication at every step.</p>
+          <form className="research-marketplace-search" action="/contact">
+            <label className="sr-only" htmlFor="tech-service-search">Search tech services</label>
+            <input id="tech-service-search" name="project" placeholder="What do you want to build?" />
+            <button type="submit" aria-label="Start a tech service request">Search</button>
+          </form>
+          <nav className="research-marketplace-quick-links" aria-label="Popular tech services">
+            <a href="#gigs">Web development</a><a href="#gigs">Web apps</a><a href="#gigs">Fintech</a><a href="#gigs">AI automation</a>
+          </nav>
+          <div className="research-payments-card" aria-label="Accepted payment methods">
+            <span className="research-payments-title">Payment methods</span>
+            <div className="research-payments-options">
+              <span className="research-payment-option"><img className="research-payoneer-logo" src="/payoneer-logo.png" alt="Payoneer" /> Payoneer</span>
+              <span className="research-payments-divider" aria-hidden="true"></span>
+              <span className="research-payment-option"><svg className="research-bank-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Zm2 2v4h3v-4H6Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Zm5.5 0v4h3v-4h-3Z" fill="currentColor"/></svg> Bank Transfer</span>
+            </div>
+            <span className="research-payments-note">International and local payment options</span>
+          </div>
+        </div>
+        <aside className="research-marketplace-promise">
+          <h2>Support you can work with</h2>
+          <ul><li>Clear scope and communication</li><li>Careful, human-led review</li><li>Confidential project handling</li><li>Timelines agreed in advance</li><li>International client collaboration</li></ul>
+        </aside>
+      </section>
+      <nav className="research-marketplace-category-nav" aria-label="Tech service categories">
+        <a href="#gigs">Website Development</a>
+        <a href="#gigs">Web Apps &amp; Dashboards</a>
+        <a href="#gigs">Fintech Solutions</a>
+        <a href="#gigs">AI &amp; Automation</a>
+      </nav>
+      <section id="tech-marketplace-categories" className="research-marketplace-categories" aria-labelledby="tech-categories-title">
+        <h2 id="tech-categories-title">Explore tech services</h2>
+        <div>{[
+          ["Business websites","gigs","#4f46e5",<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.7"/><path d="M8 21h8M12 18v3" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>],
+          ["Web apps & dashboards","gigs","#059669",<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.7"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.7"/></svg>],
+          ["Custom software","gigs","#d97706",<svg viewBox="0 0 24 24"><path d="M8 6 3 12l5 6M16 6l5 6-5 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>],
+          ["Fintech solutions","gigs","#0d9488",<svg viewBox="0 0 24 24"><path d="M12 3 2 9h20L12 3Zm-8 8h16v8H4v-8Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg>],
+          ["AI automation","gigs","#7c3aed",<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" strokeWidth="1.7"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"/></svg>],
+          ["E-commerce stores","gigs","#2563eb",<svg viewBox="0 0 24 24"><path d="M4 5h2l2.4 11h9.2l2-8H7.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="17" cy="20" r="1.4" fill="currentColor"/></svg>],
+          ["Maintenance & support","gigs","#e11d48",<svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.6 5L4 16.4V20h3.6l4.9-4.9a4 4 0 0 0 5-5.6l-2.7 2.7-2.5-.7-.7-2.5z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/></svg>]
+        ].map(([label,id,color,icon])=><a href={`#${id}`} key={label} style={{"--cat":color}}><span aria-hidden="true">{icon}</span><strong>{label}</strong></a>)}</div>
+      </section>
+      <section id="gigs" className="research-marketplace-featured" aria-labelledby="tech-featured-title">
+        <h2 id="tech-featured-title">Programming &amp; tech gigs</h2>
+        <p>Fixed-price service packages from the Willibabs development team.</p>
+      </section>
+      <section className="research-marketplace-filters" aria-label="Browse tech service categories">
+        <details className="research-category-filter" ref={filterRef}>
+          <summary>{activeLabel} <svg className="research-filter-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.2 8 10.2 12 6.2" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></summary>
+          <div>
+            {FILTERS.map(([key, label]) => (
+              <button key={key} type="button" className={key === filter ? "active" : ""} onClick={() => { setFilter(key); filterRef.current?.removeAttribute("open"); }}>{label}</button>
+            ))}
+          </div>
+        </details>
+      </section>
+      <section className="tech-gigs-empty" aria-label="Gigs coming soon">
+        <div className="tech-gigs-empty-card">
+          <span className="tech-gigs-empty-pill">First gigs in preparation</span>
+          <h3>Programming &amp; tech gigs are being packaged right now.</h3>
+          <p>Fixed-price packages for websites, web apps, custom software, fintech, and automation are on the way. Need something built today? The team handles custom projects immediately — describe what you need and receive a tailored quote.</p>
+          <div className="tech-gigs-empty-actions">
+            <Link className="research-path-button solid" href="/contact">Send a project request</Link>
+            <Link className="research-path-button outline" href="/research-marketplace">Visit the research marketplace</Link>
+          </div>
+        </div>
+      </section>
+      <ShowcaseBanner />
+      <section className="research-paths" aria-labelledby="tech-paths-title">
+        <p className="research-paths-eyebrow">Work with Willibabs</p>
+        <h2 id="tech-paths-title">Choose How to Work With Us</h2>
+        <p className="research-paths-sub">Two options. Same trusted team. Your choice.</p>
+        <div className="research-paths-grid">
+          <article className="research-path-card">
+            <span className="research-path-pill">Ready-made packages</span>
+            <h3>Marketplace Gigs</h3>
+            <p className="research-path-lead">Browse fixed-price service packages.</p>
+            <ul><li>Clear fixed pricing</li><li>Defined delivery times</li><li>Order in minutes</li><li>Ideal for standard projects</li></ul>
+            <a className="research-path-button outline" href="#gigs">Browse the marketplace</a>
+          </article>
+          <article className="research-path-card featured">
+            <span className="research-path-pill accent">Custom projects</span>
+            <h3>Custom Project Request</h3>
+            <p className="research-path-lead">Work directly with the team on a tailored scope.</p>
+            <ul><li>Tailored scope and quote</li><li>Direct communication with the team</li><li>Large and complex projects welcome</li><li>Ideal for launches, platforms, important deadlines</li></ul>
+            <Link className="research-path-button solid" href="/contact">Send a project request</Link>
+          </article>
+        </div>
+      </section>
+      <section className="research-hiring" aria-labelledby="tech-hiring-title">
+        <div className="research-hiring-copy">
+          <span className="research-hiring-eyebrow">Custom projects</span>
+          <h2 id="tech-hiring-title">Project Hiring on <em>Willibabs</em></h2>
+          <p className="research-hiring-lead">Share your project. Receive a tailored proposal. Hire with confidence.</p>
+          <p className="research-hiring-sub">Describe your website, app, or automation project once — the Willibabs team reviews your requirements and deadline, then replies with a clear scope, timeline, and quote.</p>
+          <div className="research-hiring-actions">
+            <Link className="research-hiring-button solid" href="/contact">Start a project request <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></Link>
+            <a className="research-hiring-button outline" href="#gigs">Explore the marketplace</a>
+          </div>
+          <div className="research-hiring-features">
+            <div><strong>Share easily</strong><span>Describe what you need, attach your documents, set your timeline.</span></div>
+            <div><strong>Get a tailored proposal</strong><span>Receive a clear scope, quote, and delivery plan from the team.</span></div>
+            <div><strong>Hire with confidence</strong><span>Review everything before work begins — no surprises.</span></div>
+          </div>
+        </div>
+        <div className="research-hiring-visual" aria-hidden="true">
+          <div className="research-hiring-mock request">
+            <div className="research-hiring-mock-bar"><span className="research-hiring-mock-logo">W.</span><span>Project request</span><i /><i /><i /></div>
+            <div className="research-hiring-mock-body">
+              <div className="research-hiring-mock-row wide" />
+              <div className="research-hiring-mock-row" />
+              <div className="research-hiring-mock-row short" />
+              <div className="research-hiring-mock-file"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" strokeWidth="1.6"/><path d="M14 3v5h5" fill="none" stroke="currentColor" strokeWidth="1.6"/></svg>project-brief.pdf</div>
+              <div className="research-hiring-mock-send">Send project request</div>
+            </div>
+          </div>
+          <div className="research-hiring-mock proposal">
+            <div className="research-hiring-mock-bar"><span className="research-hiring-mock-logo">W.</span><span>Your tailored proposal</span></div>
+            <div className="research-hiring-mock-body">
+              <div className="research-hiring-mock-price">$1,200 <span>· delivered in 3 weeks</span></div>
+              <div className="research-hiring-mock-check">Complete build as scoped</div>
+              <div className="research-hiring-mock-check">Testing and launch support</div>
+              <div className="research-hiring-mock-check">One revision round included</div>
+              <div className="research-hiring-mock-accept">Accept proposal</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="research-final-cta" aria-labelledby="tech-final-cta-title">
+        <span className="research-final-cta-pill">Get started today</span>
+        <h2 id="tech-final-cta-title">Ready to move your <em>project</em> forward?</h2>
+        <p>Tell us what you want to build — the Willibabs team will review your requirements and reply with a clear scope, timeline, and quote, usually within 24 hours.</p>
+        <div className="research-final-cta-actions">
+          <a className="research-final-cta-button solid" href="#gigs">Explore services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
+          <Link className="research-final-cta-button ghost" href="/contact">Start a project request</Link>
+        </div>
+      </section>
+    </main>
+  );
+}

@@ -1,0 +1,8 @@
+/* Tech marketplace — empty state until first gigs arrive */
+.tech-gigs-empty { padding:8px max(24px,calc((100vw - 1100px)/2)) 56px; }
+.tech-gigs-empty-card { padding:44px 32px; text-align:center; background:linear-gradient(135deg,#f8fafc,#f0f6ff); border:1.5px dashed rgba(29,111,242,.3); border-radius:18px; }
+.tech-gigs-empty-pill { display:inline-block; margin-bottom:14px; padding:5px 12px; color:#1558c4; background:#eaf1fe; border-radius:999px; font-size:.66rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.tech-gigs-empty-card h3 { margin:0 auto 10px; max-width:26ch; color:#0f172a; font-size:clamp(1.25rem,2.2vw,1.6rem); font-weight:800; letter-spacing:-.01em; }
+.tech-gigs-empty-card p { margin:0 auto 24px; max-width:62ch; color:#64748b; font-size:.92rem; line-height:1.65; }
+.tech-gigs-empty-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.tech-gigs-empty-actions .research-path-button { display:inline-flex; padding:12px 22px; }
