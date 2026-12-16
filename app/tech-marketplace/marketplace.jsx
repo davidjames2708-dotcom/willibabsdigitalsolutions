@@ -311,6 +311,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/tech-marketplace/gigs/website-bugs-performance-repair">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/booking-appointment-website" aria-label="View booking and appointment website gig"><img src="/tech-gig-image-15.png" alt="Booking and appointment website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/booking-appointment-website">I will develop a booking and appointment website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/booking-appointment-website" title="I will develop a booking and appointment website" />
+            <p>Let your clients book easily, anytime, anywhere — real-time appointments, custom solutions, secure and reliable.</p>
+            <div className="research-gig-tags"><span>Booking</span><span>Appointments</span><span>Real-Time</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$1,000</strong></span><Link href="/tech-marketplace/gigs/booking-appointment-website">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
