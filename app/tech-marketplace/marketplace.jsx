@@ -276,6 +276,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/tech-marketplace/gigs/website-speed-optimization">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/business-portfolio-website" aria-label="View custom business portfolio website gig"><img src="/tech-gig-image-12.png" alt="Custom business portfolio website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/business-portfolio-website">I will develop a custom business portfolio website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/business-portfolio-website" title="I will develop a custom business portfolio website" />
+            <p>Showcase your work and build your brand — modern design, fast performance, secure, reliable and mobile responsive.</p>
+            <div className="research-gig-tags"><span>Portfolio</span><span>Modern Design</span><span>Mobile Responsive</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$500</strong></span><Link href="/tech-marketplace/gigs/business-portfolio-website">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
