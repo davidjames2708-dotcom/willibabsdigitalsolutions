@@ -52,6 +52,14 @@ export default function MobileAppUiUxDesignGig() {
       <div className="research-gig-detail-main">
         <div className="research-gig-detail-cover"><img src="/tech-gig-image-4.png" alt="Modern mobile app UI/UX design service artwork" /></div>
         <div className="research-gig-detail-title"><h1>I will design a modern mobile app UI/UX in Figma</h1><ShareButtons /></div>
+        <section className="research-gig-portfolio" aria-labelledby="uiux-portfolio-title">
+          <div className="research-gig-portfolio-heading"><span className="research-gig-portfolio-pill">Portfolio</span><h2 id="uiux-portfolio-title">A sample of our design work</h2></div>
+          <p className="research-gig-portfolio-intro">This is a portfolio piece from the Willibabs design team — a finance mobile app interface designed in Figma, showing the clean, modern, conversion-focused style your app will receive.</p>
+          <figure className="research-gig-portfolio-figure">
+            <img src="/tech-gig-image-4.png" alt="Portfolio sample — finance mobile app UI/UX design with balance dashboard, transaction screens, and spending analysis, designed in Figma by the Willibabs team" />
+            <figcaption>Finance mobile app UI/UX — high-fidelity screens designed in Figma by the Willibabs team.</figcaption>
+          </figure>
+        </section>
         <section className="research-gig-content-section">
           <h2>About This Gig</h2>
           <p><strong>I will design a clean, modern mobile app UI/UX in Figma that users love to use.</strong></p>

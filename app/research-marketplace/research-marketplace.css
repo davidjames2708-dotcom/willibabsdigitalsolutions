@@ -378,3 +378,13 @@
 .research-final-cta-button.solid:hover { background:#1558c4; }
 .research-final-cta-button.ghost { color:#1558c4; background:#fff; border:1px solid rgba(29,111,242,.2); box-shadow:0 2px 10px rgba(29,111,242,.1); }
 .research-final-cta-button.ghost:hover { background:#f0f6ff; }
+
+/* Gig portfolio sample */
+.research-gig-portfolio { margin-top:18px; padding:22px; background:#f8faff; border:1px solid #e2eafc; border-radius:12px; }
+.research-gig-portfolio-heading { display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+.research-gig-portfolio-pill { padding:5px 12px; color:#fff; background:#1d6ff2; border-radius:999px; font-size:.64rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.research-gig-portfolio-heading h2 { margin:0; color:#0f172a; font-size:1.15rem; font-weight:800; letter-spacing:-.01em; }
+.research-gig-portfolio-intro { margin:0 0 16px; color:#475569; font-size:.92rem; line-height:1.65; }
+.research-gig-portfolio-figure { margin:0; }
+.research-gig-portfolio-figure img { display:block; width:100%; border-radius:10px; border:1px solid #e2e8f0; }
+.research-gig-portfolio-figure figcaption { margin-top:10px; color:#64748b; font-size:.82rem; line-height:1.5; text-align:center; }
