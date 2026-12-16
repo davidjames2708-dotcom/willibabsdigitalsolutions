@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import "../research-marketplace/research-marketplace.css";
+import { CardShareButtons } from "../research-marketplace/share-buttons";
 import "./tech-marketplace.css";
 
 const SHOWCASE_SLIDES = [
@@ -69,7 +70,8 @@ export default function MarketplaceClient() {
     ["webapps", "Web Apps & Dashboards"],
     ["software", "Custom Software"],
     ["fintech", "Fintech Solutions"],
-    ["automation", "AI & Automation"]
+    ["automation", "AI & Automation"],
+    ["mobile", "Mobile App Development"]
   ];
   const [filter, setFilter] = useState("all");
   const filterRef = useRef(null);
@@ -82,6 +84,7 @@ export default function MarketplaceClient() {
       document.getElementById("gigs")?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }, []);
+  const matches = (...cats) => filter === "all" || cats.includes(filter);
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
     <main className="research-marketplace">
@@ -145,16 +148,18 @@ export default function MarketplaceClient() {
           </div>
         </details>
       </section>
-      <section className="tech-gigs-empty" aria-label="Gigs coming soon">
-        <div className="tech-gigs-empty-card">
-          <span className="tech-gigs-empty-pill">First gigs in preparation</span>
-          <h3>Programming &amp; tech gigs are being packaged right now.</h3>
-          <p>Fixed-price packages for websites, web apps, custom software, fintech, and automation are on the way. Need something built today? The team handles custom projects immediately — describe what you need and receive a tailored quote.</p>
-          <div className="tech-gigs-empty-actions">
-            <Link className="research-path-button solid" href="/contact">Send a project request</Link>
-            <Link className="research-path-button outline" href="/research-marketplace">Visit the research marketplace</Link>
+      <section className="research-gigs" hidden={!matches("mobile","webapps","software")} aria-label="Mobile app development gig">
+        <article className="research-gig-card" data-category="mobile" hidden={!matches("mobile")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/mobile-app-development" aria-label="View professional mobile app development gig"><img src="/tech-gig-image-1.png" alt="Professional mobile app development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>App Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/mobile-app-development">I will develop a professional mobile app for your business</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/mobile-app-development" title="I will develop a professional mobile app for your business" />
+            <p>Custom Android and iOS app development, cross-platform applications, UI/UX design, backend integration, and ongoing support.</p>
+            <div className="research-gig-tags"><span>Android</span><span>iOS</span><span>Cross-platform</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/tech-marketplace/gigs/mobile-app-development">View gig</Link></div>
           </div>
-        </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">

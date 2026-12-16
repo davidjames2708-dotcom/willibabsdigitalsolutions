@@ -27,7 +27,7 @@ export async function POST(request) {
   if (!apiKey) return NextResponse.json({ message: "Order email service is not configured." }, { status: 500 });
   let body; try { body = await request.json(); } catch { return NextResponse.json({ message: "Invalid order details." }, { status: 400 }); }
   const data = Object.fromEntries(fields.map((field) => [field, text(body[field])]));
-  data.image = /^\/research-gig-image[\w.-]*$/i.test(data.image) ? data.image : "";
+  data.image = /^\/(research|tech)-gig-image[\w.-]*$/i.test(data.image) ? data.image : "";
   data.attachments = Array.isArray(body.attachments)
     ? body.attachments.slice(0, 8).map((item) => ({ url: text(item && item.url), name: text(item && item.name) || "document" })).filter((item) => /^https:\/\/[a-z0-9.-]+\.(public\.)?blob\.vercel-storage\.com\//i.test(item.url))
     : [];

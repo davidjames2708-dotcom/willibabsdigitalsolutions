@@ -27,7 +27,7 @@ function OrderForm() {
   const price = clean(searchParams.get("price"), "To be confirmed");
   const delivery = clean(searchParams.get("delivery"), "To be confirmed");
   const image = clean(searchParams.get("image"), "/research-gig-image.png");
-  const safeImage = image.startsWith("/research-gig-image") ? image : "/research-gig-image.png";
+  const safeImage = /^\/(research|tech)-gig-image[\w.-]*$/i.test(image) ? image : "/research-gig-image.png";
 
   function addFiles(fileList) {
     const incoming = Array.from(fileList || []);
