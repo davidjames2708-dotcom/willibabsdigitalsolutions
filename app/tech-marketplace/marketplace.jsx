@@ -183,6 +183,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/tech-marketplace/gigs/mobile-app-uiux-design">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/online-learning-lms-website" aria-label="View online learning and LMS website development gig"><img src="/tech-gig-image-5.png" alt="Online learning and LMS website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/online-learning-lms-website">I will develop an online learning and LMS website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/online-learning-lms-website" title="I will develop an online learning and LMS website" />
+            <p>Course platforms, student management, progress tracking, and certification features — scoped clearly, delivered responsively.</p>
+            <div className="research-gig-tags"><span>LMS</span><span>E-Learning</span><span>Courses</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$3,000</strong></span><Link href="/tech-marketplace/gigs/online-learning-lms-website">View gig</Link></div>
+          </div>
+        </article>
         <article className="research-gig-card" data-category="software" hidden={!matches("software")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/construction-management-app" aria-label="View custom construction and engineering management app gig"><img src="/tech-gig-image-3.png" alt="Custom construction and engineering management app development service artwork" /></Link>
           <div className="research-gig-card-body">
