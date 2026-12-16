@@ -71,7 +71,8 @@ export default function MarketplaceClient() {
     ["software", "Custom Software"],
     ["fintech", "Fintech Solutions"],
     ["automation", "AI & Automation"],
-    ["mobile", "Mobile App Development"]
+    ["mobile", "Mobile App Development"],
+    ["uiux", "UI/UX Design"]
   ];
   const [filter, setFilter] = useState("all");
   const filterRef = useRef(null);
@@ -169,6 +170,17 @@ export default function MarketplaceClient() {
             <p>Modern, responsive business websites, ecommerce stores, landing pages, and WordPress development tailored to your goals.</p>
             <div className="research-gig-tags"><span>WordPress</span><span>Ecommerce</span><span>Responsive</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/tech-marketplace/gigs/website-design-development">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="uiux" hidden={!matches("uiux")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/mobile-app-uiux-design" aria-label="View modern mobile app UI/UX design gig"><img src="/tech-gig-image-4.png" alt="Modern mobile app UI/UX design service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>UI/UX Design</span></div>
+            <h3><Link href="/tech-marketplace/gigs/mobile-app-uiux-design">I will design a modern mobile app UI/UX in Figma</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/mobile-app-uiux-design" title="I will design a modern mobile app UI/UX in Figma" />
+            <p>Wireframes, high-fidelity screens, and clickable Figma prototypes — clean, modern, developer-ready app designs.</p>
+            <div className="research-gig-tags"><span>Figma</span><span>Prototype</span><span>Wireframes</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$100</strong></span><Link href="/tech-marketplace/gigs/mobile-app-uiux-design">View gig</Link></div>
           </div>
         </article>
         <article className="research-gig-card" data-category="software" hidden={!matches("software")}>
