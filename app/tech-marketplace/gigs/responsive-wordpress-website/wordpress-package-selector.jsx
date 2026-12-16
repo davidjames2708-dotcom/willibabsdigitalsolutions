@@ -15,7 +15,9 @@ const features = [
   ["Agreed files with clear scope and completion checklist", 0],
   ["Responsive pages, source files and launch checklist", 0],
   ["Agreed pages, navigation and reusable components", 0],
-  ["Forms, mobile display and launch-readiness testing", 2],
+  ["Forms and mobile display testing", 0],
+  ["Revisions included", 0],
+  ["Full launch-readiness testing pass", 2],
 ];
 
 export default function WordpressPackageSelector() {
