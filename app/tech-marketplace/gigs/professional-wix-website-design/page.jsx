@@ -34,7 +34,8 @@ const tableRows = [
   ["Agreed files with clear scope and completion checklist", true, true, true],
   ["Responsive pages, source files and launch checklist", true, true, true],
   ["Agreed pages, navigation and reusable components", false, true, true],
-  ["Forms, mobile display and launch-readiness testing", false, false, true],
+  ["Forms and mobile display testing", true, true, true],
+  ["Full launch-readiness testing pass", false, false, true],
 ];
 
 const faqs = [

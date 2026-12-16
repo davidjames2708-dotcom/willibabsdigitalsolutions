@@ -13,7 +13,8 @@ const features = [
   ["Scoped pages or modules", 0],
   ["Responsive layouts on the Wix platform", 0],
   ["Agreed pages, navigation and reusable components", 0],
-  ["Forms, mobile display and launch-readiness testing", 2],
+  ["Forms and mobile display testing", 0],
+  ["Full launch-readiness testing pass", 2],
   ["Source files and launch checklist", 0],
 ];
 
