@@ -151,6 +151,7 @@ export default function MarketplaceClient() {
           </div>
         </details>
       </section>
+      <p className="research-swipe-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M1.5 8h11M9 4.5 12.7 8 9 11.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M14.5 8h.01" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"/></svg>Swipe left to explore more gigs</p>
       <section className="research-gigs" hidden={!matches("journal","research","citations")} aria-label="Research service gig">
         <article className="research-gig-card" data-category="journal" hidden={!matches("journal")}>
           <Link className="research-gig-cover" href="/research-marketplace/gigs/article-submission-support" aria-label="View research article and journal submission support gig"><img src="/research-gig-image.png" alt="Research article and Google Scholar publication support gig artwork" /></Link>

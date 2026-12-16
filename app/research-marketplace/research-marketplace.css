@@ -404,3 +404,18 @@
   .research-gig-portfolio-card { flex-direction:column; align-items:flex-start; }
   .research-gig-portfolio-thumb { width:100%; }
 }
+
+/* Mobile gig carousel polish */
+@media (max-width:760px) {
+  .research-gigs { scroll-padding-inline:16px; -webkit-overflow-scrolling:touch; padding-bottom:18px; }
+  .research-gig-card { scroll-snap-stop:always; }
+  .research-swipe-hint { display:flex; align-items:center; gap:7px; margin:2px 0 12px; color:#1d6ff2; font-size:.74rem; font-weight:700; }
+  .research-swipe-hint svg { width:16px; height:16px; animation:research-swipe-nudge 1.6s ease-in-out infinite; }
+}
+@media (min-width:761px) {
+  .research-swipe-hint { display:none; }
+}
+@keyframes research-swipe-nudge {
+  0%,100% { transform:translateX(0); }
+  50% { transform:translateX(5px); }
+}
