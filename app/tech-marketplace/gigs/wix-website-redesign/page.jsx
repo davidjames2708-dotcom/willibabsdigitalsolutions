@@ -32,7 +32,7 @@ const tableRows = [
   ["Scoped pages or modules", true, true, true],
   ["Responsive layouts on the Wix platform", true, true, true],
   ["Source files and launch checklist", true, true, true],
-  ["Agreed pages, navigation and reusable components", false, true, true],
+  ["Agreed pages, navigation and reusable components", true, true, true],
   ["Forms, mobile display and launch-readiness testing", false, false, true],
 ];
 

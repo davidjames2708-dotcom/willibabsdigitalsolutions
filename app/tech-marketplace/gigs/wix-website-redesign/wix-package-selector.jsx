@@ -12,7 +12,7 @@ const plans = [
 const features = [
   ["Scoped pages or modules", 0],
   ["Responsive layouts on the Wix platform", 0],
-  ["Agreed pages, navigation and reusable components", 1],
+  ["Agreed pages, navigation and reusable components", 0],
   ["Forms, mobile display and launch-readiness testing", 2],
   ["Source files and launch checklist", 0],
 ];
