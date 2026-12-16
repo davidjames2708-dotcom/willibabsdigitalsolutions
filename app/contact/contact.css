@@ -41,15 +41,3 @@
   .contact-page-hero { width: calc(100% - 32px); margin: 20px auto 28px; padding: 30px 24px; }
 }
 
-/* Supporting documents upload — same component as order page */
-.contact-page-form .order-upload { margin-bottom:16px; }
-.contact-page-form .order-upload-label { display:block; margin-bottom:7px; color:#273449; font-size:.82rem; font-weight:750; }
-.contact-page-form .order-upload-label em { color:#7a869a; font-style:normal; font-weight:500; }
-.contact-page-form .order-upload-drop { display:grid; gap:6px; padding:20px 16px; border:1.5px dashed #b9c7d9; border-radius:9px; background:#f7f9fc; color:#5d6b81; font-size:.83rem; font-weight:500; line-height:1.5; text-align:center; cursor:pointer; transition:border-color .15s, background .15s; }
-.contact-page-form .order-upload-drop:hover { border-color:#0879e8; background:#f0f7fe; }
-.contact-page-form .order-upload-list { display:grid; gap:8px; margin:12px 0 0; padding:0; list-style:none; }
-.contact-page-form .order-upload-list li { display:flex; align-items:center; gap:10px; padding:9px 12px; border:1px solid #e1e8f0; border-radius:7px; background:#fff; }
-.contact-page-form .order-upload-name { flex:1; min-width:0; overflow:hidden; color:#172033; font-size:.8rem; font-weight:650; text-overflow:ellipsis; white-space:nowrap; }
-.contact-page-form .order-upload-list small { flex-shrink:0; color:#667085; font-size:.72rem; }
-.contact-page-form .order-upload-list button { flex-shrink:0; padding:4px 10px; border:1px solid #d8e1ec; border-radius:6px; background:#fff; color:#b42318; font-size:.72rem; font-weight:700; cursor:pointer; }
-.contact-page-form .order-upload-list button:hover { background:#fef3f2; border-color:#fecdca; }

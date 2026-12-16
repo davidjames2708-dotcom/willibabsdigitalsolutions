@@ -2,6 +2,7 @@
 
 import { upload } from "@vercel/blob/client";
 import { useState } from "react";
+import "./contact-upload.css";
 
 const MAX_FILES = 8;
 const MAX_FILE_SIZE = 25 * 1024 * 1024;
@@ -11,7 +12,7 @@ function formatSize(bytes) {
   return `${Math.max(1, Math.round(bytes / 1024))} KB`;
 }
 
-export default function ContactForm() {
+export default function ContactForm({ className = "contact-page-form contact-form" }) {
   const [status, setStatus] = useState("");
   const [sending, setSending] = useState(false);
   const [files, setFiles] = useState([]);
@@ -78,7 +79,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="contact-page-form contact-form" data-contact-form data-react-form onSubmit={submitRequest}>
+    <form className={className} data-contact-form data-react-form onSubmit={submitRequest}>
       <div className="form-heading">
         <span>Project Request Form</span>
         <strong>Get a clear reply from Willibabs Digital Solutions.</strong>
