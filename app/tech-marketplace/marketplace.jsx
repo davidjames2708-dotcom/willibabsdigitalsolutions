@@ -254,6 +254,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$750</strong></span><Link href="/tech-marketplace/gigs/responsive-wordpress-website">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/wordpress-website-redesign" aria-label="View WordPress website redesign gig"><img src="/tech-gig-image-10.png" alt="WordPress website redesign service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/wordpress-website-redesign">I will redesign your existing WordPress website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/wordpress-website-redesign" title="I will redesign your existing WordPress website" />
+            <p>Modern, responsive redesigns for existing WordPress websites — improved performance, SEO-friendly structure and user-friendly experience.</p>
+            <div className="research-gig-tags"><span>WordPress</span><span>Redesign</span><span>SEO Optimized</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$750</strong></span><Link href="/tech-marketplace/gigs/wordpress-website-redesign">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
