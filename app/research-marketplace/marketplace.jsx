@@ -489,6 +489,16 @@ export default function MarketplaceClient() {
           </div>
         </div>
       </section>
+
+      <section className="research-final-cta" aria-labelledby="research-final-cta-title">
+        <span className="research-final-cta-pill">Get started today</span>
+        <h2 id="research-final-cta-title">Ready to move your <em>research</em> forward?</h2>
+        <p>Tell us what you are working on — the Willibabs team will review your requirements and reply with a clear scope, timeline, and quote, usually within 24 hours.</p>
+        <div className="research-final-cta-actions">
+          <a className="research-final-cta-button solid" href="#gigs">Explore services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></a>
+          <Link className="research-final-cta-button ghost" href="/contact">Start a project request</Link>
+        </div>
+      </section>
     </main>
   );
 }
