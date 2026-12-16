@@ -300,6 +300,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$7,500</strong></span><Link href="/tech-marketplace/gigs/freelance-marketplace-website">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/website-bugs-performance-repair" aria-label="View website bugs and performance repair gig"><img src="/tech-gig-image-14.png" alt="Website bugs and performance issues repair service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/website-bugs-performance-repair">I will fix website bugs and performance issues</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/website-bugs-performance-repair" title="I will fix website bugs and performance issues" />
+            <p>Fix bugs and errors, boost speed, improve SEO performance and user experience — with documented before/after results.</p>
+            <div className="research-gig-tags"><span>Bug Fixing</span><span>Speed</span><span>SEO Performance</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$200</strong></span><Link href="/tech-marketplace/gigs/website-bugs-performance-repair">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
