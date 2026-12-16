@@ -205,6 +205,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$500</strong></span><Link href="/tech-marketplace/gigs/wix-website-redesign">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/professional-wix-website-design" aria-label="View professional Wix website design gig"><img src="/tech-gig-image-7.png" alt="Professional Wix website design service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/professional-wix-website-design">I will design a professional Wix website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/professional-wix-website-design" title="I will design a professional Wix website" />
+            <p>Modern, responsive Wix websites — fast and reliable performance, SEO friendly, with ongoing support.</p>
+            <div className="research-gig-tags"><span>Wix</span><span>SEO Friendly</span><span>Responsive</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$500</strong></span><Link href="/tech-marketplace/gigs/professional-wix-website-design">View gig</Link></div>
+          </div>
+        </article>
         <article className="research-gig-card" data-category="software" hidden={!matches("software")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/construction-management-app" aria-label="View custom construction and engineering management app gig"><img src="/tech-gig-image-3.png" alt="Custom construction and engineering management app development service artwork" /></Link>
           <div className="research-gig-card-body">
