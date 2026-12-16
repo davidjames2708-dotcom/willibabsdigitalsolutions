@@ -296,6 +296,7 @@ quoteLink?.addEventListener("click", () => {
 });
 
 contactForm?.addEventListener("submit", async (event) => {
+  if (contactForm.hasAttribute("data-react-form")) return;
   event.preventDefault();
 
   if (!contactForm.checkValidity()) {

@@ -19,6 +19,10 @@ function isValidEmail(email) {
 }
 
 function buildEmailHtml(data) {
+  const escape = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  const documentsHtml = data.attachments.length
+    ? `<p style="margin: 0 0 12px;"><strong>Client documents:</strong><br />${data.attachments.map((item) => `<a href="${escape(item.url)}">${escape(item.name)}</a>`).join("<br />")}</p>`
+    : "";
   const rows = [
     ["Full name", data.name],
     ["Email", data.email],
@@ -42,6 +46,7 @@ function buildEmailHtml(data) {
           `
         )
         .join("")}
+    ${documentsHtml}
     </div>
   `;
 }
@@ -61,7 +66,8 @@ function buildEmailPayload(data, from) {
       `Preferred timeline: ${data.timeline}`,
       `Preferred contact method: ${data.contact_method}`,
       `Project details: ${data.message}`,
-    ].join("\n\n"),
+      data.attachments.length ? `Client documents:\n${data.attachments.map((item) => `${item.name}: ${item.url}`).join("\n")}` : "",
+    ].filter(Boolean).join("\n\n"),
   };
 }
 
@@ -99,6 +105,9 @@ export async function POST(request) {
   const data = Object.fromEntries(
     requiredFields.map((field) => [field, cleanValue(body[field])])
   );
+  data.attachments = Array.isArray(body.attachments)
+    ? body.attachments.slice(0, 8).map((item) => ({ url: cleanValue(item && item.url), name: cleanValue(item && item.name) || "document" })).filter((item) => /^https:\/\/[a-z0-9.-]+\.(public\.)?blob\.vercel-storage\.com\//i.test(item.url))
+    : [];
 
   const missingField = requiredFields.find((field) => !data[field]);
   if (missingField) {
