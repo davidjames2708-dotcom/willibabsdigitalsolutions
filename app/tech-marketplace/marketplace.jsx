@@ -288,6 +288,19 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites")} aria-label="More tech service gigs">
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/freelance-marketplace-website" aria-label="View freelance marketplace website gig"><img src="/tech-gig-image-13.png" alt="Freelance marketplace website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/freelance-marketplace-website">I will develop a freelance marketplace website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/freelance-marketplace-website" title="I will develop a freelance marketplace website" />
+            <p>Your own service marketplace platform — user roles, core features, admin controls and tested payments or bookings.</p>
+            <div className="research-gig-tags"><span>Marketplace</span><span>Platform</span><span>Payments</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$7,500</strong></span><Link href="/tech-marketplace/gigs/freelance-marketplace-website">View gig</Link></div>
+          </div>
+        </article>
+      </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
         <p className="research-paths-eyebrow">Work with Willibabs</p>
