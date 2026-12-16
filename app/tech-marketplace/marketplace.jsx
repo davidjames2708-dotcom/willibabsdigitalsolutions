@@ -148,7 +148,7 @@ export default function MarketplaceClient() {
           </div>
         </details>
       </section>
-      <section className="research-gigs" hidden={!matches("mobile","webapps","software")} aria-label="Mobile app development gig">
+      <section className="research-gigs" hidden={!matches("mobile","webapps","software","websites")} aria-label="Tech service gigs">
         <article className="research-gig-card" data-category="mobile" hidden={!matches("mobile")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/mobile-app-development" aria-label="View professional mobile app development gig"><img src="/tech-gig-image-1.png" alt="Professional mobile app development service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -158,6 +158,17 @@ export default function MarketplaceClient() {
             <p>Custom Android and iOS app development, cross-platform applications, UI/UX design, backend integration, and ongoing support.</p>
             <div className="research-gig-tags"><span>Android</span><span>iOS</span><span>Cross-platform</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$300</strong></span><Link href="/tech-marketplace/gigs/mobile-app-development">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/website-design-development" aria-label="View professional website design and development gig"><img src="/tech-gig-image-2.png" alt="Professional website design and development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/website-design-development">I will design and develop a professional website for your business</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/website-design-development" title="I will design and develop a professional website for your business" />
+            <p>Modern, responsive business websites, ecommerce stores, landing pages, and WordPress development tailored to your goals.</p>
+            <div className="research-gig-tags"><span>WordPress</span><span>Ecommerce</span><span>Responsive</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$150</strong></span><Link href="/tech-marketplace/gigs/website-design-development">View gig</Link></div>
           </div>
         </article>
       </section>
