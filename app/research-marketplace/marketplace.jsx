@@ -449,6 +449,46 @@ export default function MarketplaceClient() {
           </article>
         </div>
       </section>
+
+      <section className="research-hiring" aria-labelledby="research-hiring-title">
+        <div className="research-hiring-copy">
+          <span className="research-hiring-eyebrow">Custom projects</span>
+          <h2 id="research-hiring-title">Project Hiring on <em>Willibabs</em></h2>
+          <p className="research-hiring-lead">Share your project. Receive a tailored proposal. Hire with confidence.</p>
+          <p className="research-hiring-sub">Describe your research or writing project once — the Willibabs team reviews your requirements, documents, and deadline, then replies with a clear scope, timeline, and quote.</p>
+          <div className="research-hiring-actions">
+            <Link className="research-hiring-button solid" href="/contact">Start a project request <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg></Link>
+            <a className="research-hiring-button outline" href="#gigs">Explore the marketplace</a>
+          </div>
+          <div className="research-hiring-features">
+            <div><strong>Share easily</strong><span>Describe what you need, attach your documents, set your timeline.</span></div>
+            <div><strong>Get a tailored proposal</strong><span>Receive a clear scope, quote, and delivery plan from the team.</span></div>
+            <div><strong>Hire with confidence</strong><span>Review everything before work begins — no surprises.</span></div>
+          </div>
+        </div>
+        <div className="research-hiring-visual" aria-hidden="true">
+          <div className="research-hiring-mock request">
+            <div className="research-hiring-mock-bar"><span className="research-hiring-mock-logo">W.</span><span>Project request</span><i /><i /><i /></div>
+            <div className="research-hiring-mock-body">
+              <div className="research-hiring-mock-row wide" />
+              <div className="research-hiring-mock-row" />
+              <div className="research-hiring-mock-row short" />
+              <div className="research-hiring-mock-file"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" strokeWidth="1.6"/><path d="M14 3v5h5" fill="none" stroke="currentColor" strokeWidth="1.6"/></svg>chapter-one-draft.docx</div>
+              <div className="research-hiring-mock-send">Send project request</div>
+            </div>
+          </div>
+          <div className="research-hiring-mock proposal">
+            <div className="research-hiring-mock-bar"><span className="research-hiring-mock-logo">W.</span><span>Your tailored proposal</span></div>
+            <div className="research-hiring-mock-body">
+              <div className="research-hiring-mock-price">$450 <span>· delivered in 10 days</span></div>
+              <div className="research-hiring-mock-check">Full manuscript edit and formatting</div>
+              <div className="research-hiring-mock-check">Journal-ready references and citations</div>
+              <div className="research-hiring-mock-check">One revision round included</div>
+              <div className="research-hiring-mock-accept">Accept proposal</div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
