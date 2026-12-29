@@ -288,7 +288,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("websites")} aria-label="More tech service gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites","fintech")} aria-label="More tech service gigs">
         <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/freelance-marketplace-website" aria-label="View freelance marketplace website gig"><img src="/tech-gig-image-13.png" alt="Freelance marketplace website development service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -353,6 +353,17 @@ export default function MarketplaceClient() {
             <p>Turn Visitors into Customers.</p>
             <div className="research-gig-tags"><span>Landing Page</span><span>High Conversion</span><span>SEO Optimized</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$400</strong></span><Link href="/tech-marketplace/gigs/highconverting-landing-page">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="fintech" hidden={!matches("fintech")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/custom-payment-billing-system" aria-label="View custom payment and billing system gig"><img src="/tech-gig-image-19.png" alt="Custom payment and billing system development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Fintech Solutions</span></div>
+            <h3><Link href="/tech-marketplace/gigs/custom-payment-billing-system">I will develop a custom payment and billing system</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/custom-payment-billing-system" title="I will develop a custom payment and billing system" />
+            <p>Defined features, secure endpoints, scoped integrations and tested delivery.</p>
+            <div className="research-gig-tags"><span>Fintech</span><span>Payments</span><span>Billing</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$2,000</strong></span><Link href="/tech-marketplace/gigs/custom-payment-billing-system">View gig</Link></div>
           </div>
         </article>
       </section>
