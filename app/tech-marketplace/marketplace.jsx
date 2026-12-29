@@ -322,6 +322,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$1,000</strong></span><Link href="/tech-marketplace/gigs/booking-appointment-website">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/modern-nextjs-website" aria-label="View modern Nextjs website gig"><img src="/tech-gig-image-16.png" alt="Modern Next.js website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/modern-nextjs-website">I will develop a modern Nextjs website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/modern-nextjs-website" title="I will develop a modern Nextjs website" />
+            <p>Build Fast. Scale Better. Grow Bigger.</p>
+            <div className="research-gig-tags"><span>Nextjs</span><span>React</span><span>Responsive</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/modern-nextjs-website">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
