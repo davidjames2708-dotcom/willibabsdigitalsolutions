@@ -399,6 +399,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/subscriptionbased-web-application">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/school-management-system" aria-label="View school management system gig"><img src="/tech-gig-image-23.png" alt="School management system development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/school-management-system">I will develop a school management system</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/school-management-system" title="I will develop a school management system" />
+            <p>Smarter School. Better Management.</p>
+            <div className="research-gig-tags"><span>School</span><span>Management</span><span>Dashboard</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/school-management-system">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
