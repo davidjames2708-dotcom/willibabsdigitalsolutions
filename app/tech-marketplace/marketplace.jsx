@@ -288,7 +288,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("websites","fintech","webapps")} aria-label="More tech service gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites","fintech","webapps","automation")} aria-label="More tech service gigs">
         <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/freelance-marketplace-website" aria-label="View freelance marketplace website gig"><img src="/tech-gig-image-13.png" alt="Freelance marketplace website development service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -375,6 +375,17 @@ export default function MarketplaceClient() {
             <p>Build. Launch. Grow.</p>
             <div className="research-gig-tags"><span>Full-Stack</span><span>React</span><span>Node.js</span></div>
             <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/custom-fullstack-web-application">View gig</Link></div>
+          </div>
+        </article>
+        <article className="research-gig-card" data-category="automation" hidden={!matches("automation")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/microsoft-power-apps-application" aria-label="View Microsoft Power Apps application gig"><img src="/tech-gig-image-21.png" alt="Microsoft Power Apps application development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>AI &amp; Automation</span></div>
+            <h3><Link href="/tech-marketplace/gigs/microsoft-power-apps-application">I will develop a Microsoft Power Apps application</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/microsoft-power-apps-application" title="I will develop a Microsoft Power Apps application" />
+            <p>Automate. Innovate. Grow.</p>
+            <div className="research-gig-tags"><span>Power Apps</span><span>Automation</span><span>Integration</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/microsoft-power-apps-application">View gig</Link></div>
           </div>
         </article>
       </section>
