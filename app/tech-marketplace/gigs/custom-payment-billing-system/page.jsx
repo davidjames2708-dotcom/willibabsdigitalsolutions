@@ -23,9 +23,9 @@ export const metadata = {
 };
 
 const faqs = [
-  ["What is included in custom payment and billing system development?", "Every package includes designing data contracts and secure endpoint behavior, delivering the agreed files with a clear scope and completion checklist, and providing source code, a functional test report and deployment notes. Standard and Premium also include implementing scoped integrations and validation rules, while Premium includes tests, deployment notes and API documentation."],
+  ["What is included in custom payment and billing system development?", "Every package includes designing data contracts and secure endpoint behavior, implementing scoped integrations and validation rules, delivering tests, deployment notes and API documentation, delivering the agreed files with a clear scope and completion checklist, and providing source code, a functional test report and deployment notes."],
   ["What do you need from me before you start?", "Your materials and desired scope. Please message me before placing an order so the work can be scoped clearly."],
-  ["Can you integrate this with my current system?", "Yes. Scoped integrations and validation rules are included from the Standard package upward. Please share your current system details before ordering so the integration scope can be confirmed."],
+  ["Can you integrate this with my current system?", "Yes. Scoped integrations and validation rules are included in every package. Please share your current system details before ordering so the integration scope can be confirmed."],
   ["Can you adjust the package for a larger or more complex project?", "Yes. Please message me with your materials and desired scope before placing an order."],
 ];
 

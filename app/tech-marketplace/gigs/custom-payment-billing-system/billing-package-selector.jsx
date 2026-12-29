@@ -13,8 +13,8 @@ const features = [
   ["Scoped core modules", 0],
   ["Custom payment and billing system development", 0],
   ["Design data contracts and secure endpoint behavior", 0],
-  ["Implement scoped integrations and validation rules", 1],
-  ["Deliver tests, deployment notes and API documentation", 2],
+  ["Implement scoped integrations and validation rules", 0],
+  ["Deliver tests, deployment notes and API documentation", 0],
   ["Agreed files with clear scope and completion checklist", 0],
   ["Source code, functional test report and deployment notes", 0],
 ];
