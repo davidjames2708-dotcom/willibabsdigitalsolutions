@@ -388,6 +388,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/microsoft-power-apps-application">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/subscriptionbased-web-application" aria-label="View subscriptionbased web application gig"><img src="/tech-gig-image-22.png" alt="Subscription-based web application development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/subscriptionbased-web-application">I will develop a subscriptionbased web application</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/subscriptionbased-web-application" title="I will develop a subscriptionbased web application" />
+            <p>Build a Secure, Scalable Web App.</p>
+            <div className="research-gig-tags"><span>Subscription</span><span>SaaS</span><span>Payments</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/subscriptionbased-web-application">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
