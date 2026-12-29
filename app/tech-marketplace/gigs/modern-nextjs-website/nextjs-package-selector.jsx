@@ -16,7 +16,7 @@ const features = [
   ["Agreed files with clear scope and completion checklist", 0],
   ["Responsive pages, source/theme files and launch checklist", 0],
   ["Connect the agreed forms, pages and APIs", 1],
-  ["Test functionality and deliver documented source code", 2],
+  ["Test functionality and deliver documented source code", 0],
 ];
 
 export default function NextjsPackageSelector() {

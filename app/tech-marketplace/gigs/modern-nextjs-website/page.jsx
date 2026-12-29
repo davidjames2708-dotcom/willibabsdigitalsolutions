@@ -23,7 +23,7 @@ export const metadata = {
 };
 
 const faqs = [
-  ["What is included in modern next.js website development?", "Every package includes creating maintainable React components and responsive layouts, delivering the agreed files with a clear scope and completion checklist, and providing responsive site pages, source/theme files and a launch checklist. Standard adds connecting the agreed forms, pages and APIs. Premium adds testing functionality and delivering documented source code."],
+  ["What is included in modern next.js website development?", "Every package includes creating maintainable React components and responsive layouts, testing functionality and delivering documented source code, delivering the agreed files with a clear scope and completion checklist, and providing responsive site pages, source/theme files and a launch checklist. Standard and Premium also include connecting the agreed forms, pages and APIs."],
   ["What do you need from me before you start?", "Your materials and desired scope. Please message me before placing an order so the work can be scoped clearly."],
   ["Will my site work on mobile devices?", "Yes. Responsive layouts and responsive site pages are part of the service."],
   ["Can you adjust the package for a larger or more complex project?", "Yes. Please message me with your materials and desired scope before placing an order."],
