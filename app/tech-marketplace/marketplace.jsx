@@ -333,6 +333,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/modern-nextjs-website">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/custom-react-website" aria-label="View custom React website gig"><img src="/tech-gig-image-17.jpg" alt="Custom React website development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/custom-react-website">I will develop a custom React website</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/custom-react-website" title="I will develop a custom React website" />
+            <p>Fast. Modern. Scalable.</p>
+            <div className="research-gig-tags"><span>React</span><span>Responsive</span><span>SEO Friendly</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/custom-react-website">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
