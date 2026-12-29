@@ -344,6 +344,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/custom-react-website">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/highconverting-landing-page" aria-label="View highconverting landing page design gig"><img src="/tech-gig-image-18.jpg" alt="High-converting landing page design service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Website Development</span></div>
+            <h3><Link href="/tech-marketplace/gigs/highconverting-landing-page">I will design a highconverting landing page</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/highconverting-landing-page" title="I will design a highconverting landing page" />
+            <p>Turn Visitors into Customers.</p>
+            <div className="research-gig-tags"><span>Landing Page</span><span>High Conversion</span><span>SEO Optimized</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$400</strong></span><Link href="/tech-marketplace/gigs/highconverting-landing-page">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
