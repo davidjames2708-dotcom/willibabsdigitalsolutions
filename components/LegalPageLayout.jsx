@@ -1,4 +1,4 @@
-export default function LegalPageLayout({ title, intro, sections }) {
+export default function LegalPageLayout({ title, intro, sections, meta = ["Updated November 14, 2026", "Willibabs Digital Solutions · Nigeria"] }) {
   const sectionId = (heading) =>
     heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -9,8 +9,7 @@ export default function LegalPageLayout({ title, intro, sections }) {
         <h1>{title}</h1>
         <p className="lead">{intro}</p>
         <div className="legal-meta" aria-label="Policy information">
-          <span>Updated November 14, 2026</span>
-          <span>Willibabs Digital Solutions · Nigeria</span>
+          {meta.map((item) => <span key={item}>{item}</span>)}
         </div>
       </section>
 

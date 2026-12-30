@@ -3,180 +3,222 @@ import LegalPageLayout from "../../components/LegalPageLayout";
 export const metadata = {
   title: "Privacy Policy | Willibabs Digital Solutions",
   description:
-    "Learn how Willibabs Digital Solutions handles information submitted through its website and project request form.",
+    "Privacy Policy for Willibabs Digital Solutions' Research Marketplace and Programming & Tech Marketplace.",
 };
 
 const sections = [
   {
-    title: "Who handles your information",
+    title: "Introduction",
     content: (
       <>
+        <p>Welcome to Willibabs Digital Solutions</p>
         <p>
-          Willibabs Digital Solutions ("we", "us", or "our") operates this
-          website and is responsible for the personal information described in
-          this policy. The business is based in Nigeria and provides digital and
-          research support services remotely.
+          This Privacy Policy explains how we collect, use, store, protect and share personal information when you visit our website, use our Research Marketplace or Programming &amp; Tech Marketplace, submit a project request or communicate with us.
         </p>
         <p>
-          For privacy questions or requests, email{" "}
-          <a href="mailto:info@willibabsdigitalsolutions.com">
-            info@willibabsdigitalsolutions.com
-          </a>.
+          Our marketplaces operate through a managed-service model. Customers submit project requests directly to Willibabs, and we coordinate the professionals required to execute approved projects.
+        </p>
+        <p>We respect your privacy and are committed to handling your information responsibly.</p>
+      </>
+    ),
+  },
+  {
+    title: "Information We Collect",
+    content: (
+      <>
+        <p>When you submit a project request or contact us, we may collect:</p>
+        <ul>
+          <li>Full name.</li>
+          <li>Email address.</li>
+          <li>Country of residence.</li>
+          <li>Phone number, where provided.</li>
+          <li>Project requirements and descriptions.</li>
+          <li>Documents, files, research materials, technical specifications and other attachments you upload.</li>
+          <li>Communications between you and Willibabs.</li>
+          <li>Payment status and transaction references.</li>
+        </ul>
+        <p>
+          We may also collect certain technical information when you visit our website, such as your IP address, browser type, device information and website usage data, depending on the technologies we use.
         </p>
       </>
     ),
   },
   {
-    title: "Information we collect",
+    title: "How We Use Your Information",
+    content: (
+      <>
+        <p>We use collected information to:</p>
+        <ul>
+          <li>Receive and review project requests.</li>
+          <li>Understand your requirements and determine whether we can provide the requested service.</li>
+          <li>Prepare quotations and invoices.</li>
+          <li>Communicate with you about your project.</li>
+          <li>Coordinate qualified professionals to execute approved projects.</li>
+          <li>Monitor project progress and review deliverables.</li>
+          <li>Deliver completed projects.</li>
+          <li>Process and verify payments.</li>
+          <li>Handle customer support, complaints, revisions and refund requests.</li>
+          <li>Improve our website, services and customer experience.</li>
+          <li>Comply with applicable legal and regulatory obligations.</li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    title: "Sharing Your Information",
+    content: (
+      <>
+        <p>Willibabs does not sell your personal information to third parties.</p>
+        <p>However, we may share relevant information with trusted parties where necessary to operate our services.</p>
+        <p>These may include:</p>
+        <p>
+          <strong>Assigned professionals:</strong> We may share relevant project requirements and files with qualified researchers, developers or other professionals engaged to execute your project. They are expected to handle the information confidentially and use it only for the assigned work.
+        </p>
+        <p>
+          <strong>Payment providers:</strong> We may use third-party payment providers, including Payoneer or Paystack, to issue invoices, receive payments or process eligible refunds. Payment processing is subject to the relevant provider&apos;s terms and privacy policy.
+        </p>
+        <p>
+          <strong>Technology providers:</strong> We may use website hosting providers, email services and other technical service providers to operate our website, receive project submissions and communicate with customers.
+        </p>
+        <p>We only intend to share information reasonably necessary for the relevant purpose.</p>
+      </>
+    ),
+  },
+  {
+    title: "Confidentiality of Project Materials",
     content: (
       <>
         <p>
-          If you submit a project request, we receive your name, email address,
-          requested service, budget range, preferred timeline, preferred contact
-          method, and project details. We also receive information you include
-          in other messages you send us.
+          We understand that customers may submit unpublished research, academic documents, business information, source code, software specifications and other confidential materials.
         </p>
         <p>
-          When you visit the site, our hosting provider may process technical
-          information such as your IP address, approximate location derived
-          from it, and request or system logs needed to deliver, maintain, and
-          secure the site.
+          We take reasonable steps to restrict access to project materials to authorised people who need the information to perform their responsibilities.
         </p>
         <p>
-          Please do not send passwords, payment card information, or sensitive
-          personal information through the project request form.
+          Professionals engaged for projects are expected to maintain confidentiality and must not use customer materials for unrelated purposes or disclose them without authorisation, except where legally required.
+        </p>
+        <p>
+          Customers should avoid uploading passwords, payment card details or other highly sensitive information unless specifically necessary and requested through an appropriate secure process.
         </p>
       </>
     ),
   },
   {
-    title: "How we use information",
+    title: "Payment Information",
     content: (
       <>
+        <p>Payments may be processed through third-party payment providers.</p>
+        <p>Willibabs may receive payment confirmations, transaction references, payment status and other relevant transaction information.</p>
         <p>
-          We use information to review and respond to inquiries, prepare
-          proposals, provide requested services, communicate about projects,
-          maintain necessary business records, protect the site, and meet legal
-          obligations.
-        </p>
-        <p>
-          We process information when needed to take steps you request before
-          entering an agreement, perform an agreement, meet legal obligations,
-          or pursue legitimate business interests where permitted. Where we
-          rely on your consent, you can withdraw it.
-        </p>
-        <p>
-          We do not use project request information for marketing unless you
-          separately agree to receive marketing messages.
+          Unless expressly stated otherwise, we do not collect or store your complete payment card details. Such information is handled by the payment provider under its own security and privacy arrangements.
         </p>
       </>
     ),
   },
   {
-    title: "Hosting, email, and international processing",
+    title: "Data Storage and Security",
     content: (
       <>
         <p>
-          The website is hosted by Vercel. Project request emails are sent
-          through Resend to our business inbox. These providers process
-          information as needed to provide their services and under their
-          applicable terms and privacy documents. Vercel may process technical
-          information such as IP addresses, request data, and system logs.
+          We use reasonable technical and organisational measures intended to protect personal information and project materials against unauthorised access, loss, misuse, alteration or disclosure.
         </p>
+        <p>Information may be stored or processed through our website hosting, business email and other service providers.</p>
         <p>
-          Resend states that customer data is stored in the United States. Its
-          published email and log retention period is 30 days on Free, Pro, and
-          Scale plans; Enterprise retention is flexible. The period that applies
-          to our Resend account depends on our plan. Our business inbox may keep
-          a separate copy of an inquiry.
-        </p>
-        <p>
-          These providers may process or store information outside Nigeria.
-          Where applicable, we will use a valid transfer basis and safeguards
-          required by data protection law. You can review their policies at{" "}
-          <a
-            href="https://vercel.com/legal/privacy-notice"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Vercel Privacy Notice
-          </a>{" "}
-          and{" "}
-          <a
-            href="https://resend.com/legal/privacy-policy"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Resend Privacy Policy
-          </a>.
-        </p>
-        <p>
-          Our use of these platforms is also subject to their current service
-          terms: <a href="https://vercel.com/legal/terms" target="_blank" rel="noreferrer">Vercel Terms of Service</a>{" "}
-          and{" "}
-          <a
-            href="https://resend.com/legal/terms-of-service"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Resend Terms of Service
-          </a>.
+          No online transmission or storage system can be guaranteed to be completely secure. We therefore encourage customers to avoid submitting unnecessary sensitive information.
         </p>
       </>
     ),
   },
   {
-    title: "How long we keep information",
-    content: (
-      <p>
-        We keep inquiry and project information while it is needed to respond,
-        manage a project or business relationship, maintain necessary business
-        records, resolve disputes, or meet legal obligations. We delete or
-        securely dispose of information when it is no longer needed for those
-        purposes. Provider logs and email records may have separate retention
-        periods set by the provider and account plan.
-      </p>
-    ),
-  },
-  {
-    title: "Your rights",
+    title: "International Data Processing",
     content: (
       <>
         <p>
-          Depending on applicable law, you may ask us to confirm whether we hold
-          information about you, provide a copy, correct it, delete it, restrict
-          or object to certain processing, request a copy in a portable format
-          where applicable, or withdraw consent where consent is the basis for
-          processing.
+          Because Willibabs serves customers in different countries and may engage professionals in different locations, relevant project information may be processed or accessed across national borders.
         </p>
         <p>
-          To make a request, email{" "}
-          <a href="mailto:info@willibabsdigitalsolutions.com">
-            info@willibabsdigitalsolutions.com
-          </a>. If you believe your data protection rights have been violated,
-          you may also complain to the Nigeria Data Protection Commission or
-          another authority with jurisdiction over you.
+          Where this happens, we will take reasonable steps to ensure that appropriate safeguards are in place in accordance with applicable data protection requirements.
         </p>
       </>
     ),
   },
   {
-    title: "Cookies, security, and updates",
+    title: "How Long We Keep Your Information",
     content: (
       <>
         <p>
-          Our website code does not currently include advertising trackers or
-          optional analytics tools. Our hosting provider may still process
-          technical data to operate and secure the site. If we add analytics or
-          marketing technologies, we will update this policy and request any
-          consent required by law.
+          We retain personal information and project materials only for as long as reasonably necessary for the purposes described in this policy, including project delivery, customer support, recordkeeping, dispute resolution and legal compliance.
         </p>
+        <p>The retention period may depend on the type of information, the nature of the project and applicable legal requirements.</p>
         <p>
-          We use reasonable safeguards to protect personal information, but no
-          online service can guarantee absolute security. We may update this
-          policy; the latest version and its effective date will appear on this
-          page.
+          Where information is no longer required, we will take reasonable steps to delete it or securely dispose of it, subject to lawful retention requirements and legitimate business needs.
         </p>
+      </>
+    ),
+  },
+  {
+    title: "Your Privacy Rights",
+    content: (
+      <>
+        <p>Subject to applicable law, you may have the right to:</p>
+        <ul>
+          <li>Request access to personal information we hold about you.</li>
+          <li>Request correction of inaccurate information.</li>
+          <li>Request deletion of personal information where legally applicable.</li>
+          <li>Object to or request restriction of certain processing.</li>
+          <li>Withdraw consent where processing is based on consent.</li>
+          <li>Request information about how your personal data is used.</li>
+        </ul>
+        <p>To exercise these rights, contact us using the details below. We may need to verify your identity before responding.</p>
+      </>
+    ),
+  },
+  {
+    title: "Cookies and Website Technologies",
+    content: (
+      <>
+        <p>
+          Our website may use cookies or similar technologies to support website functionality, improve performance, understand website usage and enhance user experience.
+        </p>
+        <p>You can manage cookies through your browser settings. Certain website features may not function properly if essential cookies are disabled.</p>
+        <p>Where required, we will request consent for non-essential cookies.</p>
+      </>
+    ),
+  },
+  {
+    title: "Third-Party Websites",
+    content: (
+      <>
+        <p>
+          Our website may contain links to external websites or services. We are not responsible for the privacy practices, content or security of third-party websites.
+        </p>
+        <p>We encourage you to review their privacy policies before sharing personal information with them.</p>
+      </>
+    ),
+  },
+  {
+    title: "Changes to This Policy",
+    content: (
+      <>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in our services, technology, business practices or legal obligations.
+        </p>
+        <p>Updated versions will be published on our website with a revised &quot;Last Updated&quot; date.</p>
+      </>
+    ),
+  },
+  {
+    title: "Contact Us",
+    content: (
+      <>
+        <p>For privacy-related questions, requests or complaints, please contact:</p>
+        <p><strong>Willibabs Digital Solutions</strong></p>
+        <p>
+          Website: <a href="https://www.willibabsdigitalsolutions.com/" target="_blank" rel="noreferrer">https://www.willibabsdigitalsolutions.com/</a><br />
+          Email: <a href="mailto:info@willibabsdigitalsolutions.com">info@willibabsdigitalsolutions.com</a><br />
+          WhatsApp: 08067076406
+        </p>
+        <p>We will review and respond to privacy requests in accordance with applicable law.</p>
       </>
     ),
   },
@@ -186,8 +228,9 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPageLayout
       title="Privacy Policy"
-      intro="Willibabs Digital Solutions is a Nigeria-based provider of digital and research support services. This policy explains how we handle information submitted through our website and project request form."
+      intro="Willibabs Digital Solutions – Research Marketplace & Programming & Tech Marketplace."
       sections={sections}
+      meta={["Effective December 29, 2026", "Last updated December 29, 2026", "Willibabs Digital Solutions · Nigeria"]}
     />
   );
 }
