@@ -88,7 +88,7 @@ export default function MarketplaceClient() {
   const matches = (...cats) => filter === "all" || cats.includes(filter);
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
-    <main className="research-marketplace tech-marketplace">
+    <main className="research-marketplace">
       <section className="research-marketplace-hero">
         <div>
           <p className="eyebrow">Programming &amp; Tech Marketplace</p>
@@ -288,7 +288,7 @@ export default function MarketplaceClient() {
           </div>
         </article>
       </section>
-      <section className="research-gigs research-gigs-following" hidden={!matches("websites","fintech","webapps","automation")} aria-label="More tech service gigs">
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites")} aria-label="More website service gigs">
         <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/freelance-marketplace-website" aria-label="View freelance marketplace website gig"><img src="/tech-gig-image-13.png" alt="Freelance marketplace website development service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -333,6 +333,8 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$1,500</strong></span><Link href="/tech-marketplace/gigs/modern-nextjs-website">View gig</Link></div>
           </div>
         </article>
+      </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("websites","fintech","webapps")} aria-label="More web development service gigs">
         <article className="research-gig-card" data-category="websites" hidden={!matches("websites")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/custom-react-website" aria-label="View custom React website gig"><img src="/tech-gig-image-17.jpg" alt="Custom React website development service artwork" /></Link>
           <div className="research-gig-card-body">
@@ -377,6 +379,8 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/custom-fullstack-web-application">View gig</Link></div>
           </div>
         </article>
+      </section>
+      <section className="research-gigs research-gigs-following" hidden={!matches("webapps","automation")} aria-label="More web application and automation gigs">
         <article className="research-gig-card" data-category="automation" hidden={!matches("automation")}>
           <Link className="research-gig-cover" href="/tech-marketplace/gigs/microsoft-power-apps-application" aria-label="View Microsoft Power Apps application gig"><img src="/tech-gig-image-21.png" alt="Microsoft Power Apps application development service artwork" /></Link>
           <div className="research-gig-card-body">
