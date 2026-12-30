@@ -447,6 +447,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$3,000</strong></span><Link href="/tech-marketplace/gigs/business-management-software">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/bubbleio-marketplace-application" aria-label="View Bubble.io marketplace application development gig"><img src="/tech-gig-image-27.png" alt="Bubble.io marketplace application development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/bubbleio-marketplace-application">I will develop a Bubbleio marketplace application</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/bubbleio-marketplace-application" title="I will develop a Bubbleio marketplace application" />
+            <p>Build, launch and scale your online marketplace with Bubble.io workflows, screens, integrations and handover.</p>
+            <div className="research-gig-tags"><span>Bubble.io</span><span>Marketplace</span><span>No-Code</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/bubbleio-marketplace-application">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
