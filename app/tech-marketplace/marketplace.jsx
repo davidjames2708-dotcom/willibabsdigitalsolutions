@@ -458,6 +458,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/bubbleio-marketplace-application">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/custom-hr-management-application" aria-label="View custom HR management application development gig"><img src="/tech-gig-image-28.png" alt="Custom HR management application development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/custom-hr-management-application">I will develop a custom HR management application</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/custom-hr-management-application" title="I will develop a custom HR management application" />
+            <p>Streamline HR processes, automate HR tasks, track attendance and leave, manage employees and generate reports.</p>
+            <div className="research-gig-tags"><span>HR</span><span>Management</span><span>Web App</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/custom-hr-management-application">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
