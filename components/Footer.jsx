@@ -2,11 +2,24 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
 export default function Footer() {
   const pathname = usePathname();
-  const isResearchMarketplace = pathname?.startsWith("/research-marketplace");
-  const isTechMarketplace = pathname?.startsWith("/tech-marketplace");
+  const [orderContext, setOrderContext] = useState({ image: "", marketplace: "" });
+  useEffect(() => {
+    if (pathname?.startsWith("/order")) {
+      const query = new URLSearchParams(window.location.search);
+      setOrderContext({
+        image: query.get("image") || "",
+        marketplace: query.get("marketplace") || "",
+      });
+    } else {
+      setOrderContext({ image: "", marketplace: "" });
+    }
+  }, [pathname]);
+  const isResearchMarketplace = pathname?.startsWith("/research-marketplace") || orderContext.marketplace === "research" || orderContext.image.includes("research-gig-image");
+  const isTechMarketplace = pathname?.startsWith("/tech-marketplace") || orderContext.marketplace === "tech" || orderContext.image.includes("tech-gig-image");
   return (
     <footer className="footer">
       <div className="footer-shell">

@@ -37,7 +37,9 @@ document.addEventListener("click", (event) => {
   const packageName = document.querySelector(".research-package-tabs button[aria-selected='true']")?.textContent?.trim() || "Selected package";
   const price = document.querySelector(".research-package-price strong")?.textContent?.trim() || "To be confirmed";
   const delivery = document.querySelector(".research-package-price span")?.textContent?.trim() || "To be confirmed";
+  const marketplace = window.location.pathname.startsWith("/tech-marketplace") ? "tech" : window.location.pathname.startsWith("/research-marketplace") ? "research" : "";
   const query = new URLSearchParams({ title, image, package: packageName, price, delivery });
+  if (marketplace) query.set("marketplace", marketplace);
   window.location.assign(`/order?${query.toString()}`);
 }, true);
 

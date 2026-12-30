@@ -1,8 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export default function PackageOrderActions({ title, image, plan }) {
+  const pathname = usePathname();
+  const marketplace = pathname?.startsWith("/tech-marketplace") ? "tech" : pathname?.startsWith("/research-marketplace") ? "research" : "";
   const query = new URLSearchParams({
     title,
     image,
@@ -10,6 +13,7 @@ export default function PackageOrderActions({ title, image, plan }) {
     price: plan.price,
     delivery: plan.delivery || plan.days || "To be confirmed",
   });
+  if (marketplace) query.set("marketplace", marketplace);
   const orderHref = `/order?${query.toString()}`;
 
   return (
