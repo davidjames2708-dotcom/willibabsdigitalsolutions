@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$200", title: "Write 1 article for Scopus", description: "I will write 1 article for Scopus or Web of Science, excluding publication.", words: "5,000", delivery: "10 days" },
@@ -25,8 +25,7 @@ export default function ScopusPackageSelector() {
         <li>Words included: <b>{plan.words}</b></li>
         <li>Delivery time: <b>{plan.delivery}</b></li>
       </ul>
-      <Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} Scopus publication package`)}`}>Continue to order ({plan.price})</Link>
-      <Link className="research-package-contact" href="/contact?project=Scopus%20publication%20support">Contact to order</Link>
+      <PackageOrderActions title={"I will write and publish your article in Scopus or Web of Science journals"} image={"/research-gig-image-2.png"} plan={plan} />
     </div>
   </aside>;
 }

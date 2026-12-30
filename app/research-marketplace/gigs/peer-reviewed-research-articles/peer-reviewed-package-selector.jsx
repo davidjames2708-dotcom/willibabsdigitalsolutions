@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$100", articles: "1", journals: "1", delivery: "5 days" },
@@ -21,8 +21,7 @@ export default function PeerReviewedPackageSelector() {
       <h3>Research article writing and editing support</h3>
       <p>Support for {plan.articles} {plan.articles === "1" ? "article" : "articles"}, from manuscript preparation to submission guidance.</p>
       <ul><li>Articles included: <b>{plan.articles}</b></li><li>Word count per article: <b>5,000</b></li><li>Journal selection assistance: <b>{plan.journals}</b></li><li>Formatting support: <b>Included</b></li><li>Delivery time: <b>{plan.delivery}</b></li></ul>
-      <Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} peer-reviewed research article package`)}`}>Continue to order ({plan.price})</Link>
-      <Link className="research-package-contact" href="/contact?project=Peer-reviewed%20research%20article%20support">Contact to order</Link>
+      <PackageOrderActions title={"I will write and edit research articles for peer-reviewed journals"} image={"/research-gig-image-5.png"} plan={plan} />
     </div>
   </aside>;
 }

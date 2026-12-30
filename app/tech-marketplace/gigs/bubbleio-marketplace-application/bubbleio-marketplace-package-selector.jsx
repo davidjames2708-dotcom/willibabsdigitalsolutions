@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   {
@@ -70,12 +70,7 @@ export default function BubbleioMarketplacePackageSelector() {
           ))}
           <li>{plan.revisions}: <b>&#10003;</b></li>
         </ul>
-        <Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} Bubble.io marketplace application package`)}`}>
-          Continue to order ({plan.price})
-        </Link>
-        <Link className="research-package-contact" href="/contact?project=Bubble.io%20marketplace%20application%20development">
-          Contact to order
-        </Link>
+        <PackageOrderActions title={"I will develop a Bubbleio marketplace application"} image={"/tech-gig-image-27.png"} plan={plan} />
       </div>
     </aside>
   );

@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$1,500", title: "No-Code Starter", delivery: "8 days", description: "One simple workflow or 2 screens — Microsoft Power Apps application development: one simple workflow or 2 screens.", revisions: "1 Revision" },
@@ -22,5 +22,5 @@ const features = [
 export default function PowerAppsPackageSelector() {
   const [active, setActive] = useState(0);
   const plan = plans[active];
-  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a Microsoft Power Apps package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul>{features.map(([label, minTier]) => <li key={label}>{label}: <b>{active >= minTier ? <>&#10003;</> : "—"}</b></li>)}<li>{plan.revisions}: <b>&#10003;</b></li></ul><Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} Microsoft Power Apps application package`)}`}>Continue to order ({plan.price})</Link><Link className="research-package-contact" href="/contact?project=Microsoft%20Power%20Apps%20application%20development">Contact to order</Link></div></aside>;
+  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a Microsoft Power Apps package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul>{features.map(([label, minTier]) => <li key={label}>{label}: <b>{active >= minTier ? <>&#10003;</> : "—"}</b></li>)}<li>{plan.revisions}: <b>&#10003;</b></li></ul><PackageOrderActions title={"I will develop a Microsoft Power Apps application"} image={"/tech-gig-image-21.png"} plan={plan} /></div></aside>;
 }

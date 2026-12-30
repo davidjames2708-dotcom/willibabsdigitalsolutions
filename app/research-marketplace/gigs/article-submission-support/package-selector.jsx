@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$50", count: "1", journals: "1", days: "5 days" },
@@ -27,8 +27,7 @@ export default function PackageSelector() {
         <li>Formatting (journal style): <b>APA, MLA, IEEE, Harvard, Chicago, Vancouver, Springer, Elsevier, and journal-specific guidelines</b></li>
         <li>Submission support: <b>Yes</b></li>
       </ul>
-      <Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`Research article support - ${plan.name} package`)}`}>Continue to Order ({plan.price})</Link>
-      <Link className="research-package-contact" href="/contact?project=Research%20article%20and%20journal%20submission%20support">Contact Seller</Link>
+      <PackageOrderActions title={"I will write and publish article in Google Scholar indexed journal"} image={"/research-gig-image.png"} plan={plan} />
     </div>
   </aside>;
 }

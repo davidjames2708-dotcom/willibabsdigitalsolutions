@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   {
@@ -70,12 +70,7 @@ export default function BusinessSoftwarePackageSelector() {
           ))}
           <li>{plan.revisions}: <b>&#10003;</b></li>
         </ul>
-        <Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} business management software package`)}`}>
-          Continue to order ({plan.price})
-        </Link>
-        <Link className="research-package-contact" href="/contact?project=Business%20management%20software%20development">
-          Contact to order
-        </Link>
+        <PackageOrderActions title={"I will develop and customize your business management software"} image={"/tech-gig-image-26.png"} plan={plan} />
       </div>
     </aside>
   );

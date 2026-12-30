@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$50", title: "Proofreading", delivery: "1 day", description: "I will proofread your Christian manuscript for grammar, spelling, and punctuation." },
@@ -12,5 +12,5 @@ const plans = [
 export default function ChristianPackageSelector() {
   const [active, setActive] = useState(0);
   const plan = plans[active];
-  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a Christian book editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul><li>Voice and message preserved: <b>Guaranteed</b></li><li>American or British English: <b>Your choice</b></li><li>Edited Word document: <b>Included</b></li><li>Delivery time: <b>{plan.delivery}</b></li></ul><Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} Christian book editing package`)}`}>Continue to order ({plan.price})</Link><Link className="research-package-contact" href="/contact?project=Christian%20book%20editing%20and%20proofreading%20support">Contact to order</Link></div></aside>;
+  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a Christian book editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul><li>Voice and message preserved: <b>Guaranteed</b></li><li>American or British English: <b>Your choice</b></li><li>Edited Word document: <b>Included</b></li><li>Delivery time: <b>{plan.delivery}</b></li></ul><PackageOrderActions title={"I will edit and proofread your Christian book or manuscript"} image={"/research-gig-image-22.png"} plan={plan} /></div></aside>;
 }

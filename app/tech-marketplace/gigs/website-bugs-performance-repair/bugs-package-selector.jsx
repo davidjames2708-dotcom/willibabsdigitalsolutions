@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$200", title: "Starter Web Build", delivery: "10 days", description: "One page or scoped module — website bugs and performance issues repair: one page or scoped module." },
@@ -22,5 +22,5 @@ const features = [
 export default function BugsPackageSelector() {
   const [active, setActive] = useState(0);
   const plan = plans[active];
-  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a bug repair package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul>{features.map(([label, minTier]) => <li key={label}>{label}: <b>{active >= minTier ? <>&#10003;</> : "—"}</b></li>)}</ul><Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} website bugs and performance repair package`)}`}>Continue to order ({plan.price})</Link><Link className="research-package-contact" href="/contact?project=Website%20bugs%20and%20performance%20issues%20repair">Contact to order</Link></div></aside>;
+  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a bug repair package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul>{features.map(([label, minTier]) => <li key={label}>{label}: <b>{active >= minTier ? <>&#10003;</> : "—"}</b></li>)}</ul><PackageOrderActions title={"I will fix website bugs and performance issues"} image={"/tech-gig-image-14.png"} plan={plan} /></div></aside>;
 }

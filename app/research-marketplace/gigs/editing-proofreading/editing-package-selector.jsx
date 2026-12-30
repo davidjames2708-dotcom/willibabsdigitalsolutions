@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$20", title: "Detailed editing", words: "3,000", editing: "Readability and consistency review", delivery: "2 days" },
@@ -12,5 +12,5 @@ const plans = [
 export default function EditingPackageSelector() {
   const [active, setActive] = useState(0);
   const plan = plans[active];
-  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose an editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>Professional proofreading and editing to improve your document's clarity and presentation.</p><ul><li>Word count (total): <b>{plan.words}</b></li><li>Grammar and language editing: <b>{plan.editing}</b></li><li>Delivery time: <b>{plan.delivery}</b></li></ul><Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} editing and proofreading package`)}`}>Continue to order ({plan.price})</Link><Link className="research-package-contact" href="/contact?project=Editing%20and%20proofreading%20support">Contact to order</Link></div></aside>;
+  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose an editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>Professional proofreading and editing to improve your document's clarity and presentation.</p><ul><li>Word count (total): <b>{plan.words}</b></li><li>Grammar and language editing: <b>{plan.editing}</b></li><li>Delivery time: <b>{plan.delivery}</b></li></ul><PackageOrderActions title={"I will proofread and edit your documents for grammar and clarity"} image={"/research-gig-image-7.png"} plan={plan} /></div></aside>;
 }

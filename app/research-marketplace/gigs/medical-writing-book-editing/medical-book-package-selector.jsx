@@ -1,7 +1,7 @@
 "use client";
 
+import PackageOrderActions from "@/components/PackageOrderActions";
 import { useState } from "react";
-import Link from "next/link";
 
 const plans = [
   { name: "Basic", price: "$20", title: "Basic", delivery: "3 days", description: "Up to 500 words of medical or nursing content, proofreading, basic editing, and clean document formatting.", manuscripts: "1", words: "Up to 2,000", journal: "Basic journal selection", formatting: "Formatting included", revisions: "1 revision round" },
@@ -12,5 +12,5 @@ const plans = [
 export default function MedicalBookPackageSelector() {
   const [active, setActive] = useState(0);
   const plan = plans[active];
-  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a medical writing and book editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul><li>Number of manuscripts: <b>{plan.manuscripts}</b></li><li>Word count (per manuscript): <b>{plan.words}</b></li><li>Journal selection assistance: <b>{plan.journal}</b></li><li>Formatting: <b>{plan.formatting}</b></li><li>Revision support: <b>{plan.revisions}</b></li></ul><Link className="research-package-order" href={`/contact?project=${encodeURIComponent(`${plan.name} medical writing and book editing package`)}`}>Continue to order ({plan.price})</Link><Link className="research-package-contact" href="/contact?project=Medical%20writing%20and%20book%20editing%20support">Contact to order</Link></div></aside>;
+  return <aside className="research-package-selector"><div className="research-package-tabs" role="tablist" aria-label="Choose a medical writing and book editing package">{plans.map((item, index) => <button key={item.name} role="tab" aria-selected={active === index} onClick={() => setActive(index)}>{item.name}</button>)}</div><div className="research-package-selected"><div className="research-package-price"><strong>{plan.price}</strong><span>{plan.delivery} delivery</span></div><h3>{plan.title}</h3><p>{plan.description}</p><ul><li>Number of manuscripts: <b>{plan.manuscripts}</b></li><li>Word count (per manuscript): <b>{plan.words}</b></li><li>Journal selection assistance: <b>{plan.journal}</b></li><li>Formatting: <b>{plan.formatting}</b></li><li>Revision support: <b>{plan.revisions}</b></li></ul><PackageOrderActions title={"I will write medical content, edit books, and design ebook interiors"} image={"/research-gig-image-20.png"} plan={plan} /></div></aside>;
 }
