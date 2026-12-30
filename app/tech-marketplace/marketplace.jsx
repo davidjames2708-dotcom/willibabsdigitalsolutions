@@ -436,6 +436,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$10,000</strong></span><Link href="/tech-marketplace/gigs/custom-erp-management-system">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/business-management-software" aria-label="View business management software development gig"><img src="/tech-gig-image-26.png" alt="Business management software development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/business-management-software">I will develop and customize your business management software</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/business-management-software" title="I will develop and customize your business management software" />
+            <p>Streamline your business operations with smart ERP modules, clear specifications, tested permissions and documented delivery.</p>
+            <div className="research-gig-tags"><span>Business Software</span><span>ERP</span><span>Dashboard</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$3,000</strong></span><Link href="/tech-marketplace/gigs/business-management-software">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
