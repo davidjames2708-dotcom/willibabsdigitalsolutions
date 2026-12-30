@@ -410,6 +410,17 @@ export default function MarketplaceClient() {
             <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/school-management-system">View gig</Link></div>
           </div>
         </article>
+        <article className="research-gig-card" data-category="webapps" hidden={!matches("webapps")}>
+          <Link className="research-gig-cover" href="/tech-marketplace/gigs/real-estate-management-platform" aria-label="View real estate management platform gig"><img src="/tech-gig-image-24.png" alt="Real estate management platform development service artwork" /></Link>
+          <div className="research-gig-card-body">
+            <div className="research-gig-meta"><span className="research-gig-team">Willibabs Team</span><span>Web Apps &amp; Dashboards</span></div>
+            <h3><Link href="/tech-marketplace/gigs/real-estate-management-platform">I will develop a real estate management platform</Link></h3>
+            <CardShareButtons path="/tech-marketplace/gigs/real-estate-management-platform" title="I will develop a real estate management platform" />
+            <p>Buy, Sell, Rent and Manage Properties with Ease.</p>
+            <div className="research-gig-tags"><span>Real Estate</span><span>Properties</span><span>Platform</span></div>
+            <div className="research-gig-card-footer"><span>Starting at <strong>$5,000</strong></span><Link href="/tech-marketplace/gigs/real-estate-management-platform">View gig</Link></div>
+          </div>
+        </article>
       </section>
       <ShowcaseBanner />
       <section className="research-paths" aria-labelledby="tech-paths-title">
