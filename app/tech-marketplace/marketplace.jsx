@@ -88,7 +88,7 @@ export default function MarketplaceClient() {
   const matches = (...cats) => filter === "all" || cats.includes(filter);
   const activeLabel = FILTERS.find(([key]) => key === filter)?.[1] || "All Categories";
   return (
-    <main className="research-marketplace">
+    <main className="research-marketplace tech-marketplace">
       <section className="research-marketplace-hero">
         <div>
           <p className="eyebrow">Programming &amp; Tech Marketplace</p>

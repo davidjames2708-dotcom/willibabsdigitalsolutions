@@ -6,3 +6,20 @@
 .tech-gigs-empty-card p { margin:0 auto 24px; max-width:62ch; color:#64748b; font-size:.92rem; line-height:1.65; }
 .tech-gigs-empty-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
 .tech-gigs-empty-actions .research-path-button { display:inline-flex; padding:12px 22px; }
+
+
+/* Mobile: keep the same four-across gig arrangement as desktop */
+@media (max-width:760px) {
+  .tech-marketplace .research-gigs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; overflow:visible; padding:0 8px 16px; scroll-snap-type:none; }
+  .tech-marketplace .research-gigs-following { padding-bottom:24px; }
+  .tech-marketplace .research-gig-card { flex:none; width:auto; min-width:0; scroll-snap-align:none; scroll-snap-stop:normal; }
+  .tech-marketplace .research-gig-card-body { padding:5px 3px; }
+  .tech-marketplace .research-gig-card .research-gig-meta,
+  .tech-marketplace .research-card-share,
+  .tech-marketplace .research-gig-card .research-gig-tags { display:none; }
+  .tech-marketplace .research-gig-card h3 { min-height:2.4em; margin-bottom:4px; font-size:.43rem; line-height:1.2; }
+  .tech-marketplace .research-gig-card-footer { display:block; padding-top:4px; font-size:.4rem; line-height:1.2; }
+  .tech-marketplace .research-gig-card-footer strong { display:inline-block; font-size:.48rem; }
+  .tech-marketplace .research-gig-card-footer a { display:inline-block; margin-top:2px; font-size:.4rem; }
+  .tech-marketplace .research-swipe-hint { display:none; }
+}
