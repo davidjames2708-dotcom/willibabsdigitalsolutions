@@ -5,11 +5,12 @@ import { usePathname } from "next/navigation";
 
 export default function Footer() {
   const pathname = usePathname();
-  const isMarketplace = pathname?.startsWith("/research-marketplace");
+  const isResearchMarketplace = pathname?.startsWith("/research-marketplace");
+  const isTechMarketplace = pathname?.startsWith("/tech-marketplace");
   return (
     <footer className="footer">
       <div className="footer-shell">
-        {isMarketplace ? <>
+        {isResearchMarketplace ? <>
         <div className="footer-main">
           <div className="footer-brand">
             <Link className="footer-logo" href="/research-marketplace" aria-label="Willibabs Research Marketplace home">
@@ -77,6 +78,75 @@ export default function Footer() {
           <div className="footer-bottom-actions">
             <span>Research Marketplace by Willibabs</span>
             <Link className="button primary" href="/research-marketplace#gigs">Browse Gigs</Link>
+          </div>
+        </div>
+        </> : isTechMarketplace ? <>
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Link className="footer-logo" href="/tech-marketplace" aria-label="Willibabs Programming and Tech Marketplace home">
+              <span><img src="/wd-mark.png" alt="" width="38" height="20" /></span>
+              <strong>Programming &amp; Tech<br />Marketplace</strong>
+            </Link>
+            <p>Websites, web apps, custom software, fintech solutions, and automation for clients worldwide.</p>
+            <p className="footer-marketplace-payments"><strong>Payments:</strong> Payoneer&nbsp;|&nbsp;Paystack</p>
+            <div className="footer-marketplace-trust" role="group" aria-label="Service promises">
+              <span>Clear project scope</span>
+              <span>Worldwide clients</span>
+              <span>Replies within 24 hours</span>
+            </div>
+          </div>
+
+          <nav className="footer-links" aria-label="Tech marketplace categories">
+            <h2>Categories</h2>
+            <Link href="/tech-marketplace?cat=websites">Website Development</Link>
+            <Link href="/tech-marketplace?cat=webapps">Web Apps &amp; Dashboards</Link>
+            <Link href="/tech-marketplace?cat=software">Custom Software</Link>
+            <Link href="/tech-marketplace?cat=fintech">Fintech Solutions</Link>
+            <Link href="/tech-marketplace?cat=automation">AI &amp; Automation</Link>
+            <Link href="/tech-marketplace?cat=mobile">Mobile App Development</Link>
+            <Link href="/tech-marketplace?cat=uiux">UI/UX Design</Link>
+          </nav>
+
+          <nav className="footer-links" aria-label="Popular tech gigs">
+            <h2>Popular Gigs</h2>
+            <Link href="/tech-marketplace/gigs/website-design-development">Website Design &amp; Development</Link>
+            <Link href="/tech-marketplace/gigs/mobile-app-development">Mobile App Development</Link>
+            <Link href="/tech-marketplace/gigs/mobile-app-uiux-design">Mobile App UI/UX Design</Link>
+            <Link href="/tech-marketplace/gigs/custom-fullstack-web-application">Custom Full-Stack Web Application</Link>
+            <Link href="/tech-marketplace/gigs/custom-erp-management-system">Custom ERP Management System</Link>
+            <Link href="/tech-marketplace/gigs/business-management-software">Business Management Software</Link>
+            <Link href="/tech-marketplace/gigs/bubbleio-marketplace-application">Bubble.io Marketplace Application</Link>
+            <Link href="/tech-marketplace/gigs/custom-hr-management-application">Custom HR Management Application</Link>
+            <Link href="/tech-marketplace/gigs/custom-payment-billing-system">Payment &amp; Billing System</Link>
+            <Link href="/tech-marketplace/gigs/microsoft-power-apps-application">Microsoft Power Apps Application</Link>
+          </nav>
+
+          <div className="footer-contact">
+            <h2>Order Support</h2>
+            <Link href="/tech-marketplace#gigs">Browse all gigs</Link>
+            <Link href="/contact?project=Programming%20and%20tech%20marketplace%20order">Contact before ordering</Link>
+            <a className="footer-email" href="mailto:info@willibabsdigitalsolutions.com">
+              info@willibabsdigitalsolutions.com
+            </a>
+            <a className="footer-whatsapp" href="https://wa.me/2348154438704?text=Hello%20Willibabs%2C%20I%20need%20help%20with%20a%20project%20from%20the%20programming%20and%20tech%20marketplace." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.8 9.8 0 0 0-8.42 14.82L2.3 22l5.3-1.39A9.8 9.8 0 1 0 12.04 2Zm0 17.8a8 8 0 0 1-4.08-1.12l-.3-.18-3.15.83.84-3.07-.2-.31a8 8 0 1 1 6.9 3.85Zm4.39-5.98c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.31.98 2.47c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.1.16 1.51.1.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z" /></svg>
+              Chat on WhatsApp
+            </a>
+            <p>Share your requirements and deadline — we confirm scope before you pay.</p>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <div className="footer-bottom-info">
+            <p>&copy; 2026 Willibabs Digital Solutions. All rights reserved.</p>
+            <nav className="footer-legal-links" aria-label="Legal information">
+              <Link href="/privacy-policy">Privacy Policy</Link>
+              <Link href="/terms-of-service">Terms of Service</Link>
+            </nav>
+          </div>
+          <div className="footer-bottom-actions">
+            <span>Programming &amp; Tech Marketplace by Willibabs</span>
+            <Link className="button primary" href="/tech-marketplace#gigs">Browse Gigs</Link>
           </div>
         </div>
         </> : <>
