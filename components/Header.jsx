@@ -55,6 +55,11 @@ export default function Header() {
           <details className="nav-dropdown">
             <summary>Marketplaces</summary>
             <div className="nav-dropdown-menu">
+              <Link href="/research-marketplace">
+                <span className="nav-drop-icon nav-drop-icon-research" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.5" y2="16.5" /></svg></span>
+                <span className="nav-drop-text"><strong><small className="nav-live">Live</small> Research Marketplace</strong><em>20+ academic &amp; professional gigs</em></span>
+                <span className="nav-drop-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></span>
+              </Link>
               <Link href="/tech-marketplace">
                 <span className="nav-drop-icon nav-drop-icon-web" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span>
                 <span className="nav-drop-text"><strong><small className="nav-live">Live</small> Programming &amp; Tech Marketplace</strong><em>Websites, web apps, custom software &amp; automation</em></span>
@@ -70,11 +75,6 @@ export default function Header() {
                 <span className="nav-drop-text"><strong>Video &amp; Content Creation Marketplace</strong><em>Video editing, animation, design &amp; content</em></span>
                 <small className="nav-coming-soon">Coming Soon</small>
               </span>
-              <Link href="/research-marketplace">
-                <span className="nav-drop-icon nav-drop-icon-research" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.5" y2="16.5" /></svg></span>
-                <span className="nav-drop-text"><strong><small className="nav-live">Live</small> Research Marketplace</strong><em>20+ academic &amp; professional gigs</em></span>
-                <span className="nav-drop-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></span>
-              </Link>
             </div>
           </details>
           <Link
