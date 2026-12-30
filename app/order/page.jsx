@@ -131,7 +131,7 @@ function OrderForm() {
           )}
         </div>
         <fieldset><legend>Payment preference</legend><label className="order-payment-option"><input type="radio" name="payment_preference" value="International client — Payoneer invoice" defaultChecked /><span><strong>International client — Payoneer invoice</strong><small>After reviewing your order, Willibabs will send a secure Payoneer payment request to your email.</small></span></label><label className="order-payment-option"><input type="radio" name="payment_preference" value="Nigerian client — bank transfer" /><span><strong>Nigerian client — bank transfer</strong><small>After reviewing your order, Willibabs will send the bank-transfer payment instructions.</small></span></label></fieldset>
-        <label className="order-agreement"><input type="checkbox" name="agreement" required /> <span>I understand that work begins only after Willibabs confirms the scope, delivery timeline, and payment instructions.</span></label>
+        <label className="order-agreement"><input type="checkbox" name="agreement" required /> <span>I understand that work begins after scope, timeline, and payment are confirmed. Payments are made via Payoneer or Paystack.</span></label>
         <button className="button primary" type="submit" disabled={sending}>{sending ? "Sending order..." : "Send order request"}</button><p className="order-status" role="status" aria-live="polite">{status}</p>
       </form>
     </div>
